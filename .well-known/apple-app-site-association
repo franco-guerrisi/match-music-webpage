@@ -3,7 +3,7 @@
     "apps": [],
     "details": [
       {
-        "appID": "TEAMID.com.gigly.app",
+        "appID": "C2ASQ66927.com.gigly.app",
         "paths": [
           "/verify-email*",
           "/reset-password*",

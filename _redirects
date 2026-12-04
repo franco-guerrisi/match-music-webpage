@@ -24,6 +24,9 @@
 /help-center /ayuda/index.html 200
 /event/:id https://match-music-backend-production.up.railway.app/api/events/share/:id 302
 
-# Deep link fallback pages (shown when app is NOT installed)
-/profile/:id /profile.html 200
-/band/:id /band.html 200
+# Deep link fallback: proxy to backend share pages, which build the correct
+# `gigly://profile/<id>` / `gigly://band/<id>` deep link server-side (preserves :id).
+# Using a rewrite to *.html here caused Cloudflare's clean-URL 307 redirect
+# (/band.html -> /band), which stripped the id and broke iOS deep links.
+/profile/:id https://match-music-backend-production.up.railway.app/api/users/share/:id 302
+/band/:id https://match-music-backend-production.up.railway.app/api/bands/share/:id 302
