@@ -1,0 +1,7 @@
+# Never expose the Worker source (it contains the backend origin) or local/tooling files.
+src/
+.wrangler/
+.git/
+node_modules/
+wrangler.jsonc
+.assetsignore

@@ -3,30 +3,21 @@
 /pol_tica_de_privacidad/* /politica-de-privacidad 301
 /pol_tica_de_privacidad /politica-de-privacidad 301
 
-/verify-email /verify-email.html 200
-/terminos /terminos-de-servicio/index.html 200
-/terms /terminos-de-servicio/index.html 200
-/terms-of-service /terminos-de-servicio/index.html 200
-/privacidad /politica-de-privacidad/index.html 200
-/privacy /politica-de-privacidad/index.html 200
-/privacy-policy /politica-de-privacidad/index.html 200
-/delete-account /eliminacion-de-cuenta/index.html 200
-/eliminacion-de-datos /eliminacion-de-cuenta/index.html 200
-/data-deletion /eliminacion-de-cuenta/index.html 200
-/eliminacion-de-cuenta /eliminacion-de-cuenta/index.html 200
-/cookies /politica-de-cookies/index.html 200
-/cookie-policy /politica-de-cookies/index.html 200
-/politica-de-cookies /politica-de-cookies/index.html 200
-/planes /planes/index.html 200
-/pricing /planes/index.html 200
-/ayuda /ayuda/index.html 200
-/help /ayuda/index.html 200
-/help-center /ayuda/index.html 200
-/event/:id https://match-music-backend-production.up.railway.app/api/events/share/:id 302
+# Aliases -> canonical pages
+/terminos /terminos-de-servicio 301
+/terms /terminos-de-servicio 301
+/terms-of-service /terminos-de-servicio 301
+/privacidad /politica-de-privacidad 301
+/privacy /politica-de-privacidad 301
+/privacy-policy /politica-de-privacidad 301
+/delete-account /eliminacion-de-cuenta 301
+/eliminacion-de-datos /eliminacion-de-cuenta 301
+/data-deletion /eliminacion-de-cuenta 301
+/cookies /politica-de-cookies 301
+/cookie-policy /politica-de-cookies 301
+/pricing /planes 301
+/help /ayuda 301
+/help-center /ayuda 301
 
-# Deep link fallback: proxy to backend share pages, which build the correct
-# `gigly://profile/<id>` / `gigly://band/<id>` deep link server-side (preserves :id).
-# Using a rewrite to *.html here caused Cloudflare's clean-URL 307 redirect
-# (/band.html -> /band), which stripped the id and broke iOS deep links.
-/profile/:id https://match-music-backend-production.up.railway.app/api/users/share/:id 302
-/band/:id https://match-music-backend-production.up.railway.app/api/bands/share/:id 302
+# /band/:id, /profile/:id and /event/:id are reverse-proxied by the Worker (src/index.js)
+# so the backend host is never exposed. Do not add redirects for them here.

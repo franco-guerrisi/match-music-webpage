@@ -5,8 +5,12 @@
   "observability": {
     "enabled": true
   },
+  "main": "src/index.js",
   "assets": {
-    "directory": "."
+    "directory": ".",
+    "binding": "ASSETS",
+    "html_handling": "drop-trailing-slash",
+    "run_worker_first": ["/band/*", "/profile/*", "/event/*"]
   },
   "compatibility_flags": [
     "nodejs_compat"
