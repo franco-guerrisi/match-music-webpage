@@ -1,5 +1,35 @@
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: SAMEORIGIN
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=()
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com https://fonts.googleapis.com; img-src 'self' data: https:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'
+
 /.well-known/apple-app-site-association
   Content-Type: application/json
 
 /.well-known/assetlinks.json
   Content-Type: application/json
+
+# Non-indexable prototype/design pages and legacy shells
+/gigly_inicio/*
+  X-Robots-Tag: noindex, nofollow
+
+/gigly_music_industry_platform_1/*
+  X-Robots-Tag: noindex, nofollow
+
+/gigly_music_industry_platform_2/*
+  X-Robots-Tag: noindex, nofollow
+
+/gigly_sitio_oficial_actualizado/*
+  X-Robots-Tag: noindex, nofollow
+
+/vibrant_pulse/*
+  X-Robots-Tag: noindex, nofollow
+
+/band.html
+  X-Robots-Tag: noindex, nofollow
+
+/profile.html
+  X-Robots-Tag: noindex, nofollow

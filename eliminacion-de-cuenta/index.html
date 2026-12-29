@@ -8,13 +8,32 @@
   <meta name="description"
     content="Instrucciones y política para la eliminación de cuenta y borrado de datos de usuario en la aplicación Gigly (Google Play / App Store)." />
 
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="theme-color" content="#ea580c" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+
   <!-- SEO & Canonical -->
-  <link rel="canonical" href="https://gigly-app.com/eliminacion-de-cuenta/" />
+  <link rel="canonical" href="https://gigly-app.com/eliminacion-de-cuenta" />
+  <link rel="alternate" hreflang="es" href="https://gigly-app.com/eliminacion-de-cuenta" />
+  <link rel="alternate" hreflang="en" href="https://gigly-app.com/en/eliminacion-de-cuenta" />
+  <link rel="alternate" hreflang="x-default" href="https://gigly-app.com/eliminacion-de-cuenta" />
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://gigly-app.com/eliminacion-de-cuenta/" />
+  <meta property="og:url" content="https://gigly-app.com/eliminacion-de-cuenta" />
+  <meta property="og:site_name" content="Gigly" />
+  <meta property="og:locale" content="es_ES" />
+  <meta property="og:locale:alternate" content="en_US" />
   <meta property="og:title" content="Eliminación de Cuenta y Datos - Gigly" />
   <meta property="og:description"
     content="Solicitud y procedimiento para el borrado definitivo de cuentas y datos personales en la app Gigly." />
+  <meta property="og:image" content="https://gigly-app.com/assets/og/og-default.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Eliminación de Cuenta y Datos - Gigly" />
+  <meta name="twitter:description" content="Cómo solicitar la eliminación permanente de tu cuenta y datos en Gigly." />
+  <meta name="twitter:image" content="https://gigly-app.com/assets/og/og-default.png" />
 
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -430,7 +449,7 @@
               <tr>
                 <td><strong>Comprobantes de Facturación</strong><br><small style="color: var(--text-secondary);">Suscripciones Gigly PRO y promociones de eventos</small></td>
                 <td><span class="tag-badge tag-retained">Retención Legal</span></td>
-                <td><strong>Retenido por obligación tributaria:</strong> Los recibos y registros de facturación se conservan durante el período legal exigido por las leyes fiscales (hasta 5 años). <em>Los números de tarjeta de crédito nunca son almacenados por Gigly (procesados exclusivamente por Google Play Billing / Stripe).</em></td>
+                <td><strong>Retenido por obligación tributaria:</strong> Los recibos y registros de facturación se conservan durante el período legal exigido por las leyes fiscales (hasta 5 años). <em>Los números de tarjeta de crédito nunca son almacenados por Gigly (procesados exclusivamente por Google Play Billing / App Store de Apple).</em></td>
               </tr>
               <tr>
                 <td><strong>Logs Técnicos y de Seguridad</strong><br><small style="color: var(--text-secondary);">Registros anónimos de red y defensa contra abusos</small></td>
@@ -589,7 +608,7 @@
               <tr>
                 <td><strong>Billing & Purchase Records</strong><br><small style="color: var(--text-secondary);">Gigly PRO subscriptions, event promotions</small></td>
                 <td><span class="tag-badge tag-retained">Legal Retention</span></td>
-                <td><strong>Retained under financial regulations:</strong> Transaction receipts are retained for the statutory period required by tax laws (up to 5 years). <em>Card numbers are never held by Gigly (processed solely by Google Play Billing / Stripe).</em></td>
+                <td><strong>Retained under financial regulations:</strong> Transaction receipts are retained for the statutory period required by tax laws (up to 5 years). <em>Card numbers are never held by Gigly (processed solely by Google Play Billing / Apple App Store).</em></td>
               </tr>
               <tr>
                 <td><strong>Technical Security Logs</strong><br><small style="color: var(--text-secondary);">Anonymous network error logs and abuse defense</small></td>
@@ -656,16 +675,25 @@
     }
 
     langBtns.forEach(btn => {
-      btn.addEventListener('click', () => setLanguage(btn.dataset.lang));
+      btn.addEventListener('click', () => {
+        const lang = btn.dataset.lang;
+        const path = window.location.pathname.replace(/\/+$/, '') || '/';
+        const isEnPath = path === '/en' || path.startsWith('/en/');
+        if (lang === 'en' && !isEnPath) {
+          window.location.href = `/en${path === '/' ? '' : path}`;
+          return;
+        }
+        if (lang === 'es' && isEnPath) {
+          window.location.href = path === '/en' ? '/' : path.replace(/^\/en/, '');
+          return;
+        }
+        setLanguage(lang);
+      });
     });
 
-    // Initial check from localStorage or URL hash
-    try {
-      const saved = localStorage.getItem('gigly_lang');
-      if (saved === 'en' || window.location.hash === '#en') {
-        setLanguage('en');
-      }
-    } catch (e) {}
+    // Language is determined by URL: /en* -> English, everything else -> Spanish
+    const isEnPath = /^\/en(\/|$)/.test(window.location.pathname);
+    setLanguage(isEnPath ? 'en' : 'es');
   </script>
 </body>
 

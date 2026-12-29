@@ -19,5 +19,16 @@
 /help /ayuda 301
 /help-center /ayuda 301
 
+# English aliases -> canonical /en pages
+/en/pricing /en/planes 301
+/en/terms /en/terminos-de-servicio 301
+/en/terms-of-service /en/terminos-de-servicio 301
+/en/privacy /en/politica-de-privacidad 301
+/en/privacy-policy /en/politica-de-privacidad 301
+/en/cookies /en/politica-de-cookies 301
+/en/cookie-policy /en/politica-de-cookies 301
+/en/delete-account /en/eliminacion-de-cuenta 301
+/en/data-deletion /en/eliminacion-de-cuenta 301
+
 # /band/:id, /profile/:id and /event/:id are reverse-proxied by the Worker (src/index.js)
 # so the backend host is never exposed. Do not add redirects for them here.

@@ -46,18 +46,18 @@ const GIGLY_TRANSLATIONS = {
     // Features Section Index
     'features.title': 'Capacidades Tecnológicas',
     'features.desc': 'Tecnología de última generación construida para el ritmo de la música independiente.',
-    'features.f1.title': 'Geo-Audiciones (PostGIS)',
-    'features.f1.desc': 'Encuentra bandas y músicos cercanos con búsquedas espaciales optimizadas por coordenadas exactas y radios de cobertura inteligentes.',
+    'features.f1.title': 'Geolocalización Inteligente',
+    'features.f1.desc': 'Descubre bandas, músicos y conciertos cerca de ti con búsquedas por radio de proximidad y tu ciudad.',
     'features.f2.title': 'Band Inbox & WebSockets',
     'features.f2.desc': 'Mensajería colaborativa en tiempo real. Gestiona la bandeja de entrada de tu banda con múltiples administradores y respuestas instantáneas.',
-    'features.f3.title': 'Venta de Boletos con Stripe',
-    'features.f3.desc': 'Procesa los pagos de las entradas para tus conciertos directamente en la app de forma rápida y segura a través de Stripe.',
+    'features.f3.title': 'Entradas a Boleterías Oficiales',
+    'features.f3.desc': 'Encuentra las entradas de tus conciertos con enlaces directos a las boleterías oficiales de cada evento.',
     'features.f4.title': 'Analíticas Pro en Tiempo Real',
     'features.f4.desc': 'Controla visualizaciones, guardados, clics en boletos y estadísticas demográficas de tus seguidores con gráficos avanzados.',
     'features.f5.title': 'Sincronización de Streaming',
     'features.f5.desc': 'Conecta YouTube, Spotify y Apple Music para reproducir el catálogo sonoro de tu proyecto desde la misma app.',
-    'features.f6.title': 'Counter Caching Ultrarrápido',
-    'features.f6.desc': 'Tiempos de respuesta inmediatos y navegación fluida mediante sincronización optimizada por triggers de base de datos.',
+    'features.f6.title': 'Rendimiento Ultrarrápido',
+    'features.f6.desc': 'Tiempos de respuesta inmediatos y navegación fluida en toda la app, incluso con miles de eventos y perfiles.',
 
     // Promotion Section Index
     'promo.title': 'Planes y Sistema de Promoción',
@@ -69,7 +69,7 @@ const GIGLY_TRANSLATIONS = {
     'promo.pro.name': 'Gigly PRO',
     'promo.pro.price': '3,33 €',
     'promo.pro.period': '/mes (Anual)',
-    'promo.pro.desc': 'Dashboard de analíticas avanzado, métricas de venta de boletos, demografía de seguidores y reportes.',
+    'promo.pro.desc': 'Dashboard de analíticas avanzado, métricas de clics en entradas, demografía de seguidores y reportes.',
     'promo.btn.compare': 'Ver Comparativa Detallada de Planes →',
 
     // Download CTA Index
@@ -105,7 +105,7 @@ const GIGLY_TRANSLATIONS = {
     'pricing.pro.trial': '<strong>14 días de prueba gratis</strong> — sin cobros hasta el día 15',
     'pricing.pro.f1': '<strong>Todo lo de Freemium incluido</strong> sin restricciones de uso.',
     'pricing.pro.f2': '<strong>Dashboard de Analíticas Avanzado:</strong> Seguimiento en tiempo real de visualizaciones, interacción y alcance.',
-    'pricing.pro.f3': '<strong>Métricas de Venta de Boletos:</strong> Rendimiento comercial de eventos creados.',
+    'pricing.pro.f3': '<strong>Métricas de Clics en Entradas:</strong> Rendimiento de los enlaces de entradas de tus eventos creados.',
     'pricing.pro.f4': '<strong>Demografía de Seguidores:</strong> Conoce la edad, ciudad y géneros preferidos de tu audiencia.',
     'pricing.pro.f5': '<strong>Band Inbox Colaborativo Ilimitado:</strong> Mensajería grupal con múltiples administradores.',
     'pricing.pro.f6': '<strong>Soporte Prioritario:</strong> Atención rápida por parte de nuestro equipo.',
@@ -130,7 +130,7 @@ const GIGLY_TRANSLATIONS = {
     'pricing.faq.q2': '¿Puedo cambiar de plan mensual a anual más tarde?',
     'pricing.faq.a2': 'Sí, puedes actualizar tu suscripción de mensual a anual en cualquier momento desde la sección de Ajustes dentro de la aplicación móvil y disfrutar del 33% de descuento anual.',
     'pricing.faq.q3': '¿Qué métodos de pago se aceptan?',
-    'pricing.faq.a3': 'Aceptamos tarjetas de crédito y débito principales (Visa, Mastercard, American Express), así como Apple Pay y Google Pay a través de la pasarela segura de Stripe.',
+    'pricing.faq.a3': 'Las suscripciones Gigly PRO y las promociones de eventos se gestionan mediante compras dentro de la app a través de Google Play (Android) y el App Store (iOS). Gigly no almacena ni ve los datos de tu tarjeta. Las entradas para conciertos se compran directamente en la boletería oficial enlazada desde cada evento.',
     'pricing.faq.q4': '¿Puedo usar Gigly gratis para siempre?',
     'pricing.faq.a4': 'Sí, el modo Freemium es totalmente gratuito y te permite crear tu perfil, publicar eventos, chatear y buscar músicos sin ningún límite de tiempo.',
 
@@ -212,18 +212,18 @@ const GIGLY_TRANSLATIONS = {
     // Features Section Index
     'features.title': 'Core Tech Capabilities',
     'features.desc': 'Next-generation technology engineered for the tempo of the independent music scene.',
-    'features.f1.title': 'Geo-Auditions (PostGIS)',
-    'features.f1.desc': 'Find nearby bands and musicians using high-performance spatial queries with exact coordinates and smart coverage radii.',
+    'features.f1.title': 'Smart Geolocation',
+    'features.f1.desc': 'Discover nearby bands, musicians, and concerts using proximity radius and city-based searches.',
     'features.f2.title': 'Band Inbox & WebSockets',
     'features.f2.desc': 'Real-time collaborative messaging. Manage your band’s shared inbox with multiple admins and instant notifications.',
-    'features.f3.title': 'Stripe Ticket Sales',
-    'features.f3.desc': 'Sell and process concert ticket payments directly inside the app safely and seamlessly via Stripe.',
+    'features.f3.title': 'Official Ticket Links',
+    'features.f3.desc': 'Find tickets for live concerts through direct links to each event’s official ticketing provider.',
     'features.f4.title': 'Real-Time PRO Analytics',
     'features.f4.desc': 'Track views, saves, ticket clicks, and follower demographic insights with dynamic charts.',
     'features.f5.title': 'Streaming Sync',
     'features.f5.desc': 'Connect YouTube, Spotify, and Apple Music to showcase your full musical catalog right on your profile.',
-    'features.f6.title': 'Ultra-Fast Counter Caching',
-    'features.f6.desc': 'Instant response times and silky-smooth navigation powered by database trigger-level counter caching.',
+    'features.f6.title': 'Ultra-Fast Performance',
+    'features.f6.desc': 'Instant response times and silky-smooth navigation across the app, even with thousands of events and profiles.',
 
     // Promotion Section Index
     'promo.title': 'Plans & Promotion System',
@@ -235,7 +235,7 @@ const GIGLY_TRANSLATIONS = {
     'promo.pro.name': 'Gigly PRO',
     'promo.pro.price': '€3.33',
     'promo.pro.period': '/month (Annual)',
-    'promo.pro.desc': 'Advanced analytics dashboard, ticket sales metrics, follower demographics, and exportable reports.',
+    'promo.pro.desc': 'Advanced analytics dashboard, ticket click metrics, follower demographics, and exportable reports.',
     'promo.btn.compare': 'View Detailed Plans Comparison →',
 
     // Download CTA Index
@@ -271,7 +271,7 @@ const GIGLY_TRANSLATIONS = {
     'pricing.pro.trial': '<strong>14-day free trial</strong> — no charges until day 15',
     'pricing.pro.f1': '<strong>Everything in Freemium included</strong> with zero restrictions.',
     'pricing.pro.f2': '<strong>Advanced Analytics Dashboard:</strong> Live monitoring of views, engagement, and reach.',
-    'pricing.pro.f3': '<strong>Ticket Sales Metrics:</strong> Commercial performance of your published events.',
+    'pricing.pro.f3': '<strong>Ticket Click Metrics:</strong> Performance of ticket links for your published events.',
     'pricing.pro.f4': '<strong>Follower Demographics:</strong> Discover audience age, location, and favorite genres.',
     'pricing.pro.f5': '<strong>Unlimited Collaborative Band Inbox:</strong> Shared inbox with multi-admin support.',
     'pricing.pro.f6': '<strong>Priority Support:</strong> Expedited assistance from our product team.',
@@ -296,7 +296,7 @@ const GIGLY_TRANSLATIONS = {
     'pricing.faq.q2': 'Can I switch from monthly to annual billing later?',
     'pricing.faq.a2': 'Yes! You can upgrade your subscription from monthly to annual at any time from your account settings and unlock the 33% annual discount.',
     'pricing.faq.q3': 'Which payment methods are accepted?',
-    'pricing.faq.a3': 'We accept major credit and debit cards (Visa, Mastercard, American Express), Apple Pay, and Google Pay through Stripe’s encrypted payment gateway.',
+    'pricing.faq.a3': 'Gigly PRO subscriptions and event promotions are handled through in-app purchases via Google Play (Android) and the Apple App Store (iOS). Gigly never stores or sees your card details. Concert tickets are purchased directly on the official ticketing provider linked from each event.',
     'pricing.faq.q4': 'Can I use Gigly for free forever?',
     'pricing.faq.a4': 'Yes! Freemium mode is 100% free forever and allows you to create your profile, publish events, chat, and find musicians with no time limits.',
 
@@ -369,7 +369,7 @@ const GIGLY_SHOWCASE_DATA = {
           'Filtrado por instrumentos y nivel de habilidad requeridos',
           'Enlaces de redirección directos a plataformas externas (YouTube)',
         ],
-        tags: ['Smart Matching', 'PostGIS', 'Enlaces a YouTube'],
+        tags: ['Smart Matching', 'Geolocation', 'Enlaces a YouTube'],
       },
       {
         id: 'bands_explore',
@@ -427,21 +427,21 @@ const GIGLY_SHOWCASE_DATA = {
           'Alternancia instantánea entre vista de Lista y Mapa',
           'Creación de nuevos eventos con el botón (+)',
         ],
-        tags: ['Events Engine', 'Stripe Tiering', 'Live Calendar'],
+        tags: ['Events Engine', 'Promotion Tiers', 'Live Calendar'],
       },
       {
         id: 'event_detail',
         name: 'Ficha de Evento (Tickets)',
         img: 'assets/screens/Eventdetailview.png',
-        badge: 'Ticketera Integrada',
-        title: 'Detalle de Concierto y Venta de Boletos',
-        desc: 'Consulta el cartel, recinto, horario, duración y compra tus entradas directamente desde la app con procesamiento seguro de Stripe.',
+        badge: 'Boletería Oficial',
+        title: 'Detalle de Concierto y Entradas',
+        desc: 'Consulta el cartel, recinto, horario y duración, y accede a las entradas mediante enlaces a la boletería oficial de cada evento.',
         features: [
-          'Botón Buy Tickets con precio asignado por el organizador y confirmación inmediata',
+          'Botón de entradas que abre la boletería oficial con el precio indicado por el organizador',
           'Guardado de eventos en favoritos',
           'Compartir evento en redes sociales y apps de mensajería',
         ],
-        tags: ['Stripe Checkout', 'Pago Seguro con Stripe', 'Social Share'],
+        tags: ['Ticket Links', 'Official Ticketing', 'Social Share'],
       },
       {
         id: 'map_pins',
@@ -539,7 +539,7 @@ const GIGLY_SHOWCASE_DATA = {
         img: 'assets/screens/Settingsview.png',
         badge: 'Preferencias & Legal',
         title: 'Configuración Integral de la App',
-        desc: 'Gestiona las notificaciones push, cambia o consulta tu plan de suscripción (Freemium / PRO), revisa facturas de Stripe y selecciona el idioma de la app.',
+        desc: 'Gestiona las notificaciones push, cambia o consulta tu plan de suscripción (Freemium / PRO), gestiona tus compras y selecciona el idioma de la app.',
         features: [
           'Gestión y cambio de plan de suscripción (Freemium vs Gigly PRO)',
           'Soporte multilingüe con opciones de idioma (Español e Inglés)',
@@ -592,7 +592,7 @@ const GIGLY_SHOWCASE_DATA = {
           'Filter by required instruments and skill level',
           'Direct redirection links to external platforms (YouTube)',
         ],
-        tags: ['Smart Matching', 'PostGIS', 'YouTube Links'],
+        tags: ['Smart Matching', 'Geolocation', 'YouTube Links'],
       },
       {
         id: 'bands_explore',
@@ -650,21 +650,21 @@ const GIGLY_SHOWCASE_DATA = {
           'Instant switching between List and Map views',
           'Create new events easily via the (+) button',
         ],
-        tags: ['Events Engine', 'Stripe Tiering', 'Live Calendar'],
+        tags: ['Events Engine', 'Promotion Tiers', 'Live Calendar'],
       },
       {
         id: 'event_detail',
         name: 'Event Details (Tickets)',
         img: 'assets/screens/Eventdetailview.png',
-        badge: 'Integrated Box Office',
-        title: 'Concert Details & Ticket Checkout',
-        desc: 'Check lineup, venue, schedule, duration, and buy tickets directly inside the app with secure Stripe checkout.',
+        badge: 'Official Ticketing',
+        title: 'Concert Details & Tickets',
+        desc: 'Check lineup, venue, schedule, and duration, then get tickets through links to each event’s official ticketing provider.',
         features: [
-          'Buy Tickets button with organizer pricing and instant confirmation',
+          'Get Ticket button opening the official provider with the organizer’s listed price',
           'Save events to your personal favorites',
           'Share events across social media and messaging apps',
         ],
-        tags: ['Stripe Checkout', 'Secure Stripe Payments', 'Social Share'],
+        tags: ['Ticket Links', 'Official Ticketing', 'Social Share'],
       },
       {
         id: 'map_pins',
@@ -762,7 +762,7 @@ const GIGLY_SHOWCASE_DATA = {
         img: 'assets/screens/Settingsview.png',
         badge: 'Preferences & Legal',
         title: 'Comprehensive App Settings',
-        desc: 'Manage push notifications, upgrade or view your subscription plan (Freemium / PRO), review Stripe invoices, and select your app language.',
+        desc: 'Manage push notifications, upgrade or view your subscription plan (Freemium / PRO), manage your purchases, and select your app language.',
         features: [
           'Subscription plan management (Freemium vs Gigly PRO)',
           'Multilingual support with language options (Spanish and English)',
@@ -795,21 +795,46 @@ const GiglyI18n = {
   currentLang: 'es',
 
   init() {
-    // Check localStorage, then browser language, fallback to 'es'
-    const savedLang = localStorage.getItem('gigly_lang');
-    if (savedLang && (savedLang === 'es' || savedLang === 'en')) {
-      this.currentLang = savedLang;
+    // Canonical language is determined by URL: /en* -> English, everything else -> Spanish.
+    // Pages without an /en counterpart (e.g. /ayuda) fall back to localStorage/browser language.
+    const path = window.location.pathname.replace(/\/+$/, '') || '/';
+    if (path === '/en' || path.startsWith('/en/')) {
+      this.currentLang = 'en';
+    } else if (document.querySelector('[data-i18n], [data-lang-content]')) {
+      this.currentLang = 'es';
     } else {
-      const browserLang = navigator.language || navigator.userLanguage || 'es';
-      this.currentLang = browserLang.toLowerCase().startsWith('en') ? 'en' : 'es';
+      const savedLang = localStorage.getItem('gigly_lang');
+      if (savedLang && (savedLang === 'es' || savedLang === 'en')) {
+        this.currentLang = savedLang;
+      } else {
+        const browserLang = navigator.language || navigator.userLanguage || 'es';
+        this.currentLang = browserLang.toLowerCase().startsWith('en') ? 'en' : 'es';
+      }
     }
 
+    document.documentElement.lang = this.currentLang;
     this.applyTranslations();
     this.updateSwitcherUI();
   },
 
   setLanguage(lang) {
     if (lang !== 'es' && lang !== 'en') return;
+
+    const path = window.location.pathname.replace(/\/+$/, '') || '/';
+    const isEnPath = path === '/en' || path.startsWith('/en/');
+
+    // Navigate between canonical ES and EN URLs so each language has its own indexable URL.
+    if (lang === 'en' && !isEnPath) {
+      const target = path === '/' ? '/en' : `/en${path}`;
+      window.location.href = `${target}${window.location.search}${window.location.hash}`;
+      return;
+    }
+    if (lang === 'es' && isEnPath) {
+      const target = path === '/en' ? '/' : path.replace(/^\/en/, '');
+      window.location.href = `${target}${window.location.search}${window.location.hash}`;
+      return;
+    }
+
     this.currentLang = lang;
     localStorage.setItem('gigly_lang', lang);
     document.documentElement.lang = lang;

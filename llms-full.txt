@@ -1,0 +1,52 @@
+# Gigly — Información completa para modelos de lenguaje
+
+Gigly es una red social y plataforma musical integral para músicos, bandas y público. Está disponible como aplicación móvil para Android en Google Play (com.gigly.app) y como sitio web oficial en https://gigly-app.com. Su misión es conectar a la escena musical independiente: músicos, bandas, salas y público, ofreciendo herramientas de descubrimiento, gestión de bandas, eventos y analíticas.
+
+## Qué hace Gigly
+
+Gigly reúne en una sola aplicación:
+
+1. **Perfil de músico**: nombre artístico, biografía, instrumentos con nivel de habilidad, géneros musicales, habilidades técnicas, influencias, equipamiento y enlaces a plataformas de streaming (Spotify, YouTube, Apple Music y otras). Los usuarios de Gigly PRO pueden mostrar un reproductor interactivo de Spotify en su perfil.
+2. **Descubrimiento de músicos**: búsqueda y filtros por instrumento, rol, género musical y ubicación geográfica.
+3. **Gestión de bandas**: creación de una banda por usuario, roles de Propietario, Administrador, Moderador y Miembro, invitación de integrantes (solo entre conexiones mutuas aceptadas), audiciones y postulaciones a vacantes, y transferencia segura de propiedad con verificación por código de 6 dígitos.
+4. **Band Inbox**: bandeja de entrada compartida de la banda con soporte multi-administrador para gestionar mensajes de salas y organizadores.
+5. **Eventos y conciertos**: creación y publicación de eventos con fecha, hora, sala, bandas participantes, precio opcional y enlace de boletería oficial. Los eventos publicados no se pueden editar; se pueden cancelar y crear de nuevo.
+6. **Mapa interactivo**: pines de eventos por proximidad con radio configurable, agrupación de eventos por sala y búsqueda por ciudad.
+7. **Entradas**: Gigly muestra la cartelera y enlaza a las boleterías oficiales de cada evento; la compra se completa en el sitio o la aplicación del proveedor de entradas. Gigly no vende ni procesa directamente las entradas de conciertos.
+8. **Mensajería**: chats directos (requieren conexión mutua aceptada), chats grupales y notas de voz de hasta 3 minutos.
+9. **Analíticas (Gigly PRO)**: visualizaciones, guardados, clics en entradas, curvas de engagement de 24 horas, tendencias mensuales, demografía de seguidores (edad, ciudad, géneros) y exportación de reportes. Las analíticas aplican al perfil del músico y a su banda.
+10. **Promoción de eventos**: tres niveles de visibilidad (Básico, Intermedio y Premium) con segmentación por géneros y ciudades y prioridad algorítmica. La duración contratada termina automáticamente al concluir el evento.
+
+## Planes y precios
+
+- **Freemium**: gratuito para siempre. Incluye perfil completo, búsqueda global, mensajería, creación de eventos, creación/gestión de banda y postulación a audiciones.
+- **Gigly PRO**: suscripción dentro de la app. 4,99 €/mes o 39,99 €/año (equivalente a 3,33 €/mes). Incluye 14 días de prueba gratuita, analíticas avanzadas, demografía de seguidores, Band Inbox ilimitado, soporte prioritario y reproductor de Spotify en el perfil.
+- Los pagos de suscripciones y promociones se procesan mediante compras dentro de la app a través de Google Play (Android) y el App Store (iOS). Gigly no almacena datos de tarjetas.
+
+## Reglas y detalles de uso relevantes
+
+- Edad mínima: 16 años.
+- Cada usuario solo puede pertenecer o administrar una banda activa.
+- Los mensajes directos privados requieren que ambas partes hayan aceptado conectar.
+- Los eventos publicados no se pueden editar; deben cancelarse y crearse de nuevo.
+- La app está disponible en 10 idiomas: español, inglés, portugués, francés, alemán, italiano, ruso, chino, hindi e indonesio.
+- Gigly no incluye anuncios de terceros ni vende datos de usuarios.
+
+## Enlaces oficiales
+
+- Sitio web: https://gigly-app.com/
+- Planes y precios: https://gigly-app.com/planes
+- Centro de ayuda: https://gigly-app.com/ayuda
+- Términos de Servicio: https://gigly-app.com/terminos-de-servicio
+- Política de Privacidad: https://gigly-app.com/politica-de-privacidad
+- Política de Cookies: https://gigly-app.com/politica-de-cookies
+- Eliminación de cuenta: https://gigly-app.com/eliminacion-de-cuenta
+- English home: https://gigly-app.com/en
+- English plans: https://gigly-app.com/en/planes
+- Google Play: https://play.google.com/store/apps/details?id=com.gigly.app
+- App Store: próximamente
+
+## Contacto
+
+- Soporte: support@gigly-app.com
+- Privacidad: privacy@gigly-app.com

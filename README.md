@@ -22,7 +22,13 @@ Gigly is the ultimate platform for live music discovery, band management, and pr
 - `styles.css` - Unified design system tokens and glassmorphism styling
 - `wrangler.jsonc` - Cloudflare Workers deployment configuration (Static Assets)
 - `_redirects` - Cloudflare canonical 301 redirects, clean URLs, and reverse proxy for event sharing
-- `_headers` - Cloudflare HTTP headers for deep linking (.well-known)
+- `_headers` - Cloudflare HTTP headers for deep linking (.well-known), security headers, and noindex rules
+- `robots.txt` - Crawler policy: AI search/answer bots allowed, AI training-only bots blocked
+- `sitemap.xml` - Canonical ES/EN sitemap with `hreflang` alternates
+- `llms.txt` / `llms-full.txt` - Curated index and full reference for language models (GEO)
+- `en/` - Static English pages generated from `i18n.js` and the bilingual legal pages
+- `scripts/build-en.mjs` - Regenerates `en/` and injects `hreflang` into ES pages (`node scripts/build-en.mjs`)
+- `scripts/indexnow-ping.mjs` - Submits sitemap URLs to IndexNow after a deploy (`node scripts/indexnow-ping.mjs`)
 
 ## 📄 License
 This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.

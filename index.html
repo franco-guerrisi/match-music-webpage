@@ -10,13 +10,90 @@
   <meta name="description"
     content="Gigly es la aplicación móvil definitiva para el descubrimiento musical, gestión de bandas, eventos y analíticas profesionales. Únete a la red independiente." />
 
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="theme-color" content="#ea580c" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+
   <!-- SEO & Open Graph -->
   <link rel="canonical" href="https://gigly-app.com/" />
+  <link rel="alternate" hreflang="es" href="https://gigly-app.com/" />
+  <link rel="alternate" hreflang="en" href="https://gigly-app.com/en" />
+  <link rel="alternate" hreflang="x-default" href="https://gigly-app.com/" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://gigly-app.com/" />
+  <meta property="og:site_name" content="Gigly" />
+  <meta property="og:locale" content="es_ES" />
+  <meta property="og:locale:alternate" content="en_US" />
   <meta property="og:title" content="Gigly - Tu Carrera Musical al Siguiente Nivel" />
   <meta property="og:description"
     content="Gigly es la aplicación móvil definitiva para el descubrimiento musical, gestión de bandas, eventos y analíticas profesionales." />
+  <meta property="og:image" content="https://gigly-app.com/assets/og/og-default.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Gigly — La red social y plataforma musical para músicos, bandas y eventos en vivo" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Gigly - Tu Carrera Musical al Siguiente Nivel" />
+  <meta name="twitter:description"
+    content="Descubre conciertos locales, conecta con bandas, gestiona tu proyecto musical y promociona tus eventos con Gigly." />
+  <meta name="twitter:image" content="https://gigly-app.com/assets/og/og-default.png" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://gigly-app.com/#organization",
+        "name": "Gigly",
+        "legalName": "Gigly Inc.",
+        "url": "https://gigly-app.com/",
+        "logo": "https://gigly-app.com/assets/apple-touch-icon.png",
+        "description": "Gigly es la red social y plataforma musical integral para conectar músicos, gestionar bandas y promocionar eventos en vivo.",
+        "email": "support@gigly-app.com",
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "contactType": "customer support",
+            "email": "support@gigly-app.com",
+            "availableLanguage": ["es", "en"]
+          }
+        ],
+        "sameAs": [
+          "https://play.google.com/store/apps/details?id=com.gigly.app"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://gigly-app.com/#website",
+        "url": "https://gigly-app.com/",
+        "name": "Gigly",
+        "description": "Gigly es la red social y plataforma musical integral para conectar músicos, gestionar bandas y promocionar eventos en vivo.",
+        "inLanguage": ["es", "en"],
+        "publisher": { "@id": "https://gigly-app.com/#organization" }
+      },
+      {
+        "@type": "MobileApplication",
+        "@id": "https://gigly-app.com/#app",
+        "name": "Gigly",
+        "url": "https://gigly-app.com/",
+        "operatingSystem": "Android",
+        "applicationCategory": "MusicApplication",
+        "description": "Aplicación móvil para músicos, bandas y amantes de la música en vivo: descubre conciertos cerca de ti, conecta con músicos, gestiona tu banda, comparte eventos y consulta analíticas.",
+        "downloadUrl": "https://play.google.com/store/apps/details?id=com.gigly.app",
+        "installUrl": "https://play.google.com/store/apps/details?id=com.gigly.app",
+        "publisher": { "@id": "https://gigly-app.com/#organization" },
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "EUR",
+          "description": "Plan Freemium gratuito. Gigly PRO disponible como suscripción dentro de la app (desde 4,99 €/mes o 39,99 €/año) con 14 días de prueba."
+        }
+      }
+    ]
+  }
+  </script>
 
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -225,10 +302,9 @@
         <div class="feature-icon">
           <span class="material-symbols-rounded">explore</span>
         </div>
-        <h3 data-i18n="features.f1.title">Geo-Audiciones (PostGIS)</h3>
+        <h3 data-i18n="features.f1.title">Geolocalización Inteligente</h3>
         <p data-i18n="features.f1.desc">
-          Encuentra bandas y músicos cercanos con búsquedas espaciales optimizadas por coordenadas exactas y radios de
-          cobertura inteligentes.
+          Descubre bandas, músicos y conciertos cerca de ti con búsquedas por radio de proximidad y tu ciudad.
         </p>
       </div>
 
@@ -249,10 +325,9 @@
         <div class="feature-icon">
           <span class="material-symbols-rounded">confirmation_number</span>
         </div>
-        <h3 data-i18n="features.f3.title">Venta de Boletos con Stripe</h3>
+        <h3 data-i18n="features.f3.title">Entradas a Boleterías Oficiales</h3>
         <p data-i18n="features.f3.desc">
-          Procesa los pagos de las entradas para tus conciertos directamente en la app de forma rápida y segura a través
-          de Stripe.
+          Encuentra las entradas de tus conciertos con enlaces directos a las boleterías oficiales de cada evento.
         </p>
       </div>
 
@@ -284,10 +359,9 @@
         <div class="feature-icon">
           <span class="material-symbols-rounded">bolt</span>
         </div>
-        <h3 data-i18n="features.f6.title">Counter Caching Ultrarrápido</h3>
+        <h3 data-i18n="features.f6.title">Rendimiento Ultrarrápido</h3>
         <p data-i18n="features.f6.desc">
-          Tiempos de respuesta inmediatos y navegación fluida mediante sincronización optimizada por triggers de base de
-          datos.
+          Tiempos de respuesta inmediatos y navegación fluida en toda la app, incluso con miles de eventos y perfiles.
         </p>
       </div>
     </div>
@@ -316,7 +390,7 @@
           <span data-i18n="promo.pro.price">3,33 €</span>
           <span style="font-size: 0.8rem; color: var(--text-secondary)" data-i18n="promo.pro.period">/mes (Anual)</span>
         </div>
-        <p data-i18n="promo.pro.desc">Dashboard de analíticas avanzado, métricas de venta de boletos, demografía de seguidores y reportes.</p>
+        <p data-i18n="promo.pro.desc">Dashboard de analíticas avanzado, métricas de clics en entradas, demografía de seguidores y reportes.</p>
       </div>
     </div>
 
@@ -389,8 +463,6 @@
   <!-- Scripts -->
   <script src="i18n.js"></script>
   <script src="app.js"></script>
-  <!-- Skimlinks Tracking -->
-  <script type="text/javascript" src="https://s.skimresources.com/js/309003X1797331.skimlinks.js"></script>
 </body>
 
 </html>
