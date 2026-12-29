@@ -130,6 +130,8 @@ def chrome(lang, alt_href):
           <a href="{"/blog" if es else "/en/blog"}">Blog</a>
           <a href="/guias">{"Guías" if es else "Guides"}</a>
           <a href="/ayuda">{"Centro de Ayuda" if es else "Help Center"}</a>
+          <a href="https://apps.apple.com/app/id6832022939" target="_blank" rel="noopener noreferrer">App Store (iOS)</a>
+          <a href="https://play.google.com/store/apps/details?id=com.gigly.app" target="_blank" rel="noopener noreferrer">Google Play</a>
         </div>
         <div class="link-group">
           <h4>Legal</h4>

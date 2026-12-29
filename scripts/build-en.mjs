@@ -264,7 +264,10 @@ function homeJsonLdEn() {
             availableLanguage: ['es', 'en'],
           },
         ],
-        sameAs: ['https://play.google.com/store/apps/details?id=com.gigly.app'],
+        sameAs: [
+          'https://play.google.com/store/apps/details?id=com.gigly.app',
+          'https://apps.apple.com/app/id6832022939',
+        ],
       },
       {
         '@type': 'WebSite',
@@ -277,7 +280,7 @@ function homeJsonLdEn() {
       },
       {
         '@type': 'MobileApplication',
-        '@id': 'https://gigly-app.com/#app',
+        '@id': 'https://gigly-app.com/#app-android',
         name: 'Gigly',
         url: 'https://gigly-app.com/',
         operatingSystem: 'Android',
@@ -286,6 +289,26 @@ function homeJsonLdEn() {
           'Mobile app for musicians, bands, and live music fans: discover nearby concerts, connect with musicians, manage your band, share events, and view analytics.',
         downloadUrl: 'https://play.google.com/store/apps/details?id=com.gigly.app',
         installUrl: 'https://play.google.com/store/apps/details?id=com.gigly.app',
+        publisher: { '@id': 'https://gigly-app.com/#organization' },
+        offers: {
+          '@type': 'Offer',
+          price: '0',
+          priceCurrency: 'EUR',
+          description:
+            'Free Freemium plan. Gigly PRO available as an in-app subscription (from €4.99/month or €39.99/year) with a 14-day free trial.',
+        },
+      },
+      {
+        '@type': 'MobileApplication',
+        '@id': 'https://gigly-app.com/#app-ios',
+        name: 'Gigly',
+        url: 'https://gigly-app.com/',
+        operatingSystem: 'iOS',
+        applicationCategory: 'MusicApplication',
+        description:
+          'Mobile app for musicians, bands, and live music fans: discover nearby concerts, connect with musicians, manage your band, share events, and view analytics.',
+        downloadUrl: 'https://apps.apple.com/app/id6832022939',
+        installUrl: 'https://apps.apple.com/app/id6832022939',
         publisher: { '@id': 'https://gigly-app.com/#organization' },
         offers: {
           '@type': 'Offer',

@@ -158,6 +158,8 @@ function renderChrome(lang) {
           <a href="${es ? '/conciertos' : '/en/concerts'}">${es ? 'Conciertos' : 'Concerts'}</a>
           <a href="/ayuda">${es ? 'Centro de Ayuda' : 'Help Center'}</a>
           <a href="/guias">${es ? 'Guías' : 'Guides'}</a>
+          <a href="https://apps.apple.com/app/id6832022939" target="_blank" rel="noopener noreferrer">App Store (iOS)</a>
+          <a href="https://play.google.com/store/apps/details?id=com.gigly.app" target="_blank" rel="noopener noreferrer">Google Play</a>
         </div>
         <div class="link-group">
           <h4>${es ? 'Legal' : 'Legal'}</h4>

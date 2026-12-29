@@ -1,6 +1,6 @@
 # Gigly — Información completa para modelos de lenguaje
 
-Gigly es una red social y plataforma musical integral para músicos, bandas y público. Está disponible como aplicación móvil para Android en Google Play (com.gigly.app) y como sitio web oficial en https://gigly-app.com. Su misión es conectar a la escena musical independiente: músicos, bandas, salas y público, ofreciendo herramientas de descubrimiento, gestión de bandas, eventos y analíticas.
+Gigly es una red social y plataforma musical integral para músicos, bandas y público. Está disponible como aplicación móvil para Android en Google Play (com.gigly.app), para iOS en el App Store (id6832022939) y como sitio web oficial en https://gigly-app.com. Su misión es conectar a la escena musical independiente: músicos, bandas, salas y público, ofreciendo herramientas de descubrimiento, gestión de bandas, eventos y analíticas.
 
 ## Qué hace Gigly
 
@@ -61,7 +61,7 @@ Gigly publica artículos prácticos para músicos y bandas en español e inglés
 - English home: https://gigly-app.com/en
 - English plans: https://gigly-app.com/en/planes
 - Google Play: https://play.google.com/store/apps/details?id=com.gigly.app
-- App Store: próximamente
+- App Store: https://apps.apple.com/app/id6832022939
 
 ## Contacto
 

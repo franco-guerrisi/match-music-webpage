@@ -2,7 +2,7 @@
 
 > Gigly es la red social y plataforma musical para músicos, bandas y público: descubre conciertos en vivo, conecta con músicos, gestiona tu banda y promociona tus eventos.
 
-Gigly está disponible como aplicación móvil para Android en Google Play y tiene versión web informativa en español e inglés. Su objetivo es conectar a músicos, bandas, salas y público de la escena musical independiente, con herramientas profesionales de descubrimiento, gestión y analíticas.
+Gigly está disponible como aplicación móvil para Android en Google Play y para iOS en el App Store, y tiene versión web informativa en español e inglés. Su objetivo es conectar a músicos, bandas, salas y público de la escena musical independiente, con herramientas profesionales de descubrimiento, gestión y analíticas.
 
 ## Producto
 
@@ -62,7 +62,7 @@ Gigly está disponible como aplicación móvil para Android en Google Play y tie
 ## Tiendas
 
 - [Gigly en Google Play](https://play.google.com/store/apps/details?id=com.gigly.app): Aplicación para Android.
-- App Store (iOS): próximamente.
+- [Gigly en App Store](https://apps.apple.com/app/id6832022939): Aplicación para iOS.
 
 ## English
 
@@ -72,6 +72,7 @@ Gigly está disponible como aplicación móvil para Android en Google Play y tie
 - [Privacy Policy](https://gigly-app.com/en/politica-de-privacidad)
 - [Cookie Policy](https://gigly-app.com/en/politica-de-cookies)
 - [Account & Data Deletion](https://gigly-app.com/en/eliminacion-de-cuenta)
+- [Gigly on the App Store](https://apps.apple.com/app/id6832022939): iOS app.
 
 ## Legal
 
