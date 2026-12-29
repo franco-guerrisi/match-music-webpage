@@ -27,7 +27,9 @@ Gigly is the ultimate platform for live music discovery, band management, and pr
 - `sitemap.xml` - Canonical ES/EN sitemap with `hreflang` alternates
 - `llms.txt` / `llms-full.txt` - Curated index and full reference for language models (GEO)
 - `en/` - Static English pages generated from `i18n.js` and the bilingual legal pages
+- `guias/` - Public help guides generated from `docs/help-center` markdown
 - `scripts/build-en.mjs` - Regenerates `en/` and injects `hreflang` into ES pages (`node scripts/build-en.mjs`)
+- `scripts/build-guides.py` - Regenerates `guias/` from `docs/help-center` (`python scripts/build-guides.py`)
 - `scripts/indexnow-ping.mjs` - Submits sitemap URLs to IndexNow after a deploy (`node scripts/indexnow-ping.mjs`)
 
 ## 📄 License

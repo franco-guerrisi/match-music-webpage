@@ -9,6 +9,24 @@ Gigly está disponible como aplicación móvil para Android en Google Play y tie
 - [Gigly](https://gigly-app.com/): Presentación de la aplicación, capturas reales, funciones y descarga.
 - [Planes y precios](https://gigly-app.com/planes): Comparativa del plan Freemium gratuito y Gigly PRO (4,99 €/mes o 39,99 €/año, con 14 días de prueba).
 - [Centro de ayuda](https://gigly-app.com/ayuda): Guías paso a paso sobre perfil de músico, bandas, eventos, mapa, promociones y Gigly PRO.
+- [Guías de Gigly](https://gigly-app.com/guias): Índice de todas las guías detalladas de uso de la aplicación.
+
+## Guías detalladas
+
+- [Configurar tu Perfil de Músico](https://gigly-app.com/guias/perfil-de-musico)
+- [Búsqueda y Conexión de Músicos](https://gigly-app.com/guias/explorar-musicos)
+- [Crear y Administrar una Banda](https://gigly-app.com/guias/crear-y-gestionar-bandas)
+- [Buzón de Banda (Band Inbox)](https://gigly-app.com/guias/band-inbox)
+- [Roles, Permisos y Transferencia](https://gigly-app.com/guias/roles-y-transferencia)
+- [Publicar y Gestionar Eventos](https://gigly-app.com/guias/publicar-eventos)
+- [Explorar Eventos en el Mapa](https://gigly-app.com/guias/mapa-y-geolocalizacion)
+- [Entradas y Proveedores de Boletería](https://gigly-app.com/guias/venta-y-precios-de-entradas)
+- [Niveles de Promoción](https://gigly-app.com/guias/niveles-de-visibilidad)
+- [Sistema de Ranking y Recomendación](https://gigly-app.com/guias/algoritmo-de-ranking)
+- [Chats Directos, Grupos y Notas de Voz](https://gigly-app.com/guias/chats-y-notas-de-voz)
+- [Suite de Analíticas Avanzadas de Gigly PRO](https://gigly-app.com/guias/beneficios-y-analiticas)
+- [Gestión de Suscripción y Restaurar Compras](https://gigly-app.com/guias/restaurar-compras)
+- [Preguntas Frecuentes](https://gigly-app.com/guias/preguntas-frecuentes)
 
 ## Funciones principales
 

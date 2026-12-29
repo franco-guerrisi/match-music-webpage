@@ -35,6 +35,7 @@ Gigly reúne en una sola aplicación:
 ## Enlaces oficiales
 
 - Sitio web: https://gigly-app.com/
+- Guías de uso: https://gigly-app.com/guias
 - Planes y precios: https://gigly-app.com/planes
 - Centro de ayuda: https://gigly-app.com/ayuda
 - Términos de Servicio: https://gigly-app.com/terminos-de-servicio

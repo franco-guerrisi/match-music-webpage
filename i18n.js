@@ -14,6 +14,8 @@ const GIGLY_TRANSLATIONS = {
     'nav.download': 'Descargar App',
     'nav.terms': 'Términos de Servicio',
     'nav.privacy': 'Privacidad',
+    'nav.help': 'Centro de Ayuda',
+    'nav.guides': 'Guías',
 
     // Hero Index
     'hero.badge': 'Optimizado para iOS y Android ⚡',
@@ -180,6 +182,8 @@ const GIGLY_TRANSLATIONS = {
     'nav.download': 'Download App',
     'nav.terms': 'Terms of Service',
     'nav.privacy': 'Privacy',
+    'nav.help': 'Help Center',
+    'nav.guides': 'Guides',
 
     // Hero Index
     'hero.badge': 'Optimized for iOS & Android ⚡',

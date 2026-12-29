@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#ea580c" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet" />
+    <link rel="stylesheet" href="/styles.css" />
+    <title>Guías de Gigly - Tutoriales y Ayuda Oficial</title>
+    <meta name="description" content="Guías oficiales de Gigly: perfil de músico, gestión de bandas, eventos, promociones, mensajería y Gigly PRO." />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link rel="canonical" href="https://gigly-app.com/guias" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://gigly-app.com/guias" />
+    <meta property="og:site_name" content="Gigly" />
+    <meta property="og:locale" content="es_ES" />
+    <meta property="og:title" content="Guías de Gigly - Tutoriales y Ayuda Oficial" />
+    <meta property="og:description" content="Guías oficiales de Gigly: perfil de músico, gestión de bandas, eventos, promociones, mensajería y Gigly PRO." />
+    <meta property="og:image" content="https://gigly-app.com/assets/og/og-default.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Guías de Gigly - Tutoriales y Ayuda Oficial" />
+    <meta name="twitter:description" content="Guías oficiales de Gigly: perfil de músico, gestión de bandas, eventos, promociones, mensajería y Gigly PRO." />
+    <meta name="twitter:image" content="https://gigly-app.com/assets/og/og-default.png" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "Guías de Gigly",
+  "description": "Guías oficiales de Gigly: perfil de músico, gestión de bandas, eventos, promociones, mensajería y Gigly PRO.",
+  "url": "https://gigly-app.com/guias",
+  "inLanguage": "es",
+  "isPartOf": {
+    "@id": "https://gigly-app.com/#website"
+  }
+}
+    </script>
+    <style>
+      .guide-page {
+        background:
+          radial-gradient(circle at 22% 0%, rgba(234, 88, 12, 0.14), transparent 42%),
+          var(--bg-color);
+        min-height: 100vh;
+        padding: calc(84px + 24px) 20px 72px;
+      }
+      .guide-shell {
+        max-width: 780px;
+        margin: 0 auto;
+        background: linear-gradient(180deg, rgba(30, 20, 15, 0.78), rgba(18, 12, 10, 0.86));
+        border: 1px solid rgba(234, 88, 12, 0.18);
+        border-radius: 24px;
+        padding: clamp(24px, 5vw, 48px);
+        box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+      }
+      .guide-breadcrumb {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        align-items: center;
+        font-size: 0.86rem;
+        color: var(--text-secondary);
+        margin-bottom: 18px;
+      }
+      .guide-breadcrumb a { color: var(--primary-light); text-decoration: none; }
+      .guide-breadcrumb a:hover { text-decoration: underline; }
+      .guide-kicker {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        font-size: 0.78rem;
+        font-weight: 700;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        color: var(--primary-light);
+        background: rgba(234, 88, 12, 0.12);
+        border: 1px solid rgba(234, 88, 12, 0.28);
+        border-radius: 999px;
+        padding: 6px 14px;
+        margin-bottom: 16px;
+      }
+      .guide-title {
+        font-size: clamp(2rem, 5vw, 2.75rem);
+        line-height: 1.12;
+        margin-bottom: 12px;
+        color: #fff;
+      }
+      .guide-desc {
+        color: var(--text-secondary);
+        font-size: 1.05rem;
+        margin-bottom: 28px;
+      }
+      .guide-body { color: #e7e5e4; font-size: 1rem; }
+      .guide-body h2 {
+        font-size: 1.45rem;
+        margin: 34px 0 12px;
+        padding-top: 18px;
+        border-top: 1px solid rgba(255, 255, 255, 0.08);
+        color: #fff;
+      }
+      .guide-body h3 { font-size: 1.2rem; margin: 28px 0 10px; color: var(--primary-light); }
+      .guide-body h4 { font-size: 1.05rem; margin: 20px 0 8px; color: #fff; }
+      .guide-body p { margin: 12px 0; line-height: 1.75; }
+      .guide-body ul, .guide-body ol { margin: 12px 0 18px 22px; }
+      .guide-body li { margin: 6px 0; line-height: 1.7; }
+      .guide-body a { color: var(--primary-light); text-decoration: underline; }
+      .guide-body code {
+        background: rgba(255, 255, 255, 0.08);
+        border-radius: 6px;
+        padding: 1px 6px;
+        font-size: 0.9em;
+        color: #fed7aa;
+      }
+      .guide-body hr { border: 0; border-top: 1px solid rgba(255, 255, 255, 0.08); margin: 26px 0; }
+      .guide-body strong { color: #fff; }
+      .guide-table-wrap { overflow-x: auto; margin: 18px 0 24px; }
+      .guide-body table { width: 100%; border-collapse: collapse; min-width: 560px; font-size: 0.94rem; }
+      .guide-body th, .guide-body td { text-align: left; padding: 10px 12px; border: 1px solid rgba(255, 255, 255, 0.1); vertical-align: top; }
+      .guide-body th { background: rgba(234, 88, 12, 0.14); color: #fff; }
+      .guide-related {
+        margin-top: 36px;
+        padding-top: 22px;
+        border-top: 1px solid rgba(255, 255, 255, 0.08);
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+      }
+      .guide-related a {
+        color: #fff;
+        text-decoration: none;
+        background: rgba(234, 88, 12, 0.16);
+        border: 1px solid rgba(234, 88, 12, 0.34);
+        border-radius: 999px;
+        padding: 9px 16px;
+        font-size: 0.9rem;
+        font-weight: 600;
+      }
+      .guide-related a:hover { background: rgba(234, 88, 12, 0.28); }
+      .guides-hero { max-width: 860px; margin: 0 auto 36px; text-align: center; }
+      .guides-hero h1 { font-size: clamp(2.2rem, 6vw, 3.2rem); margin-bottom: 14px; }
+      .guides-hero p { color: var(--text-secondary); font-size: 1.05rem; }
+      .guides-section { max-width: 980px; margin: 0 auto 40px; }
+      .guides-section h2 { font-size: 1.5rem; margin-bottom: 16px; color: #fff; }
+      .guides-grid { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+      .guide-card {
+        display: block;
+        text-decoration: none;
+        background: rgba(30, 20, 15, 0.78);
+        border: 1px solid rgba(234, 88, 12, 0.18);
+        border-radius: 18px;
+        padding: 20px;
+        transition: var(--transition);
+      }
+      .guide-card:hover { border-color: rgba(234, 88, 12, 0.5); transform: translateY(-2px); }
+      .guide-card h3 { font-size: 1.08rem; color: #fff; margin-bottom: 8px; }
+      .guide-card p { font-size: 0.92rem; color: var(--text-secondary); line-height: 1.55; }
+      .guide-card span { display: inline-block; margin-top: 12px; color: var(--primary-light); font-weight: 600; font-size: 0.88rem; }
+      @media (max-width: 720px) {
+        .guide-page { padding-top: calc(72px + 20px); }
+        .nav-links { display: none; }
+      }
+    </style>
+</head>
+<body>
+  <nav class="navbar glass">
+    <div class="nav-content">
+      <a href="/" class="logo">
+        <span class="material-symbols-rounded logo-icon">graphic_eq</span>
+        Gigly
+      </a>
+      <div class="nav-links">
+        <a href="/">Inicio</a>
+        <a href="/#features">Características</a>
+        <a href="/planes">Planes &amp; Precios</a>
+        <a href="/ayuda">Ayuda</a>
+        <a href="/guias" style="color: var(--primary-light); font-weight: 700;">Guías</a>
+      </div>
+      <div class="nav-actions">
+        <a href="https://play.google.com/store/apps/details?id=com.gigly.app" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Descargar App</a>
+      </div>
+      <button class="menu-btn material-symbols-rounded" aria-label="Abrir menú">menu</button>
+    </div>
+  </nav>
+  <main class="guide-page">
+    <header class="guides-hero">
+      <div class="guide-kicker">Centro de Ayuda</div>
+      <h1>Guías de Gigly</h1>
+      <p>Aprende paso a paso a usar Gigly: configura tu perfil, gestiona tu banda, publica eventos, entiende las promociones y saca partido a Gigly PRO.</p>
+    </header>
+    <section class="guides-section">
+      <h2>🚀 Primeros Pasos</h2>
+      <div class="guides-grid">
+        <a class="guide-card" href="/guias/perfil-de-musico">
+          <h3>Configurar tu Perfil de Músico</h3>
+          <p>Configura tu perfil, instrumentos y reproductor de Spotify.</p>
+          <span>Leer guía →</span>
+        </a>
+        <a class="guide-card" href="/guias/explorar-musicos">
+          <h3>Búsqueda y Conexión de Músicos</h3>
+          <p>Filtros de búsqueda, conexiones, seguimiento y mensajes directos.</p>
+          <span>Leer guía →</span>
+        </a>
+      </div>
+    </section>
+    <section class="guides-section">
+      <h2>🎸 Gestión de Bandas</h2>
+      <div class="guides-grid">
+        <a class="guide-card" href="/guias/crear-y-gestionar-bandas">
+          <h3>Crear y Administrar una Banda</h3>
+          <p>Crea tu banda, invita conexiones y gestiona sus miembros.</p>
+          <span>Leer guía →</span>
+        </a>
+        <a class="guide-card" href="/guias/band-inbox">
+          <h3>Buzón de Banda (Band Inbox)</h3>
+          <p>Buzón compartido de la banda para mensajes de salas y organizadores.</p>
+          <span>Leer guía →</span>
+        </a>
+        <a class="guide-card" href="/guias/roles-y-transferencia">
+          <h3>Roles, Permisos y Transferencia de Banda</h3>
+          <p>Permisos de cada rol y transferencia segura de la propiedad.</p>
+          <span>Leer guía →</span>
+        </a>
+      </div>
+    </section>
+    <section class="guides-section">
+      <h2>🎪 Eventos y Conciertos</h2>
+      <div class="guides-grid">
+        <a class="guide-card" href="/guias/publicar-eventos">
+          <h3>Publicar y Gestionar Eventos</h3>
+          <p>Publica eventos, invita artistas y entiende la política de no edición.</p>
+          <span>Leer guía →</span>
+        </a>
+        <a class="guide-card" href="/guias/mapa-y-geolocalizacion">
+          <h3>Explorar Eventos en el Mapa</h3>
+          <p>Descubre conciertos cercanos en el mapa interactivo.</p>
+          <span>Leer guía →</span>
+        </a>
+        <a class="guide-card" href="/guias/venta-y-precios-de-entradas">
+          <h3>Entradas y Proveedores de Boletería</h3>
+          <p>Precios y enlaces a boleterías oficiales.</p>
+          <span>Leer guía →</span>
+        </a>
+      </div>
+    </section>
+    <section class="guides-section">
+      <h2>📣 Promoción y Visibilidad</h2>
+      <div class="guides-grid">
+        <a class="guide-card" href="/guias/niveles-de-visibilidad">
+          <h3>Niveles de Promoción de Eventos</h3>
+          <p>Niveles Básico, Intermedio y Premium.</p>
+          <span>Leer guía →</span>
+        </a>
+        <a class="guide-card" href="/guias/algoritmo-de-ranking">
+          <h3>Sistema de Ranking y Recomendación</h3>
+          <p>Cómo se ordenan y recomiendan los eventos.</p>
+          <span>Leer guía →</span>
+        </a>
+      </div>
+    </section>
+    <section class="guides-section">
+      <h2>💬 Mensajería</h2>
+      <div class="guides-grid">
+        <a class="guide-card" href="/guias/chats-y-notas-de-voz">
+          <h3>Chats Directos, Grupos y Notas de Voz</h3>
+          <p>Chats directos, grupos, notas de voz y reacciones.</p>
+          <span>Leer guía →</span>
+        </a>
+      </div>
+    </section>
+    <section class="guides-section">
+      <h2>⭐ Gigly PRO</h2>
+      <div class="guides-grid">
+        <a class="guide-card" href="/guias/beneficios-y-analiticas">
+          <h3>Suite de Analíticas Avanzadas de Gigly PRO</h3>
+          <p>Analíticas avanzadas, demografía y reportes.</p>
+          <span>Leer guía →</span>
+        </a>
+        <a class="guide-card" href="/guias/restaurar-compras">
+          <h3>Gestión de Suscripción y Restaurar Compras</h3>
+          <p>Recupera tu suscripción en otro dispositivo.</p>
+          <span>Leer guía →</span>
+        </a>
+      </div>
+    </section>
+    <section class="guides-section">
+      <h2>❓ Ayuda y FAQ</h2>
+      <div class="guides-grid">
+        <a class="guide-card" href="/guias/preguntas-frecuentes">
+          <h3>Preguntas Frecuentes (FAQ)</h3>
+          <p>Respuestas rápidas a las consultas más habituales.</p>
+          <span>Leer guía →</span>
+        </a>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-brand">
+        <div class="logo">
+          <span class="material-symbols-rounded logo-icon">graphic_eq</span>
+          Gigly
+        </div>
+        <p>Construido para el ritmo de la industria musical independiente.</p>
+      </div>
+      <div class="footer-links">
+        <div class="link-group">
+          <h4>Navegación</h4>
+          <a href="/">Inicio</a>
+          <a href="/planes">Planes &amp; Precios</a>
+          <a href="/ayuda">Centro de Ayuda</a>
+          <a href="/guias">Guías</a>
+        </div>
+        <div class="link-group">
+          <h4>Legal</h4>
+          <a href="/terminos-de-servicio">Términos de Servicio</a>
+          <a href="/politica-de-privacidad">Política de Privacidad</a>
+          <a href="/politica-de-privacidad#cookies">Política de Cookies</a>
+        </div>
+        <div class="link-group">
+          <h4>Contacto &amp; Soporte</h4>
+          <a href="mailto:support@gigly-app.com" style="color: var(--primary-light)">support@gigly-app.com</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Gigly Inc. (Gigly). Todos los derechos reservados.</p>
+    </div>
+  </footer>
+  <script src="/app.js"></script>
+</body>
+</html>
