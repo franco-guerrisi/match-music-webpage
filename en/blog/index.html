@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#ea580c" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet" />
+    <link rel="stylesheet" href="/styles.css" />
+    <title>Gigly Blog</title>
+    <meta name="description" content="Articles about bands, live concerts, music promotion, and tools for independent musicians." />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link rel="canonical" href="https://gigly-app.com/en/blog" />
+    <link rel="alternate" hreflang="es" href="https://gigly-app.com/blog" />
+    <link rel="alternate" hreflang="en" href="https://gigly-app.com/en/blog" />
+    <link rel="alternate" hreflang="x-default" href="https://gigly-app.com/blog" />
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content="https://gigly-app.com/en/blog" />
+    <meta property="og:site_name" content="Gigly" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:locale:alternate" content="es_ES" />
+    <meta property="og:title" content="Gigly Blog" />
+    <meta property="og:description" content="Articles about bands, live concerts, music promotion, and tools for independent musicians." />
+    <meta property="og:image" content="https://gigly-app.com/assets/og/og-default.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Gigly Blog" />
+    <meta name="twitter:description" content="Articles about bands, live concerts, music promotion, and tools for independent musicians." />
+    <meta name="twitter:image" content="https://gigly-app.com/assets/og/og-default.png" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Blog",
+  "name": "Gigly Blog",
+  "description": "Articles about bands, live concerts, music promotion, and tools for independent musicians.",
+  "url": "https://gigly-app.com/en/blog",
+  "inLanguage": "en",
+  "publisher": {
+    "@id": "https://gigly-app.com/#organization"
+  },
+  "blogPost": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "url": "https://gigly-app.com/en/blog/find-musicians-for-your-band",
+      "name": "How to Find Musicians for Your Band"
+    }
+  ]
+}
+    </script>
+    <style>
+      .guide-page {
+        background:
+          radial-gradient(circle at 22% 0%, rgba(234, 88, 12, 0.14), transparent 42%),
+          var(--bg-color);
+        min-height: 100vh;
+        padding: calc(84px + 24px) 20px 72px;
+      }
+      .guide-shell {
+        max-width: 780px;
+        margin: 0 auto;
+        background: linear-gradient(180deg, rgba(30, 20, 15, 0.78), rgba(18, 12, 10, 0.86));
+        border: 1px solid rgba(234, 88, 12, 0.18);
+        border-radius: 24px;
+        padding: clamp(24px, 5vw, 48px);
+        box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+      }
+      .guide-breadcrumb {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        align-items: center;
+        font-size: 0.86rem;
+        color: var(--text-secondary);
+        margin-bottom: 18px;
+      }
+      .guide-breadcrumb a { color: var(--primary-light); text-decoration: none; }
+      .guide-breadcrumb a:hover { text-decoration: underline; }
+      .guide-kicker {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        font-size: 0.78rem;
+        font-weight: 700;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        color: var(--primary-light);
+        background: rgba(234, 88, 12, 0.12);
+        border: 1px solid rgba(234, 88, 12, 0.28);
+        border-radius: 999px;
+        padding: 6px 14px;
+        margin-bottom: 16px;
+      }
+      .guide-title {
+        font-size: clamp(2rem, 5vw, 2.75rem);
+        line-height: 1.12;
+        margin-bottom: 12px;
+        color: #fff;
+      }
+      .guide-desc {
+        color: var(--text-secondary);
+        font-size: 1.05rem;
+        margin-bottom: 28px;
+      }
+      .guide-body { color: #e7e5e4; font-size: 1rem; }
+      .guide-body h2 {
+        font-size: 1.45rem;
+        margin: 34px 0 12px;
+        padding-top: 18px;
+        border-top: 1px solid rgba(255, 255, 255, 0.08);
+        color: #fff;
+      }
+      .guide-body h3 { font-size: 1.2rem; margin: 28px 0 10px; color: var(--primary-light); }
+      .guide-body h4 { font-size: 1.05rem; margin: 20px 0 8px; color: #fff; }
+      .guide-body p { margin: 12px 0; line-height: 1.75; }
+      .guide-body ul, .guide-body ol { margin: 12px 0 18px 22px; }
+      .guide-body li { margin: 6px 0; line-height: 1.7; }
+      .guide-body a { color: var(--primary-light); text-decoration: underline; }
+      .guide-body code {
+        background: rgba(255, 255, 255, 0.08);
+        border-radius: 6px;
+        padding: 1px 6px;
+        font-size: 0.9em;
+        color: #fed7aa;
+      }
+      .guide-body hr { border: 0; border-top: 1px solid rgba(255, 255, 255, 0.08); margin: 26px 0; }
+      .guide-body strong { color: #fff; }
+      .guide-table-wrap { overflow-x: auto; margin: 18px 0 24px; }
+      .guide-body table { width: 100%; border-collapse: collapse; min-width: 560px; font-size: 0.94rem; }
+      .guide-body th, .guide-body td { text-align: left; padding: 10px 12px; border: 1px solid rgba(255, 255, 255, 0.1); vertical-align: top; }
+      .guide-body th { background: rgba(234, 88, 12, 0.14); color: #fff; }
+      .guide-related {
+        margin-top: 36px;
+        padding-top: 22px;
+        border-top: 1px solid rgba(255, 255, 255, 0.08);
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+      }
+      .guide-related a {
+        color: #fff;
+        text-decoration: none;
+        background: rgba(234, 88, 12, 0.16);
+        border: 1px solid rgba(234, 88, 12, 0.34);
+        border-radius: 999px;
+        padding: 9px 16px;
+        font-size: 0.9rem;
+        font-weight: 600;
+      }
+      .guide-related a:hover { background: rgba(234, 88, 12, 0.28); }
+      .guides-hero { max-width: 860px; margin: 0 auto 36px; text-align: center; }
+      .guides-hero h1 { font-size: clamp(2.2rem, 6vw, 3.2rem); margin-bottom: 14px; }
+      .guides-hero p { color: var(--text-secondary); font-size: 1.05rem; }
+      .guides-section { max-width: 980px; margin: 0 auto 40px; }
+      .guides-section h2 { font-size: 1.5rem; margin-bottom: 16px; color: #fff; }
+      .guides-grid { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+      .guide-card {
+        display: block;
+        text-decoration: none;
+        background: rgba(30, 20, 15, 0.78);
+        border: 1px solid rgba(234, 88, 12, 0.18);
+        border-radius: 18px;
+        padding: 20px;
+        transition: var(--transition);
+      }
+      .guide-card:hover { border-color: rgba(234, 88, 12, 0.5); transform: translateY(-2px); }
+      .guide-card h3 { font-size: 1.08rem; color: #fff; margin-bottom: 8px; }
+      .guide-card p { font-size: 0.92rem; color: var(--text-secondary); line-height: 1.55; }
+      .guide-card span { display: inline-block; margin-top: 12px; color: var(--primary-light); font-weight: 600; font-size: 0.88rem; }
+      @media (max-width: 720px) {
+        .guide-page { padding-top: calc(72px + 20px); }
+        .nav-links { display: none; }
+      }
+    </style>
+    <style>
+      .blog-meta { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; color: var(--text-secondary); font-size: 0.88rem; margin-bottom: 22px; }
+      .blog-meta .dot { opacity: 0.6; }
+      .blog-card-date { color: var(--text-secondary); font-size: 0.82rem; margin-bottom: 8px; }
+      .lang-link {
+        color: #fff; text-decoration: none; border: 1px solid rgba(234, 88, 12, 0.34);
+        background: rgba(234, 88, 12, 0.16); border-radius: 999px; padding: 7px 14px;
+        font-size: 0.82rem; font-weight: 700; margin-right: 8px;
+      }
+      .lang-link:hover { background: rgba(234, 88, 12, 0.28); }
+    </style>
+</head>
+<body>
+  <nav class="navbar glass">
+    <div class="nav-content">
+      <a href="/en" class="logo">
+        <span class="material-symbols-rounded logo-icon">graphic_eq</span>
+        Gigly
+      </a>
+      <div class="nav-links">
+        <a href="/en">Home</a>
+        <a href="/en#features">Features</a>
+        <a href="/en/planes">Plans &amp; Pricing</a>
+        <a href="/en/concerts">Concerts</a>
+        <a href="/ayuda">Help</a>
+        <a href="/en/blog" style="color: var(--primary-light); font-weight: 700;">Blog</a>
+      </div>
+      <div class="nav-actions">
+        <a class="lang-link" href="/blog">Español</a>
+        <a href="https://play.google.com/store/apps/details?id=com.gigly.app" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Get the App</a>
+      </div>
+      <button class="menu-btn material-symbols-rounded" aria-label="Open menu">menu</button>
+    </div>
+  </nav>
+  <main class="guide-page">
+    <header class="guides-hero">
+      <div class="guide-kicker">Blog</div>
+      <h1>Gigly Blog</h1>
+      <p>Practical ideas for musicians, bands, and concert organizers.</p>
+    </header>
+    <section class="guides-section">
+      <div class="guides-grid">
+        <a class="guide-card" href="/en/blog/find-musicians-for-your-band">
+          <div class="blog-card-date">Bands · 29 Dec 2026</div>
+          <h3>How to Find Musicians for Your Band</h3>
+          <p>Finding musicians for your band requires defining the project, searching locally, and filtering by instrument, availability, and musical fit. With a clear process you can move from an idea to your first rehearsals in a few weeks without relying only on friends or social posts that rarely reach the right person.</p>
+          <span>Read article →</span>
+        </a>
+      </div>
+    </section>
+    <div class="guide-related" style="max-width: 980px; margin: 0 auto;">
+      <a href="/guias">How-to guides</a>
+      <a href="/en/concerts">Concerts</a>
+    </div>
+  </main>
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-brand">
+        <div class="logo">
+          <span class="material-symbols-rounded logo-icon">graphic_eq</span>
+          Gigly
+        </div>
+        <p>Built for the rhythm of the independent music industry.</p>
+      </div>
+      <div class="footer-links">
+        <div class="link-group">
+          <h4>Navigation</h4>
+          <a href="/en">Home</a>
+          <a href="/en/planes">Plans &amp; Pricing</a>
+          <a href="/en/concerts">Concerts</a>
+          <a href="/en/blog">Blog</a>
+          <a href="/guias">Guides</a>
+          <a href="/ayuda">Help Center</a>
+        </div>
+        <div class="link-group">
+          <h4>Legal</h4>
+          <a href="/en/terminos-de-servicio">Terms of Service</a>
+          <a href="/en/politica-de-privacidad">Privacy Policy</a>
+          <a href="/en/politica-de-cookies">Cookie Policy</a>
+        </div>
+        <div class="link-group">
+          <h4>Contacto &amp; Soporte</h4>
+          <a href="mailto:support@gigly-app.com" style="color: var(--primary-light)">support@gigly-app.com</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Gigly Inc. (Gigly). All rights reserved.</p>
+    </div>
+  </footer>
+  <script src="/app.js"></script>
+</body>
+</html>

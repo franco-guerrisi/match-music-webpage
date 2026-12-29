@@ -25,6 +25,13 @@ Gigly está disponible como aplicación móvil para Android en Google Play y tie
 - [Conciertos en Lima](https://gigly-app.com/conciertos/lima)
 - [Conciertos en Santiago](https://gigly-app.com/conciertos/santiago)
 
+## Blog
+
+- [Blog de Gigly](https://gigly-app.com/blog): Artículos sobre bandas, conciertos y promoción musical.
+- [Cómo encontrar músicos para tu banda](https://gigly-app.com/blog/encontrar-musicos-para-tu-banda)
+- [Gigly Blog (English)](https://gigly-app.com/en/blog)
+- [How to Find Musicians for Your Band](https://gigly-app.com/en/blog/find-musicians-for-your-band)
+
 ## Guías detalladas
 
 - [Configurar tu Perfil de Músico](https://gigly-app.com/guias/perfil-de-musico)

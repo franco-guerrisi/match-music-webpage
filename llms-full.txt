@@ -39,6 +39,15 @@ Gigly publica páginas con los próximos conciertos de las principales ciudades,
 - Índice: https://gigly-app.com/conciertos
 - Inglés: https://gigly-app.com/en/concerts
 
+## Blog
+
+Gigly publica artículos prácticos para músicos y bandas en español e inglés:
+
+- [Blog de Gigly](https://gigly-app.com/blog)
+- [Cómo encontrar músicos para tu banda](https://gigly-app.com/blog/encontrar-musicos-para-tu-banda)
+- [Gigly Blog (English)](https://gigly-app.com/en/blog)
+- [How to Find Musicians for Your Band](https://gigly-app.com/en/blog/find-musicians-for-your-band)
+
 ## Enlaces oficiales
 
 - Sitio web: https://gigly-app.com/

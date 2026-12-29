@@ -403,4 +403,40 @@
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
+  <url>
+    <loc>https://gigly-app.com/blog</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gigly-app.com/blog"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gigly-app.com/en/blog"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gigly-app.com/blog"/>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://gigly-app.com/en/blog</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gigly-app.com/blog"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gigly-app.com/en/blog"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gigly-app.com/blog"/>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://gigly-app.com/blog/encontrar-musicos-para-tu-banda</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gigly-app.com/blog/encontrar-musicos-para-tu-banda"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gigly-app.com/en/blog/find-musicians-for-your-band"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gigly-app.com/blog/encontrar-musicos-para-tu-banda"/>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://gigly-app.com/en/blog/find-musicians-for-your-band</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gigly-app.com/blog/encontrar-musicos-para-tu-banda"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gigly-app.com/en/blog/find-musicians-for-your-band"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gigly-app.com/blog/encontrar-musicos-para-tu-banda"/>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
 </urlset>

@@ -28,9 +28,11 @@ Gigly is the ultimate platform for live music discovery, band management, and pr
 - `llms.txt` / `llms-full.txt` - Curated index and full reference for language models (GEO)
 - `en/` - Static English pages generated from `i18n.js` and the bilingual legal pages
 - `guias/` - Public help guides generated from `docs/help-center` markdown
+- `blog/` - Public ES blog generated from `docs/blog` markdown; English blog lives in `en/blog/`
 - `src/index.js` - Cloudflare Worker: reverse-proxy for public share pages and server-rendered city concert pages (`/conciertos/:city`, `/en/concerts/:city`)
 - `scripts/build-en.mjs` - Regenerates `en/` and injects `hreflang` into ES pages (`node scripts/build-en.mjs`)
 - `scripts/build-guides.py` - Regenerates `guias/` from `docs/help-center` (`python scripts/build-guides.py`)
+- `scripts/build-blog.py` - Regenerates `blog/` and `en/blog/` from `docs/blog` (`python scripts/build-blog.py`)
 - `scripts/indexnow-ping.mjs` - Submits sitemap URLs to IndexNow after a deploy (`node scripts/indexnow-ping.mjs`)
 
 ## 📄 License
