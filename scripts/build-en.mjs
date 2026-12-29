@@ -161,6 +161,9 @@ function rewriteUrls(html, src) {
   };
 
   return html.replace(/(href|src)="([^"]+)"/g, (m, attr, val) => {
+    if (val === '/conciertos' || val.startsWith('/conciertos/')) {
+      return `${attr}="/en/concerts${val.slice('/conciertos'.length)}"`;
+    }
     if (/^(https?:|mailto:|tel:|data:|#|\/)/.test(val)) return m;
     const hashIdx = val.indexOf('#');
     const frag = hashIdx >= 0 ? val.slice(hashIdx) : '';

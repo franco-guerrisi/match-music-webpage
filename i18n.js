@@ -16,6 +16,7 @@ const GIGLY_TRANSLATIONS = {
     'nav.privacy': 'Privacidad',
     'nav.help': 'Centro de Ayuda',
     'nav.guides': 'Guías',
+    'nav.concerts': 'Conciertos',
 
     // Hero Index
     'hero.badge': 'Optimizado para iOS y Android ⚡',
@@ -184,6 +185,7 @@ const GIGLY_TRANSLATIONS = {
     'nav.privacy': 'Privacy',
     'nav.help': 'Help Center',
     'nav.guides': 'Guides',
+    'nav.concerts': 'Concerts',
 
     // Hero Index
     'hero.badge': 'Optimized for iOS & Android ⚡',

@@ -205,4 +205,202 @@
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
+  <url>
+    <loc>https://gigly-app.com/conciertos</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gigly-app.com/conciertos"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gigly-app.com/en/concerts"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gigly-app.com/conciertos"/>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://gigly-app.com/en/concerts</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gigly-app.com/conciertos"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gigly-app.com/en/concerts"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gigly-app.com/conciertos"/>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://gigly-app.com/conciertos/madrid</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gigly-app.com/conciertos/madrid"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gigly-app.com/en/concerts/madrid"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gigly-app.com/conciertos/madrid"/>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://gigly-app.com/en/concerts/madrid</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gigly-app.com/conciertos/madrid"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gigly-app.com/en/concerts/madrid"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gigly-app.com/conciertos/madrid"/>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://gigly-app.com/conciertos/barcelona</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gigly-app.com/conciertos/barcelona"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gigly-app.com/en/concerts/barcelona"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gigly-app.com/conciertos/barcelona"/>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://gigly-app.com/en/concerts/barcelona</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gigly-app.com/conciertos/barcelona"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gigly-app.com/en/concerts/barcelona"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gigly-app.com/conciertos/barcelona"/>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://gigly-app.com/conciertos/valencia</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gigly-app.com/conciertos/valencia"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gigly-app.com/en/concerts/valencia"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gigly-app.com/conciertos/valencia"/>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://gigly-app.com/en/concerts/valencia</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gigly-app.com/conciertos/valencia"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gigly-app.com/en/concerts/valencia"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gigly-app.com/conciertos/valencia"/>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://gigly-app.com/conciertos/sevilla</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gigly-app.com/conciertos/sevilla"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gigly-app.com/en/concerts/sevilla"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gigly-app.com/conciertos/sevilla"/>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://gigly-app.com/en/concerts/sevilla</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gigly-app.com/conciertos/sevilla"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gigly-app.com/en/concerts/sevilla"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gigly-app.com/conciertos/sevilla"/>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://gigly-app.com/conciertos/bilbao</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gigly-app.com/conciertos/bilbao"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gigly-app.com/en/concerts/bilbao"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gigly-app.com/conciertos/bilbao"/>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://gigly-app.com/en/concerts/bilbao</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gigly-app.com/conciertos/bilbao"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gigly-app.com/en/concerts/bilbao"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gigly-app.com/conciertos/bilbao"/>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://gigly-app.com/conciertos/ciudad-de-mexico</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gigly-app.com/conciertos/ciudad-de-mexico"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gigly-app.com/en/concerts/ciudad-de-mexico"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gigly-app.com/conciertos/ciudad-de-mexico"/>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://gigly-app.com/en/concerts/ciudad-de-mexico</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gigly-app.com/conciertos/ciudad-de-mexico"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gigly-app.com/en/concerts/ciudad-de-mexico"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gigly-app.com/conciertos/ciudad-de-mexico"/>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://gigly-app.com/conciertos/buenos-aires</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gigly-app.com/conciertos/buenos-aires"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gigly-app.com/en/concerts/buenos-aires"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gigly-app.com/conciertos/buenos-aires"/>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://gigly-app.com/en/concerts/buenos-aires</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gigly-app.com/conciertos/buenos-aires"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gigly-app.com/en/concerts/buenos-aires"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gigly-app.com/conciertos/buenos-aires"/>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://gigly-app.com/conciertos/bogota</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gigly-app.com/conciertos/bogota"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gigly-app.com/en/concerts/bogota"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gigly-app.com/conciertos/bogota"/>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://gigly-app.com/en/concerts/bogota</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gigly-app.com/conciertos/bogota"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gigly-app.com/en/concerts/bogota"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gigly-app.com/conciertos/bogota"/>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://gigly-app.com/conciertos/lima</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gigly-app.com/conciertos/lima"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gigly-app.com/en/concerts/lima"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gigly-app.com/conciertos/lima"/>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://gigly-app.com/en/concerts/lima</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gigly-app.com/conciertos/lima"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gigly-app.com/en/concerts/lima"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gigly-app.com/conciertos/lima"/>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://gigly-app.com/conciertos/santiago</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gigly-app.com/conciertos/santiago"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gigly-app.com/en/concerts/santiago"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gigly-app.com/conciertos/santiago"/>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://gigly-app.com/en/concerts/santiago</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gigly-app.com/conciertos/santiago"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gigly-app.com/en/concerts/santiago"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gigly-app.com/conciertos/santiago"/>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
 </urlset>

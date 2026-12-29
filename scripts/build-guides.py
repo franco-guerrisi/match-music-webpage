@@ -426,6 +426,7 @@ NAV = """  <nav class="navbar glass">
         <a href="/">Inicio</a>
         <a href="/#features">Características</a>
         <a href="/planes">Planes &amp; Precios</a>
+        <a href="/conciertos">Conciertos</a>
         <a href="/ayuda">Ayuda</a>
         <a href="/guias" style="color: var(--primary-light); font-weight: 700;">Guías</a>
       </div>
@@ -450,6 +451,7 @@ FOOTER = """  <footer class="footer">
           <h4>Navegación</h4>
           <a href="/">Inicio</a>
           <a href="/planes">Planes &amp; Precios</a>
+          <a href="/conciertos">Conciertos</a>
           <a href="/ayuda">Centro de Ayuda</a>
           <a href="/guias">Guías</a>
         </div>

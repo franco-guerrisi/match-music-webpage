@@ -11,6 +11,20 @@ Gigly está disponible como aplicación móvil para Android en Google Play y tie
 - [Centro de ayuda](https://gigly-app.com/ayuda): Guías paso a paso sobre perfil de músico, bandas, eventos, mapa, promociones y Gigly PRO.
 - [Guías de Gigly](https://gigly-app.com/guias): Índice de todas las guías detalladas de uso de la aplicación.
 
+## Conciertos por ciudad
+
+- [Conciertos por ciudad](https://gigly-app.com/conciertos): Índice de ciudades con cartelera de conciertos en vivo.
+- [Conciertos en Madrid](https://gigly-app.com/conciertos/madrid)
+- [Conciertos en Barcelona](https://gigly-app.com/conciertos/barcelona)
+- [Conciertos en Valencia](https://gigly-app.com/conciertos/valencia)
+- [Conciertos en Sevilla](https://gigly-app.com/conciertos/sevilla)
+- [Conciertos en Bilbao](https://gigly-app.com/conciertos/bilbao)
+- [Conciertos en Ciudad de México](https://gigly-app.com/conciertos/ciudad-de-mexico)
+- [Conciertos en Buenos Aires](https://gigly-app.com/conciertos/buenos-aires)
+- [Conciertos en Bogotá](https://gigly-app.com/conciertos/bogota)
+- [Conciertos en Lima](https://gigly-app.com/conciertos/lima)
+- [Conciertos en Santiago](https://gigly-app.com/conciertos/santiago)
+
 ## Guías detalladas
 
 - [Configurar tu Perfil de Músico](https://gigly-app.com/guias/perfil-de-musico)

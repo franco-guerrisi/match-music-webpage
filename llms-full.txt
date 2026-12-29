@@ -32,6 +32,13 @@ Gigly reúne en una sola aplicación:
 - La app está disponible en 10 idiomas: español, inglés, portugués, francés, alemán, italiano, ruso, chino, hindi e indonesio.
 - Gigly no incluye anuncios de terceros ni vende datos de usuarios.
 
+## Conciertos por ciudad
+
+Gigly publica páginas con los próximos conciertos de las principales ciudades, actualizadas automáticamente desde su cartelera: Madrid, Barcelona, Valencia, Sevilla, Bilbao, Ciudad de México, Buenos Aires, Bogotá, Lima y Santiago. Cada página incluye fecha, sala y enlace al detalle del evento con las entradas oficiales.
+
+- Índice: https://gigly-app.com/conciertos
+- Inglés: https://gigly-app.com/en/concerts
+
 ## Enlaces oficiales
 
 - Sitio web: https://gigly-app.com/
