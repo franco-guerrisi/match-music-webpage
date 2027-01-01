@@ -98,13 +98,21 @@ def chrome(lang, es_href, en_href):
         Gigly
       </a>
       <div class="nav-links">
-        <a href="{"/" if es else "/en"}">{"Inicio" if es else "Home"}</a>
+        <a href="{"/#showcase" if es else "/en#showcase"}">App Showcase</a>
         <a href="{"/#features" if es else "/en#features"}">{"Características" if es else "Features"}</a>
-        <a href="{"/planes" if es else "/en/planes"}">{"Planes" if es else "Plans"}</a>
+        <a href="{"/#mission" if es else "/en#mission"}">{"Misión" if es else "Mission"}</a>
+        <a href="{"/planes" if es else "/en/planes"}">{"Planes & Precios" if es else "Plans & Pricing"}</a>
         <a href="{"/conciertos" if es else "/en/concerts"}">{"Conciertos" if es else "Concerts"}</a>
-        <a href="{"/blog" if es else "/en/blog"}" class="active" aria-current="page">Blog</a>
-        <a href="/guias">{"Guías" if es else "Guides"}</a>
-        <a href="/ayuda">{"Ayuda" if es else "Help"}</a>
+        <div class="nav-more">
+          <button type="button" class="nav-more-btn active" aria-label="{"Más" if es else "More"}" aria-haspopup="true" aria-expanded="false">
+            <span class="material-symbols-rounded">more_horiz</span>
+          </button>
+          <div class="nav-more-menu" role="menu">
+            <a href="{"/blog" if es else "/en/blog"}" role="menuitem" class="active" aria-current="page">Blog</a>
+            <a href="/guias" role="menuitem">{"Guías" if es else "Guides"}</a>
+            <a href="/ayuda" role="menuitem">{"Ayuda" if es else "Help"}</a>
+          </div>
+        </div>
       </div>
       <div class="nav-actions">
         <div class="lang-switcher">

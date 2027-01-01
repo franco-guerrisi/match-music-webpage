@@ -58,6 +58,29 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
+  // Three-dots navigation dropdown (Blog, Guías, Ayuda)
+  const navMore = document.querySelector('.nav-more');
+  if (navMore) {
+    const moreBtn = navMore.querySelector('.nav-more-btn');
+    const closeMore = () => {
+      navMore.classList.remove('open');
+      if (moreBtn) moreBtn.setAttribute('aria-expanded', 'false');
+    };
+    if (moreBtn) {
+      moreBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const isOpen = navMore.classList.toggle('open');
+        moreBtn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      });
+    }
+    document.addEventListener('click', (e) => {
+      if (!navMore.contains(e.target)) closeMore();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeMore();
+    });
+  }
+
   // ======================================================
   // INTERACTIVE APP SHOWCASE LOGIC (15 SCREENS - BILINGUAL)
   // ======================================================

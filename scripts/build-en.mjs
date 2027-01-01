@@ -394,7 +394,8 @@ for (const page of PAGES) {
     .replace(/aria-label="Disponible en Google Play"/g, 'aria-label="Get it on Google Play"')
     .replace(/alt="Disponible en Google Play"/g, 'alt="Get it on Google Play"')
     .replace(/aria-label="Descargar en el App Store"/g, 'aria-label="Download on the App Store"')
-    .replace(/alt="Descargar en el App Store"/g, 'alt="Download on the App Store"');
+    .replace(/alt="Descargar en el App Store"/g, 'alt="Download on the App Store"')
+    .replace(/aria-label="Más"/g, 'aria-label="More"');
   if (page.legal) html = swapLegalLang(html);
   if (page.deletion) html = swapDeletionLang(html);
   html = swapSwitcher(html);

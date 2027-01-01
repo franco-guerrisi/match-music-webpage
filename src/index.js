@@ -476,13 +476,21 @@ function renderChrome(lang, esHref = '/conciertos', enHref = '/en/concerts') {
         Gigly
       </a>
       <div class="nav-links">
-        <a href="${es ? '/' : '/en'}">${es ? 'Inicio' : 'Home'}</a>
+        <a href="${es ? '/#showcase' : '/en#showcase'}">App Showcase</a>
         <a href="${es ? '/#features' : '/en#features'}">${es ? 'Características' : 'Features'}</a>
-        <a href="${es ? '/planes' : '/en/planes'}">${es ? 'Planes' : 'Plans'}</a>
+        <a href="${es ? '/#mission' : '/en#mission'}">${es ? 'Misión' : 'Mission'}</a>
+        <a href="${es ? '/planes' : '/en/planes'}">${es ? 'Planes & Precios' : 'Plans & Pricing'}</a>
         <a href="${es ? '/conciertos' : '/en/concerts'}" class="active" aria-current="page">${es ? 'Conciertos' : 'Concerts'}</a>
-        <a href="${es ? '/blog' : '/en/blog'}">Blog</a>
-        <a href="/guias">${es ? 'Guías' : 'Guides'}</a>
-        <a href="/ayuda">${es ? 'Ayuda' : 'Help'}</a>
+        <div class="nav-more">
+          <button type="button" class="nav-more-btn" aria-label="${es ? 'Más' : 'More'}" aria-haspopup="true" aria-expanded="false">
+            <span class="material-symbols-rounded">more_horiz</span>
+          </button>
+          <div class="nav-more-menu" role="menu">
+            <a href="${es ? '/blog' : '/en/blog'}" role="menuitem">Blog</a>
+            <a href="/guias" role="menuitem">${es ? 'Guías' : 'Guides'}</a>
+            <a href="/ayuda" role="menuitem">${es ? 'Ayuda' : 'Help'}</a>
+          </div>
+        </div>
       </div>
       <div class="nav-actions">
         <div class="lang-switcher">
@@ -1054,7 +1062,7 @@ async function handleCityRoute(url, request, ctx) {
 
   const cache = caches.default;
   const cacheKey = new Request(
-    `${SITE_ORIGIN}${normalized}${hasDateFilter ? `?from=${from}&to=${to}&v=nav1` : '?v=nav1'}`,
+    `${SITE_ORIGIN}${normalized}${hasDateFilter ? `?from=${from}&to=${to}&v=nav2` : '?v=nav2'}`,
     { method: 'GET' }
   );
   const cached = await cache.match(cacheKey);
