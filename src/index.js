@@ -1067,7 +1067,7 @@ async function handleCityRoute(url, request, ctx) {
 
   const cache = caches.default;
   const cacheKey = new Request(
-    `${SITE_ORIGIN}${normalized}${hasDateFilter ? `?from=${from}&to=${to}&v=perf2` : '?v=perf2'}`,
+    `${SITE_ORIGIN}${normalized}${hasDateFilter ? `?from=${from}&to=${to}&v=beacon1` : '?v=beacon1'}`,
     { method: 'GET' }
   );
   const cached = await cache.match(cacheKey);
