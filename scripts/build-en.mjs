@@ -369,6 +369,41 @@ for (const page of PAGES) {
   console.log('ES updated:', page.src);
 }
 
+function replaceLegalJsonLd(html, page) {
+  const labels = {
+    'terminos-de-servicio/index.html': 'Terms of Service',
+    'politica-de-privacidad/index.html': 'Privacy Policy',
+    'politica-de-cookies/index.html': 'Cookie Policy',
+    'eliminacion-de-cuenta/index.html': 'Account Deletion',
+  };
+  const data = {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'WebPage',
+        '@id': `${page.enUrl}#webpage`,
+        url: page.enUrl,
+        name: page.title,
+        inLanguage: 'en',
+        isPartOf: { '@id': 'https://gigly-app.com/#website' },
+      },
+      {
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://gigly-app.com/en' },
+          { '@type': 'ListItem', position: 2, name: labels[page.src] || page.title, item: page.enUrl },
+        ],
+      },
+    ],
+  };
+  const block = `    <script type="application/ld+json">
+${JSON.stringify(data, null, 2)}
+    </script>
+`;
+  html = html.replace(/\s*<script type="application\/ld\+json">[\s\S]*?<\/script>/g, '');
+  return html.replace('</head>', block + '</head>');
+}
+
 // ---------- 2. Build EN pages ----------
 for (const page of PAGES) {
   let html = await readFile(path.join(root, page.src), 'utf8');
@@ -407,6 +442,7 @@ for (const page of PAGES) {
     html = replaceJsonLd(html, homeJsonLdEn());
   }
   if (page.faq) html = replaceJsonLd(html, faqJsonLdEn());
+  if (page.legal) html = replaceLegalJsonLd(html, page);
 
   const outFile = path.join(root, page.enPath);
   await mkdir(path.dirname(outFile), { recursive: true });
