@@ -168,6 +168,7 @@ def chrome(lang, es_href, en_href):
           <a href="{"/conciertos" if es else "/en/concerts"}">{"Conciertos" if es else "Concerts"}</a>
           <a href="{"/blog" if es else "/en/blog"}">Blog</a>
           <a href="/guias">{"Guías" if es else "Guides"}</a>
+          <a href="{"/glosario" if es else "/en/glossary"}">{"Glosario" if es else "Glossary"}</a>
           <a href="/ayuda">{"Centro de Ayuda" if es else "Help Center"}</a>
         </div>
         <div class="link-group">

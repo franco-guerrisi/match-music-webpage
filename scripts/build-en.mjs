@@ -170,6 +170,9 @@ function rewriteUrls(html, src) {
     if (val === '/blog' || val.startsWith('/blog/')) {
       return `${attr}="/en/blog${val.slice('/blog'.length)}"`;
     }
+    if (val === '/glosario' || val.startsWith('/glosario/')) {
+      return `${attr}="/en/glossary${val.slice('/glosario'.length)}"`;
+    }
     if (val === '/') return `${attr}="/en"`;
     if (val.startsWith('/#')) return `${attr}="/en${val.slice(1)}"`;
     if (val === '/planes' || val === '/planes/') return `${attr}="/en/planes"`;

@@ -539,6 +539,7 @@ function renderChrome(lang, esHref = '/conciertos', enHref = '/en/concerts') {
           <a href="${es ? '/conciertos' : '/en/concerts'}">${es ? 'Conciertos' : 'Concerts'}</a>
           <a href="${es ? '/blog' : '/en/blog'}">Blog</a>
           <a href="/guias">${es ? 'Guías' : 'Guides'}</a>
+          <a href="${es ? '/glosario' : '/en/glossary'}">${es ? 'Glosario' : 'Glossary'}</a>
           <a href="/ayuda">${es ? 'Centro de Ayuda' : 'Help Center'}</a>
         </div>
         <div class="link-group">
@@ -1067,7 +1068,7 @@ async function handleCityRoute(url, request, ctx) {
 
   const cache = caches.default;
   const cacheKey = new Request(
-    `${SITE_ORIGIN}${normalized}${hasDateFilter ? `?from=${from}&to=${to}&v=beacon1` : '?v=beacon1'}`,
+    `${SITE_ORIGIN}${normalized}${hasDateFilter ? `?from=${from}&to=${to}&v=glossary1` : '?v=glossary1'}`,
     { method: 'GET' }
   );
   const cached = await cache.match(cacheKey);

@@ -484,6 +484,7 @@ FOOTER = """  <footer class="footer">
           <a href="/conciertos">Conciertos</a>
           <a href="/blog">Blog</a>
           <a href="/guias">Guías</a>
+          <a href="/glosario">Glosario</a>
           <a href="/ayuda">Centro de Ayuda</a>
         </div>
         <div class="link-group">

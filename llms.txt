@@ -37,6 +37,15 @@ Gigly está disponible como aplicación móvil para Android en Google Play y par
 - [How to Find Musicians for Your Band](https://gigly-app.com/en/blog/find-musicians-for-your-band)
 - [How to Promote a Concert in Your City](https://gigly-app.com/en/blog/promote-a-concert)
 
+## Glosario
+
+- [Glosario de música en vivo](https://gigly-app.com/glosario): Términos clave de la industria musical explicados en español (producción técnica, bandas, conciertos, entradas y merch).
+- [Live Music Glossary (English)](https://gigly-app.com/en/glossary): English glossary of live music industry terms.
+- [Sonidista](https://gigly-app.com/glosario/sonidista)
+- [Técnico de iluminación](https://gigly-app.com/glosario/tecnico-de-iluminacion)
+- [Alquiler de backline](https://gigly-app.com/glosario/alquiler-de-backline)
+- [Posición abierta](https://gigly-app.com/glosario/posicion-abierta)
+
 ## Guías detalladas
 
 - [Configurar tu Perfil de Músico](https://gigly-app.com/guias/perfil-de-musico)

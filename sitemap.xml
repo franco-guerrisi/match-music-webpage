@@ -475,4 +475,418 @@
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
+  <url>
+    <loc>https://gigly-app.com/glosario</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gigly-app.com/glosario"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gigly-app.com/en/glossary"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gigly-app.com/glosario"/>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://gigly-app.com/en/glossary</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gigly-app.com/glosario"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gigly-app.com/en/glossary"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gigly-app.com/glosario"/>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://gigly-app.com/glosario/sonidista</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gigly-app.com/glosario/sonidista"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gigly-app.com/en/glossary/sound-engineer"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gigly-app.com/glosario/sonidista"/>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://gigly-app.com/en/glossary/sound-engineer</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gigly-app.com/glosario/sonidista"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gigly-app.com/en/glossary/sound-engineer"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gigly-app.com/glosario/sonidista"/>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://gigly-app.com/glosario/tecnico-de-iluminacion</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gigly-app.com/glosario/tecnico-de-iluminacion"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gigly-app.com/en/glossary/lighting-technician"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gigly-app.com/glosario/tecnico-de-iluminacion"/>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://gigly-app.com/en/glossary/lighting-technician</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gigly-app.com/glosario/tecnico-de-iluminacion"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gigly-app.com/en/glossary/lighting-technician"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gigly-app.com/glosario/tecnico-de-iluminacion"/>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://gigly-app.com/glosario/rider-tecnico</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gigly-app.com/glosario/rider-tecnico"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gigly-app.com/en/glossary/technical-rider"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gigly-app.com/glosario/rider-tecnico"/>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://gigly-app.com/en/glossary/technical-rider</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gigly-app.com/glosario/rider-tecnico"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gigly-app.com/en/glossary/technical-rider"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gigly-app.com/glosario/rider-tecnico"/>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://gigly-app.com/glosario/backline</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gigly-app.com/glosario/backline"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gigly-app.com/en/glossary/backline"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gigly-app.com/glosario/backline"/>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://gigly-app.com/en/glossary/backline</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gigly-app.com/glosario/backline"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gigly-app.com/en/glossary/backline"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gigly-app.com/glosario/backline"/>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://gigly-app.com/glosario/alquiler-de-backline</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gigly-app.com/glosario/alquiler-de-backline"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gigly-app.com/en/glossary/backline-rental"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gigly-app.com/glosario/alquiler-de-backline"/>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://gigly-app.com/en/glossary/backline-rental</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gigly-app.com/glosario/alquiler-de-backline"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gigly-app.com/en/glossary/backline-rental"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gigly-app.com/glosario/alquiler-de-backline"/>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://gigly-app.com/glosario/tecnico-de-backline</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gigly-app.com/glosario/tecnico-de-backline"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gigly-app.com/en/glossary/backline-technician"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gigly-app.com/glosario/tecnico-de-backline"/>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://gigly-app.com/en/glossary/backline-technician</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gigly-app.com/glosario/tecnico-de-backline"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gigly-app.com/en/glossary/backline-technician"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gigly-app.com/glosario/tecnico-de-backline"/>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://gigly-app.com/glosario/prueba-de-sonido</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gigly-app.com/glosario/prueba-de-sonido"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gigly-app.com/en/glossary/soundcheck"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gigly-app.com/glosario/prueba-de-sonido"/>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://gigly-app.com/en/glossary/soundcheck</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gigly-app.com/glosario/prueba-de-sonido"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gigly-app.com/en/glossary/soundcheck"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gigly-app.com/glosario/prueba-de-sonido"/>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://gigly-app.com/glosario/posicion-abierta</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gigly-app.com/glosario/posicion-abierta"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gigly-app.com/en/glossary/open-position"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gigly-app.com/glosario/posicion-abierta"/>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://gigly-app.com/en/glossary/open-position</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gigly-app.com/glosario/posicion-abierta"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gigly-app.com/en/glossary/open-position"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gigly-app.com/glosario/posicion-abierta"/>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://gigly-app.com/glosario/audicion</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gigly-app.com/glosario/audicion"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gigly-app.com/en/glossary/audition"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gigly-app.com/glosario/audicion"/>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://gigly-app.com/en/glossary/audition</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gigly-app.com/glosario/audicion"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gigly-app.com/en/glossary/audition"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gigly-app.com/glosario/audicion"/>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://gigly-app.com/glosario/setlist</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gigly-app.com/glosario/setlist"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gigly-app.com/en/glossary/setlist"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gigly-app.com/glosario/setlist"/>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://gigly-app.com/en/glossary/setlist</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gigly-app.com/glosario/setlist"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gigly-app.com/en/glossary/setlist"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gigly-app.com/glosario/setlist"/>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://gigly-app.com/glosario/epk</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gigly-app.com/glosario/epk"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gigly-app.com/en/glossary/epk"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gigly-app.com/glosario/epk"/>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://gigly-app.com/en/glossary/epk</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gigly-app.com/glosario/epk"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gigly-app.com/en/glossary/epk"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gigly-app.com/glosario/epk"/>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://gigly-app.com/glosario/booking</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gigly-app.com/glosario/booking"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gigly-app.com/en/glossary/booking"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gigly-app.com/glosario/booking"/>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://gigly-app.com/en/glossary/booking</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gigly-app.com/glosario/booking"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gigly-app.com/en/glossary/booking"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gigly-app.com/glosario/booking"/>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://gigly-app.com/glosario/promotor</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gigly-app.com/glosario/promotor"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gigly-app.com/en/glossary/promoter"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gigly-app.com/glosario/promotor"/>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://gigly-app.com/en/glossary/promoter</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gigly-app.com/glosario/promotor"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gigly-app.com/en/glossary/promoter"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gigly-app.com/glosario/promotor"/>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://gigly-app.com/glosario/sala</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gigly-app.com/glosario/sala"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gigly-app.com/en/glossary/venue"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gigly-app.com/glosario/sala"/>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://gigly-app.com/en/glossary/venue</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gigly-app.com/glosario/sala"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gigly-app.com/en/glossary/venue"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gigly-app.com/glosario/sala"/>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://gigly-app.com/glosario/cartel</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gigly-app.com/glosario/cartel"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gigly-app.com/en/glossary/line-up"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gigly-app.com/glosario/cartel"/>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://gigly-app.com/en/glossary/line-up</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gigly-app.com/glosario/cartel"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gigly-app.com/en/glossary/line-up"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gigly-app.com/glosario/cartel"/>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://gigly-app.com/glosario/cachet</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gigly-app.com/glosario/cachet"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gigly-app.com/en/glossary/guarantee"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gigly-app.com/glosario/cachet"/>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://gigly-app.com/en/glossary/guarantee</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gigly-app.com/glosario/cachet"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gigly-app.com/en/glossary/guarantee"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gigly-app.com/glosario/cachet"/>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://gigly-app.com/glosario/taquilla</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gigly-app.com/glosario/taquilla"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gigly-app.com/en/glossary/door-deal"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gigly-app.com/glosario/taquilla"/>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://gigly-app.com/en/glossary/door-deal</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gigly-app.com/glosario/taquilla"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gigly-app.com/en/glossary/door-deal"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gigly-app.com/glosario/taquilla"/>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://gigly-app.com/glosario/showcase</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gigly-app.com/glosario/showcase"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gigly-app.com/en/glossary/showcase"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gigly-app.com/glosario/showcase"/>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://gigly-app.com/en/glossary/showcase</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gigly-app.com/glosario/showcase"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gigly-app.com/en/glossary/showcase"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gigly-app.com/glosario/showcase"/>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://gigly-app.com/glosario/gira</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gigly-app.com/glosario/gira"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gigly-app.com/en/glossary/tour"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gigly-app.com/glosario/gira"/>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://gigly-app.com/en/glossary/tour</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gigly-app.com/glosario/gira"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gigly-app.com/en/glossary/tour"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gigly-app.com/glosario/gira"/>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://gigly-app.com/glosario/boleteria-oficial</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gigly-app.com/glosario/boleteria-oficial"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gigly-app.com/en/glossary/official-ticketing"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gigly-app.com/glosario/boleteria-oficial"/>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://gigly-app.com/en/glossary/official-ticketing</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gigly-app.com/glosario/boleteria-oficial"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gigly-app.com/en/glossary/official-ticketing"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gigly-app.com/glosario/boleteria-oficial"/>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://gigly-app.com/glosario/reventa-verificada</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gigly-app.com/glosario/reventa-verificada"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gigly-app.com/en/glossary/verified-resale"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gigly-app.com/glosario/reventa-verificada"/>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://gigly-app.com/en/glossary/verified-resale</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gigly-app.com/glosario/reventa-verificada"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gigly-app.com/en/glossary/verified-resale"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gigly-app.com/glosario/reventa-verificada"/>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://gigly-app.com/glosario/merch</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gigly-app.com/glosario/merch"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gigly-app.com/en/glossary/merch"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gigly-app.com/glosario/merch"/>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://gigly-app.com/en/glossary/merch</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gigly-app.com/glosario/merch"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gigly-app.com/en/glossary/merch"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gigly-app.com/glosario/merch"/>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
 </urlset>
