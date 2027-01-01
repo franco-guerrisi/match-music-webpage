@@ -312,6 +312,9 @@ def article_page(post, lang):
   </main>
 {footer}
   <script src="/app.js"></script>
+    <!-- Cloudflare Web Analytics -->
+    <script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{{"token": "7ebee5cc023f4aeba16c3c6974fa3628"}}'></script>
+    <!-- End Cloudflare Web Analytics -->
 </body>
 </html>
 """
@@ -388,6 +391,9 @@ def index_page(lang):
   </main>
 {footer}
   <script src="/app.js"></script>
+    <!-- Cloudflare Web Analytics -->
+    <script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{{"token": "7ebee5cc023f4aeba16c3c6974fa3628"}}'></script>
+    <!-- End Cloudflare Web Analytics -->
 </body>
 </html>
 """
