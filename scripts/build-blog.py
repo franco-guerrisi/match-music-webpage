@@ -94,7 +94,7 @@ def chrome(lang, alt_href):
     nav = f"""  <nav class="navbar glass">
     <div class="nav-content">
       <a href="{"/" if es else "/en"}" class="logo">
-        <span class="material-symbols-rounded logo-icon">graphic_eq</span>
+        <img class="logo-img" src="/assets/gigly-logo-badge.png" alt="" width="34" height="34" />
         Gigly
       </a>
       <div class="nav-links">
@@ -116,7 +116,7 @@ def chrome(lang, alt_href):
     <div class="footer-content">
       <div class="footer-brand">
         <div class="logo">
-          <span class="material-symbols-rounded logo-icon">graphic_eq</span>
+          <img class="logo-img" src="/assets/gigly-logo-badge.png" alt="" width="34" height="34" />
           Gigly
         </div>
         <p>{"Construido para el ritmo de la industria musical independiente." if es else "Built for the rhythm of the independent music industry."}</p>

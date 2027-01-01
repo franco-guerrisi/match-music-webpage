@@ -263,6 +263,15 @@ h4,
   color: var(--primary);
 }
 
+.logo-img {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  object-fit: contain;
+  display: block;
+  flex-shrink: 0;
+}
+
 .nav-links {
   display: flex;
   gap: 32px;
