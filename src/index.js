@@ -483,7 +483,14 @@ function renderChrome(lang) {
         <a href="${es ? '/conciertos' : '/en/concerts'}" style="color: var(--primary-light); font-weight: 700;">${es ? 'Conciertos' : 'Concerts'}</a>
       </div>
       <div class="nav-actions">
-        <a href="https://play.google.com/store/apps/details?id=com.gigly.app" target="_blank" rel="noopener noreferrer" class="btn btn-primary">${es ? 'Descargar App' : 'Get the App'}</a>
+        <div class="nav-store-badges">
+          <a href="https://play.google.com/store/apps/details?id=com.gigly.app" target="_blank" rel="noopener noreferrer" class="store-badge" aria-label="${es ? 'Disponible en Google Play' : 'Get it on Google Play'}">
+            <img src="${es ? '/assets/badges/google-play-es.png' : '/assets/badges/google-play-en.png'}" alt="${es ? 'Disponible en Google Play' : 'Get it on Google Play'}" />
+          </a>
+          <a href="https://apps.apple.com/app/id6832022939" target="_blank" rel="noopener noreferrer" class="store-badge" aria-label="${es ? 'Descargar en el App Store' : 'Download on the App Store'}">
+            <img src="/assets/badges/app-store.svg" alt="${es ? 'Descargar en el App Store' : 'Download on the App Store'}" />
+          </a>
+        </div>
       </div>
       <button class="menu-btn material-symbols-rounded" aria-label="${es ? 'Abrir menú' : 'Open menu'}">menu</button>
     </div>
@@ -498,6 +505,14 @@ function renderChrome(lang) {
           Gigly
         </div>
         <p>${es ? 'Construido para el ritmo de la industria musical independiente.' : 'Built for the rhythm of the independent music industry.'}</p>
+        <div class="store-badges footer-store-badges">
+          <a href="https://play.google.com/store/apps/details?id=com.gigly.app" target="_blank" rel="noopener noreferrer" class="store-badge" aria-label="${es ? 'Disponible en Google Play' : 'Get it on Google Play'}">
+            <img src="${es ? '/assets/badges/google-play-es.png' : '/assets/badges/google-play-en.png'}" alt="${es ? 'Disponible en Google Play' : 'Get it on Google Play'}" />
+          </a>
+          <a href="https://apps.apple.com/app/id6832022939" target="_blank" rel="noopener noreferrer" class="store-badge" aria-label="${es ? 'Descargar en el App Store' : 'Download on the App Store'}">
+            <img src="/assets/badges/app-store.svg" alt="${es ? 'Descargar en el App Store' : 'Download on the App Store'}" />
+          </a>
+        </div>
       </div>
       <div class="footer-links">
         <div class="link-group">
@@ -507,8 +522,6 @@ function renderChrome(lang) {
           <a href="${es ? '/conciertos' : '/en/concerts'}">${es ? 'Conciertos' : 'Concerts'}</a>
           <a href="/ayuda">${es ? 'Centro de Ayuda' : 'Help Center'}</a>
           <a href="/guias">${es ? 'Guías' : 'Guides'}</a>
-          <a href="https://apps.apple.com/app/id6832022939" target="_blank" rel="noopener noreferrer">App Store (iOS)</a>
-          <a href="https://play.google.com/store/apps/details?id=com.gigly.app" target="_blank" rel="noopener noreferrer">Google Play</a>
         </div>
         <div class="link-group">
           <h4>${es ? 'Legal' : 'Legal'}</h4>
@@ -1028,7 +1041,7 @@ async function handleCityRoute(url, request, ctx) {
 
   const cache = caches.default;
   const cacheKey = new Request(
-    `${SITE_ORIGIN}${normalized}${hasDateFilter ? `?from=${from}&to=${to}` : ''}`,
+    `${SITE_ORIGIN}${normalized}${hasDateFilter ? `?from=${from}&to=${to}&v=badges1` : '?v=badges1'}`,
     { method: 'GET' }
   );
   const cached = await cache.match(cacheKey);

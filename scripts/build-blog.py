@@ -107,7 +107,14 @@ def chrome(lang, alt_href):
       </div>
       <div class="nav-actions">
         <a class="lang-link" href="{alt_href}">{"English" if es else "Español"}</a>
-        <a href="https://play.google.com/store/apps/details?id=com.gigly.app" target="_blank" rel="noopener noreferrer" class="btn btn-primary">{"Descargar App" if es else "Get the App"}</a>
+        <div class="nav-store-badges">
+          <a href="https://play.google.com/store/apps/details?id=com.gigly.app" target="_blank" rel="noopener noreferrer" class="store-badge" aria-label="{"Disponible en Google Play" if es else "Get it on Google Play"}">
+            <img src="{"/assets/badges/google-play-es.png" if es else "/assets/badges/google-play-en.png"}" alt="{"Disponible en Google Play" if es else "Get it on Google Play"}" />
+          </a>
+          <a href="https://apps.apple.com/app/id6832022939" target="_blank" rel="noopener noreferrer" class="store-badge" aria-label="{"Descargar en el App Store" if es else "Download on the App Store"}">
+            <img src="/assets/badges/app-store.svg" alt="{"Descargar en el App Store" if es else "Download on the App Store"}" />
+          </a>
+        </div>
       </div>
       <button class="menu-btn material-symbols-rounded" aria-label="{"Abrir menú" if es else "Open menu"}">menu</button>
     </div>
@@ -120,6 +127,14 @@ def chrome(lang, alt_href):
           Gigly
         </div>
         <p>{"Construido para el ritmo de la industria musical independiente." if es else "Built for the rhythm of the independent music industry."}</p>
+        <div class="store-badges footer-store-badges">
+          <a href="https://play.google.com/store/apps/details?id=com.gigly.app" target="_blank" rel="noopener noreferrer" class="store-badge" aria-label="{"Disponible en Google Play" if es else "Get it on Google Play"}">
+            <img src="{"/assets/badges/google-play-es.png" if es else "/assets/badges/google-play-en.png"}" alt="{"Disponible en Google Play" if es else "Get it on Google Play"}" />
+          </a>
+          <a href="https://apps.apple.com/app/id6832022939" target="_blank" rel="noopener noreferrer" class="store-badge" aria-label="{"Descargar en el App Store" if es else "Download on the App Store"}">
+            <img src="/assets/badges/app-store.svg" alt="{"Descargar en el App Store" if es else "Download on the App Store"}" />
+          </a>
+        </div>
       </div>
       <div class="footer-links">
         <div class="link-group">
@@ -130,8 +145,6 @@ def chrome(lang, alt_href):
           <a href="{"/blog" if es else "/en/blog"}">Blog</a>
           <a href="/guias">{"Guías" if es else "Guides"}</a>
           <a href="/ayuda">{"Centro de Ayuda" if es else "Help Center"}</a>
-          <a href="https://apps.apple.com/app/id6832022939" target="_blank" rel="noopener noreferrer">App Store (iOS)</a>
-          <a href="https://play.google.com/store/apps/details?id=com.gigly.app" target="_blank" rel="noopener noreferrer">Google Play</a>
         </div>
         <div class="link-group">
           <h4>Legal</h4>

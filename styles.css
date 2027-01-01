@@ -104,6 +104,59 @@ h4,
   transform: translateY(-2px);
 }
 
+.store-badges {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+
+.store-badge {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+  transition: var(--transition);
+}
+
+.store-badge:hover {
+  transform: translateY(-2px);
+  opacity: 0.94;
+}
+
+.store-badge img {
+  height: 48px;
+  width: auto;
+  display: block;
+}
+
+.nav-store-badges {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.nav-store-badges .store-badge img {
+  height: 34px;
+}
+
+.footer-store-badges {
+  margin-top: 16px;
+}
+
+.footer-store-badges .store-badge img {
+  height: 42px;
+}
+
+@media (max-width: 480px) {
+  .store-badge img {
+    height: 42px;
+  }
+
+  .footer-store-badges .store-badge img {
+    height: 38px;
+  }
+}
+
 .btn-appstore {
   position: relative;
   cursor: pointer;

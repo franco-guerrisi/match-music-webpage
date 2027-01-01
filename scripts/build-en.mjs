@@ -161,6 +161,9 @@ function rewriteUrls(html, src) {
   };
 
   return html.replace(/(href|src)="([^"]+)"/g, (m, attr, val) => {
+    if (val === '/assets/badges/google-play-es.png') {
+      return `${attr}="/assets/badges/google-play-en.png"`;
+    }
     if (val === '/conciertos' || val.startsWith('/conciertos/')) {
       return `${attr}="/en/concerts${val.slice('/conciertos'.length)}"`;
     }
@@ -376,6 +379,11 @@ for (const page of PAGES) {
   // content
   html = rewriteUrls(html, page.src);
   html = applyDataI18n(html);
+  html = html
+    .replace(/aria-label="Disponible en Google Play"/g, 'aria-label="Get it on Google Play"')
+    .replace(/alt="Disponible en Google Play"/g, 'alt="Get it on Google Play"')
+    .replace(/aria-label="Descargar en el App Store"/g, 'aria-label="Download on the App Store"')
+    .replace(/alt="Descargar en el App Store"/g, 'alt="Download on the App Store"');
   if (page.legal) html = swapLegalLang(html);
   if (page.deletion) html = swapDeletionLang(html);
   html = swapSwitcher(html);
