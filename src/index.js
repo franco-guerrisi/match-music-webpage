@@ -480,6 +480,11 @@ async function handleCityRoute(url, ctx) {
   const cached = await cache.match(cacheKey);
   if (cached) return cached;
 
+  // If the request used a trailing slash, redirect to the canonical path before caching.
+  if (pathname !== normalized) {
+    return Response.redirect(`${origin}${normalized}${url.search}`, 301);
+  }
+
   let html;
   if (isIndex) {
     html = renderCityIndex(lang);
@@ -493,11 +498,6 @@ async function handleCityRoute(url, ctx) {
     }
     const events = await fetchCityEvents(city, lang);
     html = renderCityPage({ city, slug, lang, events });
-  }
-
-  // If the request used a trailing slash, redirect to the canonical path.
-  if (pathname !== normalized) {
-    return Response.redirect(`${origin}${normalized}${url.search}`, 301);
   }
 
   const response = new Response(html, {
@@ -516,6 +516,13 @@ export default {
   async fetch(request, env, ctx) {
     const url = new URL(request.url);
     const { pathname, search } = url;
+
+    // Canonicalize alternate Cloudflare HTTPS ports (e.g. 8443, 2087) to the main origin.
+    if (url.port && url.port !== '443') {
+      const canonical = new URL(request.url);
+      canonical.port = '';
+      return Response.redirect(canonical.toString(), 301);
+    }
 
     if (request.method === 'GET' || request.method === 'HEAD') {
       const cityResponse = await handleCityRoute(url, ctx);

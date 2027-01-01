@@ -1,3 +1,36 @@
+# Canonical URL normalization (301)
+/index.html / 301
+/planes/index.html /planes 301
+/planes/ /planes 301
+/terminos-de-servicio/index.html /terminos-de-servicio 301
+/terminos-de-servicio/ /terminos-de-servicio 301
+/politica-de-privacidad/index.html /politica-de-privacidad 301
+/politica-de-privacidad/ /politica-de-privacidad 301
+/politica-de-cookies/index.html /politica-de-cookies 301
+/politica-de-cookies/ /politica-de-cookies 301
+/eliminacion-de-cuenta/index.html /eliminacion-de-cuenta 301
+/eliminacion-de-cuenta/ /eliminacion-de-cuenta 301
+/ayuda/index.html /ayuda 301
+/ayuda/ /ayuda 301
+/guias/index.html /guias 301
+/guias/ /guias 301
+/blog/index.html /blog 301
+/blog/ /blog 301
+/en/index.html /en 301
+/en/ /en 301
+/en/planes/index.html /en/planes 301
+/en/planes/ /en/planes 301
+/en/terminos-de-servicio/index.html /en/terminos-de-servicio 301
+/en/terminos-de-servicio/ /en/terminos-de-servicio 301
+/en/politica-de-privacidad/index.html /en/politica-de-privacidad 301
+/en/politica-de-privacidad/ /en/politica-de-privacidad 301
+/en/politica-de-cookies/index.html /en/politica-de-cookies 301
+/en/politica-de-cookies/ /en/politica-de-cookies 301
+/en/eliminacion-de-cuenta/index.html /en/eliminacion-de-cuenta 301
+/en/eliminacion-de-cuenta/ /en/eliminacion-de-cuenta 301
+/en/blog/index.html /en/blog 301
+/en/blog/ /en/blog 301
+
 /t_rminos_de_servicio/* /terminos-de-servicio 301
 /t_rminos_de_servicio /terminos-de-servicio 301
 /pol_tica_de_privacidad/* /politica-de-privacidad 301
