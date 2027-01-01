@@ -32,17 +32,11 @@
   <meta name="twitter:image" content="https://gigly-app.com/assets/og/og-default.png" />
 
   <!-- Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap"
-    rel="stylesheet" />
-
-  <!-- Icons (Monochrome Symbols) -->
-  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,0,0"
-    rel="stylesheet" />
-
-  <!-- Styles -->
+<!-- Icons (Monochrome Symbols) -->
+<!-- Styles -->
+<link rel="preload" href="/assets/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/assets/fonts/material-symbols-rounded.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="../styles.css" />
 
   <style>
@@ -757,7 +751,7 @@
   <nav class="navbar glass">
     <div class="nav-content">
       <a href="/" class="logo">
-        <img class="logo-img" src="/assets/gigly-logo-badge.png" alt="" width="34" height="34" />
+        <img class="logo-img" src="/assets/gigly-logo-badge-sm.png" alt="" width="34" height="34" />
         Gigly
       </a>
                   <div class="nav-links">
@@ -768,7 +762,7 @@
 <a href="/conciertos" data-i18n="nav.concerts">Conciertos</a>
         <div class="nav-more">
           <button type="button" class="nav-more-btn active" aria-label="Más" aria-haspopup="true" aria-expanded="false">
-            <span class="material-symbols-rounded">more_horiz</span>
+            <span class="material-symbols-rounded">&#xE5D3;</span>
           </button>
           <div class="nav-more-menu" role="menu">
             <a href="/blog" role="menuitem" data-i18n="nav.blog">Blog</a>
@@ -792,7 +786,7 @@
     </a>
 </div>
       </div>
-      <button class="menu-btn material-symbols-rounded" aria-label="Abrir menú">menu</button>
+      <button class="menu-btn material-symbols-rounded" aria-label="Abrir menú">&#xE5D2;</button>
     </div>
   </nav>
 
@@ -815,11 +809,11 @@
 
     <!-- Studio Command Search Console -->
     <div class="search-wrapper">
-      <span class="material-symbols-rounded search-icon">search</span>
+      <span class="material-symbols-rounded search-icon">&#xE8B6;</span>
       <input type="text" id="helpSearch" class="search-input"
         placeholder="Buscar preguntas o funciones (ej: Band Inbox, Spotify PRO, Transferir banda)..."
         autocomplete="off" spellcheck="false" />
-      <button id="clearSearchBtn" class="search-clear material-symbols-rounded" aria-label="Limpiar búsqueda">close</button>
+      <button id="clearSearchBtn" class="search-clear material-symbols-rounded" aria-label="Limpiar búsqueda">&#xE14C;</button>
     </div>
 
     <!-- Píldoras Selectoras de Categoría -->
@@ -842,7 +836,7 @@
     <!-- Tarjeta Directa al Manual GitBook -->
     <a href="https://gigly-help-center.gitbook.io/gigly-help-center-docs/" target="_blank" rel="noopener noreferrer" class="gitbook-card">
       <div class="gitbook-card-left">
-        <div class="gitbook-badge-icon material-symbols-rounded">menu_book</div>
+        <div class="gitbook-badge-icon material-symbols-rounded">&#xEA19;</div>
         <div>
           <div class="gitbook-title">Manual Oficial en GitBook Docs</div>
           <div class="gitbook-desc">¿Prefieres la guía completa interactiva por capítulos? Explora la documentación exhaustiva.</div>
@@ -850,14 +844,14 @@
       </div>
       <div class="gitbook-action">
         <span>Abrir Docs</span>
-        <span class="material-symbols-rounded" style="font-size: 18px;">open_in_new</span>
+        <span class="material-symbols-rounded" style="font-size: 18px;">&#xE895;</span>
       </div>
     </a>
 
     <!-- Tarjeta a las guías paso a paso publicadas en el sitio -->
     <a href="/guias" class="gitbook-card">
       <div class="gitbook-card-left">
-        <div class="gitbook-badge-icon material-symbols-rounded">auto_stories</div>
+        <div class="gitbook-badge-icon material-symbols-rounded">&#xE666;</div>
         <div>
           <div class="gitbook-title">Guías de uso paso a paso</div>
           <div class="gitbook-desc">Perfil de músico, gestión de bandas, eventos, promociones, Band Inbox, mensajería y Gigly PRO.</div>
@@ -865,7 +859,7 @@
       </div>
       <div class="gitbook-action">
         <span>Ver Guías</span>
-        <span class="material-symbols-rounded" style="font-size: 18px;">arrow_forward</span>
+        <span class="material-symbols-rounded" style="font-size: 18px;">&#xE5C8;</span>
       </div>
     </a>
 
@@ -891,7 +885,7 @@
         <div class="faq-item">
           <div class="faq-question">
             <span>¿Cómo completo mi perfil artístico y reproductor de Spotify?</span>
-            <span class="material-symbols-rounded chevron">expand_more</span>
+            <span class="material-symbols-rounded chevron">&#xE5CF;</span>
           </div>
           <div class="faq-answer">
             Ve a tu perfil tocando tu avatar y pulsa <strong>Editar Perfil</strong>. Podrás ingresar tu nombre artístico, bio, instrumentos y enlaces a redes. <em>Nota importante:</em> El reproductor interactivo incrustado de Spotify solo se activa para perfiles que disponen de una suscripción activa a <strong>Gigly PRO</strong>.
@@ -901,7 +895,7 @@
         <div class="faq-item">
           <div class="faq-question">
             <span>¿Cómo busco y filtro músicos en la app?</span>
-            <span class="material-symbols-rounded chevron">expand_more</span>
+            <span class="material-symbols-rounded chevron">&#xE5CF;</span>
           </div>
           <div class="faq-answer">
             En la sección <strong>Explorar Músicos</strong> puedes filtrar por <strong>instrumento o rol</strong>, <strong>género musical</strong> y <strong>ubicación geográfica</strong>.
@@ -911,7 +905,7 @@
         <div class="faq-item">
           <div class="faq-question">
             <span>¿Cómo funciona Conectar, Seguir y el envío de Mensajes Directos?</span>
-            <span class="material-symbols-rounded chevron">expand_more</span>
+            <span class="material-symbols-rounded chevron">&#xE5CF;</span>
           </div>
           <div class="faq-answer">
             <strong>Conectar:</strong> Permite establecer un vínculo profesional. <em>Solo puedes enviar mensajes directos privados si ambas partes han aceptado conectar</em>.<br/><br/>
@@ -937,7 +931,7 @@
         <div class="faq-item">
           <div class="faq-question">
             <span>¿Cómo creo una banda e invito integrantes?</span>
-            <span class="material-symbols-rounded chevron">expand_more</span>
+            <span class="material-symbols-rounded chevron">&#xE5CF;</span>
           </div>
           <div class="faq-answer">
             En la pestaña <strong>Bandas</strong> pulsa <strong>+ Crear Banda</strong>. Recuerda que cada usuario solo puede pertenecer o administrar <strong>una sola banda activa</strong>. La banda cuenta con foto de portada (no tiene foto de perfil individual). Para invitar integrantes, <em>únicamente puedes invitar a usuarios que formen parte de tus conexiones mutuas aceptadas</em>.
@@ -947,7 +941,7 @@
         <div class="faq-item">
           <div class="faq-question">
             <span>¿Qué es el Band Inbox y qué roles existen?</span>
-            <span class="material-symbols-rounded chevron">expand_more</span>
+            <span class="material-symbols-rounded chevron">&#xE5CF;</span>
           </div>
           <div class="faq-answer">
             El <strong>Band Inbox</strong> es la bandeja compartida donde los miembros de la banda pueden gestionar mensajes de salas y organizadores.<br/><br/>
@@ -958,7 +952,7 @@
         <div class="faq-item">
           <div class="faq-question">
             <span>¿Cómo se transfiere la propiedad de una banda?</span>
-            <span class="material-symbols-rounded chevron">expand_more</span>
+            <span class="material-symbols-rounded chevron">&#xE5CF;</span>
           </div>
           <div class="faq-answer">
             Solo el <strong>Propietario</strong> tiene desbloqueado el botón de <strong>Configuración</strong> en Gestión de banda. El flujo requiere ingresar el email del nuevo dueño (que debe ser miembro), confirmar un código de verificación de 6 dígitos enviado a su correo e introducir la contraseña actual del propietario por seguridad.
@@ -983,7 +977,7 @@
         <div class="faq-item">
           <div class="faq-question">
             <span>¿Cómo publico un evento y cómo se configura el precio?</span>
-            <span class="material-symbols-rounded chevron">expand_more</span>
+            <span class="material-symbols-rounded chevron">&#xE5CF;</span>
           </div>
           <div class="faq-answer">
             En <strong>Eventos</strong> pulsa <strong>+ Nuevo Evento</strong>. Rellena título, fecha, hora, sala y bandas participantes. Se pregunta si es un <strong>evento gratuito o pago</strong>; si es pago, puedes indicar opcionalmente el precio de la entrada y el enlace de boletería oficial.
@@ -993,7 +987,7 @@
         <div class="faq-item">
           <div class="faq-question">
             <span>¿Se puede editar un evento ya publicado?</span>
-            <span class="material-symbols-rounded chevron">expand_more</span>
+            <span class="material-symbols-rounded chevron">&#xE5CF;</span>
           </div>
           <div class="faq-answer">
             <strong>No</strong>. Los eventos publicados no se pueden editar. Si ocurrió un cambio de fecha, sala o error, <strong>se debe cancelar el evento y crear uno nuevo</strong>. Todos los seguidores recibirán aviso de la cancelación.
@@ -1003,7 +997,7 @@
         <div class="faq-item">
           <div class="faq-question">
             <span>¿Cómo funciona la Vista Mapa de conciertos?</span>
-            <span class="material-symbols-rounded chevron">expand_more</span>
+            <span class="material-symbols-rounded chevron">&#xE5CF;</span>
           </div>
           <div class="faq-answer">
             Activa el conmutador de Vista Mapa en Eventos para localizar salas con conciertos confirmados en tu área o en cualquier ciudad a la que desees desplazarte.
@@ -1028,7 +1022,7 @@
         <div class="faq-item">
           <div class="faq-question">
             <span>¿Cuáles son los niveles de promoción de eventos?</span>
-            <span class="material-symbols-rounded chevron">expand_more</span>
+            <span class="material-symbols-rounded chevron">&#xE5CF;</span>
           </div>
           <div class="faq-answer">
             <strong>Básico:</strong> 100 puntos base y visibilidad en la ciudad del show.<br/>
@@ -1056,7 +1050,7 @@
         <div class="faq-item">
           <div class="faq-question">
             <span>¿Qué analíticas detalladas incluye el plan Gigly PRO?</span>
-            <span class="material-symbols-rounded chevron">expand_more</span>
+            <span class="material-symbols-rounded chevron">&#xE5CF;</span>
           </div>
           <div class="faq-answer">
             Gigly PRO incluye un panel profesional de analíticas:<br/>
@@ -1074,7 +1068,7 @@
         <div class="faq-item">
           <div class="faq-question">
             <span>¿Cómo restauro mi suscripción en otro teléfono?</span>
-            <span class="material-symbols-rounded chevron">expand_more</span>
+            <span class="material-symbols-rounded chevron">&#xE5CF;</span>
           </div>
           <div class="faq-answer">
             Abre Gigly > Configuración > Cuenta y pulsa <strong>Restaurar Compras</strong>. Tu plan se sincronizará al instante con Google Play o Apple App Store sin costes adicionales.
@@ -1086,18 +1080,18 @@
     <!-- Tarjeta de Soporte Técnico Especializado -->
     <div class="contact-card">
       <div class="contact-meta-badge">
-        <span class="material-symbols-rounded" style="font-size: 16px;">headset_mic</span>
+        <span class="material-symbols-rounded" style="font-size: 16px;">&#xE311;</span>
         Mesa de Ayuda para Artistas y Salas
       </div>
       <h3>¿Tienes alguna consulta adicional?</h3>
       <p>Nuestro equipo de soporte técnico está disponible para asistirte con tu cuenta, banda o eventos.</p>
       <div class="contact-actions">
         <a href="mailto:support@gigly-app.com?subject=Consulta%20Soporte%20Gigly" class="btn btn-primary">
-          <span class="material-symbols-rounded">mail</span>
+          <span class="material-symbols-rounded">&#xE0BE;</span>
           Escribir a Soporte Técnico
         </a>
         <a href="https://gigly-help-center.gitbook.io/gigly-help-center-docs/" target="_blank" rel="noopener noreferrer" class="btn btn-store">
-          <span class="material-symbols-rounded">open_in_new</span>
+          <span class="material-symbols-rounded">&#xE895;</span>
           Ver Manual Completo
         </a>
       </div>
@@ -1109,7 +1103,7 @@
     <div class="footer-content">
       <div class="footer-brand">
         <div class="logo">
-          <img class="logo-img" src="/assets/gigly-logo-badge.png" alt="" width="34" height="34" />
+          <img class="logo-img" src="/assets/gigly-logo-badge-sm.png" alt="" width="34" height="34" />
           Gigly
         </div>
         <p data-i18n="footer.slogan">Construido para el ritmo de la industria musical independiente.</p>

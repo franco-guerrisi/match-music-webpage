@@ -94,7 +94,7 @@ def chrome(lang, es_href, en_href):
     nav = f"""  <nav class="navbar glass">
     <div class="nav-content">
       <a href="{"/" if es else "/en"}" class="logo">
-        <img class="logo-img" src="/assets/gigly-logo-badge.png" alt="" width="34" height="34" />
+        <img class="logo-img" src="/assets/gigly-logo-badge-sm.png" alt="" width="34" height="34" />
         Gigly
       </a>
       <div class="nav-links">
@@ -105,7 +105,7 @@ def chrome(lang, es_href, en_href):
         <a href="{"/conciertos" if es else "/en/concerts"}">{"Conciertos" if es else "Concerts"}</a>
         <div class="nav-more">
           <button type="button" class="nav-more-btn active" aria-label="{"Más" if es else "More"}" aria-haspopup="true" aria-expanded="false">
-            <span class="material-symbols-rounded">more_horiz</span>
+            <span class="material-symbols-rounded">&#xE5D3;</span>
           </button>
           <div class="nav-more-menu" role="menu">
             <a href="{"/blog" if es else "/en/blog"}" role="menuitem" class="active" aria-current="page">Blog</a>
@@ -129,14 +129,14 @@ def chrome(lang, es_href, en_href):
           </a>
         </div>
       </div>
-      <button class="menu-btn material-symbols-rounded" aria-label="{"Abrir menú" if es else "Open menu"}">menu</button>
+      <button class="menu-btn material-symbols-rounded" aria-label="{"Abrir menú" if es else "Open menu"}">&#xE5D2;</button>
     </div>
   </nav>"""
     footer = f"""  <footer class="footer">
     <div class="footer-content">
       <div class="footer-brand">
         <div class="logo">
-          <img class="logo-img" src="/assets/gigly-logo-badge.png" alt="" width="34" height="34" />
+          <img class="logo-img" src="/assets/gigly-logo-badge-sm.png" alt="" width="34" height="34" />
           Gigly
         </div>
         <p>{"Construido para el ritmo de la industria musical independiente." if es else "Built for the rhythm of the independent music industry."}</p>
@@ -217,6 +217,10 @@ def head(lang, title, description, canonical, alternates, json_ld_blocks):
 {lds}
 {guides.PAGE_CSS}
 {EXTRA_CSS}
+<link rel="preload" href="/assets/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/assets/fonts/material-symbols-rounded.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/fonts.css" />
 </head>
 <body>"""
 

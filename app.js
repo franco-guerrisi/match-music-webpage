@@ -165,7 +165,7 @@ document.addEventListener('DOMContentLoaded', () => {
         .map(
           (feat) => `
           <li>
-            <span class="material-symbols-rounded">check_circle</span>
+            <span class="material-symbols-rounded">&#xE86C;</span>
             <span>${feat}</span>
           </li>
         `

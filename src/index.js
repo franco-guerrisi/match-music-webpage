@@ -472,7 +472,7 @@ function renderChrome(lang, esHref = '/conciertos', enHref = '/en/concerts') {
   <nav class="navbar glass">
     <div class="nav-content">
       <a href="${es ? '/' : '/en'}" class="logo">
-        <img class="logo-img" src="/assets/gigly-logo-badge.png" alt="" width="34" height="34" />
+        <img class="logo-img" src="/assets/gigly-logo-badge-sm.png" alt="" width="34" height="34" />
         Gigly
       </a>
       <div class="nav-links">
@@ -483,7 +483,7 @@ function renderChrome(lang, esHref = '/conciertos', enHref = '/en/concerts') {
         <a href="${es ? '/conciertos' : '/en/concerts'}" class="active" aria-current="page">${es ? 'Conciertos' : 'Concerts'}</a>
         <div class="nav-more">
           <button type="button" class="nav-more-btn" aria-label="${es ? 'Más' : 'More'}" aria-haspopup="true" aria-expanded="false">
-            <span class="material-symbols-rounded">more_horiz</span>
+            <span class="material-symbols-rounded">&#xE5D3;</span>
           </button>
           <div class="nav-more-menu" role="menu">
             <a href="${es ? '/blog' : '/en/blog'}" role="menuitem">Blog</a>
@@ -507,7 +507,7 @@ function renderChrome(lang, esHref = '/conciertos', enHref = '/en/concerts') {
           </a>
         </div>
       </div>
-      <button class="menu-btn material-symbols-rounded" aria-label="${es ? 'Abrir menú' : 'Open menu'}">menu</button>
+      <button class="menu-btn material-symbols-rounded" aria-label="${es ? 'Abrir menú' : 'Open menu'}">&#xE5D2;</button>
     </div>
   </nav>`;
 
@@ -516,7 +516,7 @@ function renderChrome(lang, esHref = '/conciertos', enHref = '/en/concerts') {
     <div class="footer-content">
       <div class="footer-brand">
         <div class="logo">
-          <img class="logo-img" src="/assets/gigly-logo-badge.png" alt="" width="34" height="34" />
+          <img class="logo-img" src="/assets/gigly-logo-badge-sm.png" alt="" width="34" height="34" />
           Gigly
         </div>
         <p>${es ? 'Construido para el ritmo de la industria musical independiente.' : 'Built for the rhythm of the independent music industry.'}</p>
@@ -585,11 +585,10 @@ function renderHead({
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
     <link rel="manifest" href="/site.webmanifest" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
-    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet" />
-    <link rel="stylesheet" href="/styles.css" />
+<link rel="preload" href="/assets/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/assets/fonts/material-symbols-rounded.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="/styles.css" />
     <title>${escapeHtml(title)}</title>
     <meta name="description" content="${escapeHtml(description)}" />
     <meta name="robots" content="${robots}" />
@@ -1062,7 +1061,7 @@ async function handleCityRoute(url, request, ctx) {
 
   const cache = caches.default;
   const cacheKey = new Request(
-    `${SITE_ORIGIN}${normalized}${hasDateFilter ? `?from=${from}&to=${to}&v=nav2` : '?v=nav2'}`,
+    `${SITE_ORIGIN}${normalized}${hasDateFilter ? `?from=${from}&to=${to}&v=perf2` : '?v=perf2'}`,
     { method: 'GET' }
   );
   const cached = await cache.match(cacheKey);

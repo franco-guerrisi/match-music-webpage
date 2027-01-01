@@ -78,20 +78,11 @@
     </script>
 
     <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap"
-      rel="stylesheet"
-    />
-
-    <!-- Icons -->
-    <link
-      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,1,0"
-      rel="stylesheet"
-    />
-
-    <!-- Styles -->
+<!-- Icons -->
+<!-- Styles -->
+<link rel="preload" href="/assets/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/assets/fonts/material-symbols-rounded.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="../styles.css" />
   </head>
   <body>
@@ -99,7 +90,7 @@
     <nav class="navbar glass">
       <div class="nav-content">
         <a href="/" class="logo">
-          <img class="logo-img" src="/assets/gigly-logo-badge.png" alt="" width="34" height="34" />
+          <img class="logo-img" src="/assets/gigly-logo-badge-sm.png" alt="" width="34" height="34" />
           Gigly
         </a>
                     <div class="nav-links">
@@ -110,7 +101,7 @@
 <a href="/conciertos" data-i18n="nav.concerts">Conciertos</a>
         <div class="nav-more">
           <button type="button" class="nav-more-btn" aria-label="Más" aria-haspopup="true" aria-expanded="false">
-            <span class="material-symbols-rounded">more_horiz</span>
+            <span class="material-symbols-rounded">&#xE5D3;</span>
           </button>
           <div class="nav-more-menu" role="menu">
             <a href="/blog" role="menuitem" data-i18n="nav.blog">Blog</a>
@@ -135,7 +126,7 @@
     </a>
 </div>
         </div>
-        <button class="menu-btn material-symbols-rounded" aria-label="Abrir menú">menu</button>
+        <button class="menu-btn material-symbols-rounded" aria-label="Abrir menú">&#xE5D2;</button>
       </div>
     </nav>
 
@@ -179,7 +170,7 @@
           </div>
 
           <div class="plan-trial-notice" style="background: rgba(255, 255, 255, 0.05); color: var(--text-secondary); border-color: rgba(255, 255, 255, 0.1);">
-            <span class="material-symbols-rounded">check_circle</span>
+            <span class="material-symbols-rounded">&#xE86C;</span>
             <span data-i18n="pricing.freemium.notice">Acceso inmediato a la red global de Gigly</span>
           </div>
 
@@ -224,7 +215,7 @@
           </div>
 
           <div class="plan-trial-notice">
-            <span class="material-symbols-rounded">redeem</span>
+            <span class="material-symbols-rounded">&#xE8B1;</span>
             <span data-i18n-html="pricing.pro.trial"><strong>14 días de prueba gratis</strong> — sin cobros hasta el día 15</span>
           </div>
 
@@ -337,7 +328,7 @@
           <div class="faq-item">
             <button class="faq-question">
               <span data-i18n="pricing.faq.q1">¿Cómo funciona la prueba gratuita de 14 días?</span>
-              <span class="material-symbols-rounded">expand_more</span>
+              <span class="material-symbols-rounded">&#xE5CF;</span>
             </button>
             <div class="faq-answer">
               <p data-i18n="pricing.faq.a1">
@@ -349,7 +340,7 @@
           <div class="faq-item">
             <button class="faq-question">
               <span data-i18n="pricing.faq.q2">¿Puedo cambiar de plan mensual a anual más tarde?</span>
-              <span class="material-symbols-rounded">expand_more</span>
+              <span class="material-symbols-rounded">&#xE5CF;</span>
             </button>
             <div class="faq-answer">
               <p data-i18n="pricing.faq.a2">
@@ -361,7 +352,7 @@
           <div class="faq-item">
             <button class="faq-question">
               <span data-i18n="pricing.faq.q3">¿Qué métodos de pago se aceptan?</span>
-              <span class="material-symbols-rounded">expand_more</span>
+              <span class="material-symbols-rounded">&#xE5CF;</span>
             </button>
             <div class="faq-answer">
               <p data-i18n="pricing.faq.a3">
@@ -373,7 +364,7 @@
           <div class="faq-item">
             <button class="faq-question">
               <span data-i18n="pricing.faq.q4">¿Puedo usar Gigly gratis para siempre?</span>
-              <span class="material-symbols-rounded">expand_more</span>
+              <span class="material-symbols-rounded">&#xE5CF;</span>
             </button>
             <div class="faq-answer">
               <p data-i18n="pricing.faq.a4">
@@ -408,7 +399,7 @@
     <div class="footer-content">
       <div class="footer-brand">
         <div class="logo">
-          <img class="logo-img" src="/assets/gigly-logo-badge.png" alt="" width="34" height="34" />
+          <img class="logo-img" src="/assets/gigly-logo-badge-sm.png" alt="" width="34" height="34" />
           Gigly
         </div>
         <p data-i18n="footer.slogan">Construido para el ritmo de la industria musical independiente.</p>

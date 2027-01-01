@@ -36,17 +36,11 @@
   <meta name="twitter:image" content="https://gigly-app.com/assets/og/og-default.png" />
 
   <!-- Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap"
-    rel="stylesheet" />
-
-  <!-- Icons -->
-  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,1,0"
-    rel="stylesheet" />
-
-  <!-- Styles -->
+<!-- Icons -->
+<!-- Styles -->
+<link rel="preload" href="/assets/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/assets/fonts/material-symbols-rounded.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="../styles.css" />
 </head>
 
@@ -55,7 +49,7 @@
   <nav class="navbar glass">
     <div class="nav-content">
       <a href="/" class="logo">
-        <img class="logo-img" src="/assets/gigly-logo-badge.png" alt="" width="34" height="34" />
+        <img class="logo-img" src="/assets/gigly-logo-badge-sm.png" alt="" width="34" height="34" />
         Gigly
       </a>
                   <div class="nav-links">
@@ -66,7 +60,7 @@
 <a href="/conciertos" data-i18n="nav.concerts">Conciertos</a>
         <div class="nav-more">
           <button type="button" class="nav-more-btn" aria-label="Más" aria-haspopup="true" aria-expanded="false">
-            <span class="material-symbols-rounded">more_horiz</span>
+            <span class="material-symbols-rounded">&#xE5D3;</span>
           </button>
           <div class="nav-more-menu" role="menu">
             <a href="/blog" role="menuitem" data-i18n="nav.blog">Blog</a>
@@ -91,7 +85,7 @@
     </a>
 </div>
       </div>
-      <button class="menu-btn material-symbols-rounded" aria-label="Abrir menú">menu</button>
+      <button class="menu-btn material-symbols-rounded" aria-label="Abrir menú">&#xE5D2;</button>
     </div>
   </nav>
 
@@ -105,7 +99,7 @@
         Tu privacidad y la seguridad de tus datos son pilares fundamentales en Gigly. Este documento detalla cómo recopilamos, protegemos y gestionamos tu información.
       </p>
       <div class="legal-meta">
-        <span class="material-symbols-rounded" style="font-size: 1.1rem; color: var(--primary-light)">verified</span>
+        <span class="material-symbols-rounded" style="font-size: 1.1rem; color: var(--primary-light)">&#xE031;</span>
         <span data-i18n="privacy.updated">Última actualización: Septiembre de 2026</span>
       </div>
     </div>
@@ -117,7 +111,7 @@
     <!-- Sidebar Table of Contents (Sticky) -->
     <aside class="legal-sidebar">
       <h3>
-        <span class="material-symbols-rounded" style="color: var(--primary)">lock</span>
+        <span class="material-symbols-rounded" style="color: var(--primary)">&#xE88D;</span>
         <span data-i18n="privacy.toc.title">Contenido del Documento</span>
       </h3>
       
@@ -164,7 +158,7 @@
         <!-- Section 1 -->
         <section id="sec-1" class="legal-section">
           <div class="legal-section-header">
-            <div class="legal-section-icon"><span class="material-symbols-rounded">dataset</span></div>
+            <div class="legal-section-icon"><span class="material-symbols-rounded">&#xF8EE;</span></div>
             <h2>1. Información que Recopilamos</h2>
           </div>
           <p class="legal-text">
@@ -181,7 +175,7 @@
         <!-- Section 2 -->
         <section id="sec-2" class="legal-section">
           <div class="legal-section-header">
-            <div class="legal-section-icon"><span class="material-symbols-rounded">psychology</span></div>
+            <div class="legal-section-icon"><span class="material-symbols-rounded">&#xEA4A;</span></div>
             <h2>2. Finalidad del Tratamiento de Datos</h2>
           </div>
           <p class="legal-text">
@@ -198,7 +192,7 @@
         <!-- Section 3 -->
         <section id="sec-3" class="legal-section">
           <div class="legal-section-header">
-            <div class="legal-section-icon"><span class="material-symbols-rounded">location_on</span></div>
+            <div class="legal-section-icon"><span class="material-symbols-rounded">&#xE0C8;</span></div>
             <h2>3. Servicios de Geolocalización Espacial (PostGIS)</h2>
           </div>
           <p class="legal-text">
@@ -212,7 +206,7 @@
         <!-- Section 4 -->
         <section id="sec-4" class="legal-section">
           <div class="legal-section-header">
-            <div class="legal-section-icon"><span class="material-symbols-rounded">security</span></div>
+            <div class="legal-section-icon"><span class="material-symbols-rounded">&#xE32A;</span></div>
             <h2>4. Seguridad, Cifrado y Almacenamiento de Datos</h2>
           </div>
           <p class="legal-text">
@@ -228,7 +222,7 @@
         <!-- Section 5 - Cookies -->
         <section id="cookies" class="legal-section">
           <div class="legal-section-header">
-            <div class="legal-section-icon"><span class="material-symbols-rounded">cookie</span></div>
+            <div class="legal-section-icon"><span class="material-symbols-rounded">&#xEAAC;</span></div>
             <h2>5. Política de Cookies y Tecnologías de Almacenamiento Local</h2>
           </div>
           <p class="legal-text">
@@ -250,7 +244,7 @@
         <!-- Section 6 -->
         <section id="sec-6" class="legal-section">
           <div class="legal-section-header">
-            <div class="legal-section-icon"><span class="material-symbols-rounded">person_pin</span></div>
+            <div class="legal-section-icon"><span class="material-symbols-rounded">&#xE55A;</span></div>
             <h2>6. Derechos de los Usuarios (RGPD / ARCO)</h2>
           </div>
           <p class="legal-text">
@@ -267,7 +261,7 @@
         <!-- Section 7 -->
         <section id="sec-7" class="legal-section">
           <div class="legal-section-header">
-            <div class="legal-section-icon"><span class="material-symbols-rounded">delete_forever</span></div>
+            <div class="legal-section-icon"><span class="material-symbols-rounded">&#xE92B;</span></div>
             <h2>7. Eliminación de Cuenta y Retención de Datos</h2>
           </div>
           <p class="legal-text">
@@ -289,7 +283,7 @@
         <!-- Section 8 -->
         <section id="sec-8" class="legal-section">
           <div class="legal-section-header">
-            <div class="legal-section-icon"><span class="material-symbols-rounded">public</span></div>
+            <div class="legal-section-icon"><span class="material-symbols-rounded">&#xE80B;</span></div>
             <h2>8. Menores de Edad y Transferencias Internacionales</h2>
           </div>
           <p class="legal-text">
@@ -300,7 +294,7 @@
         <!-- Section 9 -->
         <section id="sec-9" class="legal-section">
           <div class="legal-section-header">
-            <div class="legal-section-icon"><span class="material-symbols-rounded">mark_email_read</span></div>
+            <div class="legal-section-icon"><span class="material-symbols-rounded">&#xE9FD;</span></div>
             <h2>9. Delegado de Protección de Datos y Contacto</h2>
           </div>
           <p class="legal-text">
@@ -323,7 +317,7 @@
         <!-- Section 1 -->
         <section id="sec-1" class="legal-section">
           <div class="legal-section-header">
-            <div class="legal-section-icon"><span class="material-symbols-rounded">dataset</span></div>
+            <div class="legal-section-icon"><span class="material-symbols-rounded">&#xF8EE;</span></div>
             <h2>1. Information We Collect</h2>
           </div>
           <p class="legal-text">
@@ -340,7 +334,7 @@
         <!-- Section 2 -->
         <section id="sec-2" class="legal-section">
           <div class="legal-section-header">
-            <div class="legal-section-icon"><span class="material-symbols-rounded">psychology</span></div>
+            <div class="legal-section-icon"><span class="material-symbols-rounded">&#xEA4A;</span></div>
             <h2>2. How We Use Information</h2>
           </div>
           <p class="legal-text">
@@ -357,7 +351,7 @@
         <!-- Section 3 -->
         <section id="sec-3" class="legal-section">
           <div class="legal-section-header">
-            <div class="legal-section-icon"><span class="material-symbols-rounded">location_on</span></div>
+            <div class="legal-section-icon"><span class="material-symbols-rounded">&#xE0C8;</span></div>
             <h2>3. Spatial Geolocation Services (PostGIS)</h2>
           </div>
           <p class="legal-text">
@@ -371,7 +365,7 @@
         <!-- Section 4 -->
         <section id="sec-4" class="legal-section">
           <div class="legal-section-header">
-            <div class="legal-section-icon"><span class="material-symbols-rounded">security</span></div>
+            <div class="legal-section-icon"><span class="material-symbols-rounded">&#xE32A;</span></div>
             <h2>4. Data Security & Encryption</h2>
           </div>
           <p class="legal-text">
@@ -387,7 +381,7 @@
         <!-- Section 5 - Cookies -->
         <section id="cookies-en" class="legal-section">
           <div class="legal-section-header">
-            <div class="legal-section-icon"><span class="material-symbols-rounded">cookie</span></div>
+            <div class="legal-section-icon"><span class="material-symbols-rounded">&#xEAAC;</span></div>
             <h2>5. Cookie Policy & Local Storage Technologies</h2>
           </div>
           <p class="legal-text">
@@ -409,7 +403,7 @@
         <!-- Section 6 -->
         <section id="sec-6" class="legal-section">
           <div class="legal-section-header">
-            <div class="legal-section-icon"><span class="material-symbols-rounded">person_pin</span></div>
+            <div class="legal-section-icon"><span class="material-symbols-rounded">&#xE55A;</span></div>
             <h2>6. User Rights (GDPR)</h2>
           </div>
           <p class="legal-text">
@@ -426,7 +420,7 @@
         <!-- Section 7 -->
         <section id="sec-7" class="legal-section">
           <div class="legal-section-header">
-            <div class="legal-section-icon"><span class="material-symbols-rounded">delete_forever</span></div>
+            <div class="legal-section-icon"><span class="material-symbols-rounded">&#xE92B;</span></div>
             <h2>7. Account Deletion & Data Retention</h2>
           </div>
           <p class="legal-text">
@@ -448,7 +442,7 @@
         <!-- Section 8 -->
         <section id="sec-8" class="legal-section">
           <div class="legal-section-header">
-            <div class="legal-section-icon"><span class="material-symbols-rounded">public</span></div>
+            <div class="legal-section-icon"><span class="material-symbols-rounded">&#xE80B;</span></div>
             <h2>8. Minors & International Transfers</h2>
           </div>
           <p class="legal-text">
@@ -459,7 +453,7 @@
         <!-- Section 9 -->
         <section id="sec-9" class="legal-section">
           <div class="legal-section-header">
-            <div class="legal-section-icon"><span class="material-symbols-rounded">mark_email_read</span></div>
+            <div class="legal-section-icon"><span class="material-symbols-rounded">&#xE9FD;</span></div>
             <h2>9. Data Protection Officer & Contact</h2>
           </div>
           <p class="legal-text">
@@ -483,7 +477,7 @@
     <div class="footer-content">
       <div class="footer-brand">
         <div class="logo">
-          <img class="logo-img" src="/assets/gigly-logo-badge.png" alt="" width="34" height="34" />
+          <img class="logo-img" src="/assets/gigly-logo-badge-sm.png" alt="" width="34" height="34" />
           Gigly
         </div>
         <p data-i18n="footer.slogan">Construido para el ritmo de la industria musical independiente.</p>

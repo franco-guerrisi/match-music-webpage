@@ -125,17 +125,16 @@
   </script>
 
   <!-- Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap"
-    rel="stylesheet" />
-
-  <!-- Icons -->
-  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,1,0"
-    rel="stylesheet" />
+<!-- Icons -->
+<!-- LCP hero image preload -->
+  <link rel="preload" as="image" href="/assets/screens/Eventsview.webp"
+    imagesrcset="/assets/screens/Eventsview-480.webp 480w, /assets/screens/Eventsview.webp 560w, /assets/screens/Eventsview-800.webp 800w"
+    imagesizes="(max-width: 480px) 280px, 320px" fetchpriority="high" />
 
   <!-- Styles -->
+<link rel="preload" href="/assets/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/assets/fonts/material-symbols-rounded.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="/styles.css" />
 </head>
 
@@ -144,7 +143,7 @@
   <nav class="navbar glass">
     <div class="nav-content">
       <a href="/en" class="logo">
-        <img class="logo-img" src="/assets/gigly-logo-badge.png" alt="" width="34" height="34" />
+        <img class="logo-img" src="/assets/gigly-logo-badge-sm.png" alt="" width="34" height="34" />
         Gigly
       </a>
                   <div class="nav-links">
@@ -155,7 +154,7 @@
 <a href="/en/concerts" data-i18n="nav.concerts">Concerts</a>
         <div class="nav-more">
           <button type="button" class="nav-more-btn" aria-label="More" aria-haspopup="true" aria-expanded="false">
-            <span class="material-symbols-rounded">more_horiz</span>
+            <span class="material-symbols-rounded">&#xE5D3;</span>
           </button>
           <div class="nav-more-menu" role="menu">
             <a href="/en/blog" role="menuitem" data-i18n="nav.blog">Blog</a>
@@ -180,7 +179,7 @@
     </a>
 </div>
       </div>
-      <button class="menu-btn material-symbols-rounded" aria-label="Abrir menú">menu</button>
+      <button class="menu-btn material-symbols-rounded" aria-label="Abrir menú">&#xE5D2;</button>
     </div>
   </nav>
 
@@ -203,7 +202,7 @@
           </div>
           
           <a href="/en/planes" class="btn btn-primary">
-            <span class="material-symbols-rounded">workspace_premium</span>
+            <span class="material-symbols-rounded">&#xE7AF;</span>
             <span data-i18n="hero.btn.plans">View Plans</span>
           </a>
         </div>
@@ -213,7 +212,10 @@
         <!-- Real App Mockup Frame (Android) -->
         <div class="phone-mockup-frame">
           <div class="phone-screen-container">
-            <img src="/assets/screens/Eventsview.png" alt="Cartelera de Eventos en Gigly Mobile" />
+            <img src="/assets/screens/Eventsview.webp"
+              srcset="/assets/screens/Eventsview-480.webp 480w, /assets/screens/Eventsview.webp 560w, /assets/screens/Eventsview-800.webp 800w"
+              sizes="(max-width: 480px) 280px, 320px" width="560" height="1257"
+              alt="Cartelera de Eventos en Gigly Mobile" fetchpriority="high" decoding="async" />
           </div>
         </div>
       </div>
@@ -241,23 +243,23 @@
     <!-- Main Category Tabs -->
     <div class="category-tabs fade-up">
       <button class="category-tab-btn active" data-category="bands">
-        <span class="material-symbols-rounded">groups</span>
+        <span class="material-symbols-rounded">&#xF233;</span>
         <span data-i18n="showcase.tab.bands">Bands &amp; Musicians</span>
       </button>
       <button class="category-tab-btn" data-category="events">
-        <span class="material-symbols-rounded">event</span>
+        <span class="material-symbols-rounded">&#xE24F;</span>
         <span data-i18n="showcase.tab.events">Events &amp; Map</span>
       </button>
       <button class="category-tab-btn" data-category="messages">
-        <span class="material-symbols-rounded">forum</span>
+        <span class="material-symbols-rounded">&#xE0BF;</span>
         <span data-i18n="showcase.tab.messages">Messaging &amp; Chats</span>
       </button>
       <button class="category-tab-btn" data-category="analytics">
-        <span class="material-symbols-rounded">insights</span>
+        <span class="material-symbols-rounded">&#xF092;</span>
         <span data-i18n="showcase.tab.analytics">Analytics &amp; Account</span>
       </button>
       <button class="category-tab-btn" data-category="ui">
-        <span class="material-symbols-rounded">dark_mode</span>
+        <span class="material-symbols-rounded">&#xE51C;</span>
         <span data-i18n="showcase.tab.ui">Settings &amp; Dark Mode</span>
       </button>
     </div>
@@ -273,7 +275,8 @@
       <!-- Interactive Smartphone Frame (Android) -->
       <div class="phone-mockup-frame" style="margin: 0 auto">
         <div class="phone-screen-container">
-          <img id="showcase-screen-img" src="/assets/screens/Bandprofileview.png"
+          <img id="showcase-screen-img" src="/assets/screens/Bandprofileview.webp"
+            width="560" height="1257" loading="lazy" decoding="async"
             alt="Captura de pantalla de la app Gigly" />
         </div>
       </div>
@@ -285,9 +288,9 @@
         <p id="showcase-desc" class="showcase-desc">Showcase your band to the world with immersive high-res photography, musical genre tags, geolocation, and instant follower capture.</p>
 
         <ul id="showcase-features" class="showcase-features-list">
-          <li><span class="material-symbols-rounded">check_circle</span><span>Instant bio translation with the Translate button</span></li>
-          <li><span class="material-symbols-rounded">check_circle</span><span>Direct chat access via Contact Band</span></li>
-          <li><span class="material-symbols-rounded">check_circle</span><span>Interactive QR code to share your profile across social networks</span></li>
+          <li><span class="material-symbols-rounded">&#xE86C;</span><span>Instant bio translation with the Translate button</span></li>
+          <li><span class="material-symbols-rounded">&#xE86C;</span><span>Direct chat access via Contact Band</span></li>
+          <li><span class="material-symbols-rounded">&#xE86C;</span><span>Interactive QR code to share your profile across social networks</span></li>
         </ul>
 
         <div id="showcase-tech-tags" class="showcase-tech-tags">
@@ -315,7 +318,7 @@
       <!-- Feature 1 -->
       <div class="feature-card glass fade-up">
         <div class="feature-icon">
-          <span class="material-symbols-rounded">explore</span>
+          <span class="material-symbols-rounded">&#xE87A;</span>
         </div>
         <h3 data-i18n="features.f1.title">Smart Geolocation</h3>
         <p data-i18n="features.f1.desc">Discover nearby bands, musicians, and concerts using proximity radius and city-based searches.</p>
@@ -324,7 +327,7 @@
       <!-- Feature 2 -->
       <div class="feature-card glass fade-up delay-1">
         <div class="feature-icon">
-          <span class="material-symbols-rounded">forum</span>
+          <span class="material-symbols-rounded">&#xE0BF;</span>
         </div>
         <h3 data-i18n="features.f2.title">Band Inbox &amp; WebSockets</h3>
         <p data-i18n="features.f2.desc">Real-time collaborative messaging. Manage your band’s shared inbox with multiple admins and instant notifications.</p>
@@ -333,7 +336,7 @@
       <!-- Feature 3 -->
       <div class="feature-card glass fade-up delay-2">
         <div class="feature-icon">
-          <span class="material-symbols-rounded">confirmation_number</span>
+          <span class="material-symbols-rounded">&#xE638;</span>
         </div>
         <h3 data-i18n="features.f3.title">Official Ticket Links</h3>
         <p data-i18n="features.f3.desc">Find tickets for live concerts through direct links to each event’s official ticketing provider.</p>
@@ -342,7 +345,7 @@
       <!-- Feature 4 -->
       <div class="feature-card glass fade-up">
         <div class="feature-icon">
-          <span class="material-symbols-rounded">insights</span>
+          <span class="material-symbols-rounded">&#xF092;</span>
         </div>
         <h3 data-i18n="features.f4.title">Real-Time PRO Analytics</h3>
         <p data-i18n="features.f4.desc">Track views, saves, ticket clicks, and follower demographic insights with dynamic charts.</p>
@@ -351,7 +354,7 @@
       <!-- Feature 5 -->
       <div class="feature-card glass fade-up delay-1">
         <div class="feature-icon">
-          <span class="material-symbols-rounded">library_music</span>
+          <span class="material-symbols-rounded">&#xE030;</span>
         </div>
         <h3 data-i18n="features.f5.title">Streaming Sync</h3>
         <p data-i18n="features.f5.desc">Connect YouTube, Spotify, and Apple Music to showcase your full musical catalog right on your profile.</p>
@@ -360,7 +363,7 @@
       <!-- Feature 6 -->
       <div class="feature-card glass fade-up delay-2">
         <div class="feature-icon">
-          <span class="material-symbols-rounded">bolt</span>
+          <span class="material-symbols-rounded">&#xEA0B;</span>
         </div>
         <h3 data-i18n="features.f6.title">Ultra-Fast Performance</h3>
         <p data-i18n="features.f6.desc">Instant response times and silky-smooth navigation across the app, even with thousands of events and profiles.</p>
@@ -420,7 +423,7 @@
     <div class="footer-content">
       <div class="footer-brand">
         <div class="logo">
-          <img class="logo-img" src="/assets/gigly-logo-badge.png" alt="" width="34" height="34" />
+          <img class="logo-img" src="/assets/gigly-logo-badge-sm.png" alt="" width="34" height="34" />
           Gigly
         </div>
         <p data-i18n="footer.slogan">Built for the rhythm of the independent music industry.</p>

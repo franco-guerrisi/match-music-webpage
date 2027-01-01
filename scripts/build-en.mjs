@@ -245,7 +245,7 @@ function translateShowcaseFallback(html) {
   const li = first.features
     .map(
       (f) =>
-        `<li><span class="material-symbols-rounded">check_circle</span><span>${escText(f)}</span></li>`
+        `<li><span class="material-symbols-rounded">&#xE86C;</span><span>${escText(f)}</span></li>`
     )
     .join('\n          ');
   html = html.replace(

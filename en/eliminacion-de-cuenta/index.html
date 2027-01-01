@@ -34,17 +34,11 @@
   <meta name="twitter:image" content="https://gigly-app.com/assets/og/og-default.png" />
 
   <!-- Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap"
-    rel="stylesheet" />
-
-  <!-- Icons -->
-  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,1,0"
-    rel="stylesheet" />
-
-  <!-- Styles -->
+<!-- Icons -->
+<!-- Styles -->
+<link rel="preload" href="/assets/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/assets/fonts/material-symbols-rounded.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="/styles.css" />
   <style>
     .legal-hero {
@@ -257,7 +251,7 @@
   <nav class="navbar glass">
     <div class="nav-content">
       <a href="/en" class="logo">
-        <img class="logo-img" src="/assets/gigly-logo-badge.png" alt="" width="34" height="34" />
+        <img class="logo-img" src="/assets/gigly-logo-badge-sm.png" alt="" width="34" height="34" />
         Gigly
       </a>
                   <div class="nav-links">
@@ -268,7 +262,7 @@
 <a href="/en/concerts" data-i18n="nav.concerts">Concerts</a>
         <div class="nav-more">
           <button type="button" class="nav-more-btn" aria-label="More" aria-haspopup="true" aria-expanded="false">
-            <span class="material-symbols-rounded">more_horiz</span>
+            <span class="material-symbols-rounded">&#xE5D3;</span>
           </button>
           <div class="nav-more-menu" role="menu">
             <a href="/en/blog" role="menuitem" data-i18n="nav.blog">Blog</a>
@@ -293,7 +287,7 @@
     </a>
 </div>
       </div>
-      <button class="menu-btn material-symbols-rounded" aria-label="Abrir menú">menu</button>
+      <button class="menu-btn material-symbols-rounded" aria-label="Abrir menú">&#xE5D2;</button>
     </div>
   </nav>
 
@@ -311,7 +305,7 @@
         <span class="lang-en">Complete transparency over your information. Learn how to request permanent deletion of your account in the <strong>Gigly</strong> app (developed by <strong>Gigly Inc.</strong>), what data is erased, and what is retained by law.</span>
       </p>
       <div class="legal-meta">
-        <span class="material-symbols-rounded" style="font-size: 1.1rem; color: var(--primary-light)">verified_user</span>
+        <span class="material-symbols-rounded" style="font-size: 1.1rem; color: var(--primary-light)">&#xE8E8;</span>
         <span>App: <strong>Gigly - Musicians Community</strong> (<code>com.gigly.app</code>) | Desarrollador: <strong>Gigly Inc.</strong></span>
       </div>
     </div>
@@ -328,7 +322,7 @@
       <!-- Card 1: Identificación de la App -->
       <div class="deletion-card">
         <h2 style="display: flex; align-items: center; gap: 10px; color: #fff; margin-bottom: 12px; font-size: 1.4rem;">
-          <span class="material-symbols-rounded" style="color: var(--primary)">info</span>
+          <span class="material-symbols-rounded" style="color: var(--primary)">&#xE88E;</span>
           Identificación de la Aplicación y Desarrollador
         </h2>
         <p class="legal-text" style="font-size: 1rem; line-height: 1.6;">
@@ -339,7 +333,7 @@
       <!-- Card 2: Métodos para solicitar la eliminación (Grid de 2 Columnas) -->
       <div class="deletion-card">
         <h2 style="display: flex; align-items: center; gap: 10px; color: #fff; margin-bottom: 8px; font-size: 1.4rem;">
-          <span class="material-symbols-rounded" style="color: var(--primary)">delete_forever</span>
+          <span class="material-symbols-rounded" style="color: var(--primary)">&#xE92B;</span>
           ¿Cómo Solicitar la Eliminación de tu Cuenta?
         </h2>
         <p class="legal-text" style="color: var(--text-secondary); margin-bottom: 16px;">
@@ -352,7 +346,7 @@
           <div class="option-card">
             <div>
               <span class="option-badge">
-                <span class="material-symbols-rounded" style="font-size: 1rem;">smartphone</span>
+                <span class="material-symbols-rounded" style="font-size: 1rem;">&#xE0D4;</span>
                 Opción 1: Desde la App (Inmediato)
               </span>
               <h3 style="color: #fff; font-size: 1.15rem; margin-bottom: 14px;">Si tienes la app en tu teléfono:</h3>
@@ -387,7 +381,7 @@
           <div class="option-card">
             <div>
               <span class="option-badge" style="background: rgba(59, 130, 246, 0.15); color: #60a5fa; border-color: rgba(59, 130, 246, 0.3);">
-                <span class="material-symbols-rounded" style="font-size: 1rem;">mail</span>
+                <span class="material-symbols-rounded" style="font-size: 1rem;">&#xE0BE;</span>
                 Opción 2: Vía Web o Email
               </span>
               <h3 style="color: #fff; font-size: 1.15rem; margin-bottom: 14px;">Si desinstalaste la app o no tienes acceso al celular:</h3>
@@ -405,7 +399,7 @@
             <div>
               <a href="mailto:privacy@gigly-app.com?subject=Solicitud%20de%20Eliminaci%C3%B3n%20de%20Cuenta%20y%20Datos%20-%20Gigly&body=Hola%20equipo%20de%20Gigly%2C%0A%0ASolicito%20la%20eliminaci%C3%B3n%20definitiva%20de%20mi%20cuenta%20y%20todos%20mis%20datos%20asociados%20en%20la%20app%20Gigly.%0A%0ACorreo%20registrado%3A%20%0ANombre%20de%20usuario%20o%20art%C3%ADstico%3A%20%0A%0AGracias." 
                  class="btn btn-primary" style="display: flex; align-items: center; justify-content: center; gap: 8px; width: 100%; padding: 12px 18px; font-size: 0.92rem;">
-                <span class="material-symbols-rounded">send</span>
+                <span class="material-symbols-rounded">&#xE163;</span>
                 Enviar Solicitud de Borrado por Email
               </a>
               <div style="margin-top: 12px; font-size: 0.82rem; color: #a1a1aa; text-align: center;">
@@ -420,7 +414,7 @@
       <!-- Card 3: Tabla de Datos eliminados vs conservados -->
       <div class="deletion-card">
         <h2 style="display: flex; align-items: center; gap: 10px; color: #fff; margin-bottom: 12px; font-size: 1.4rem;">
-          <span class="material-symbols-rounded" style="color: var(--primary)">checklist</span>
+          <span class="material-symbols-rounded" style="color: var(--primary)">&#xE6B1;</span>
           Tipos de Datos que se Borran vs Datos que se Conservan
         </h2>
         <p class="legal-text" style="margin-bottom: 16px;">
@@ -487,7 +481,7 @@
       <!-- Card 1: App Identification -->
       <div class="deletion-card">
         <h2 style="display: flex; align-items: center; gap: 10px; color: #fff; margin-bottom: 12px; font-size: 1.4rem;">
-          <span class="material-symbols-rounded" style="color: var(--primary)">info</span>
+          <span class="material-symbols-rounded" style="color: var(--primary)">&#xE88E;</span>
           App & Developer Identification
         </h2>
         <p class="legal-text" style="font-size: 1rem; line-height: 1.6;">
@@ -498,7 +492,7 @@
       <!-- Card 2: Deletion Methods (2-Column Grid) -->
       <div class="deletion-card">
         <h2 style="display: flex; align-items: center; gap: 10px; color: #fff; margin-bottom: 8px; font-size: 1.4rem;">
-          <span class="material-symbols-rounded" style="color: var(--primary)">delete_forever</span>
+          <span class="material-symbols-rounded" style="color: var(--primary)">&#xE92B;</span>
           How to Request Account Deletion
         </h2>
         <p class="legal-text" style="color: var(--text-secondary); margin-bottom: 16px;">
@@ -511,7 +505,7 @@
           <div class="option-card">
             <div>
               <span class="option-badge">
-                <span class="material-symbols-rounded" style="font-size: 1rem;">smartphone</span>
+                <span class="material-symbols-rounded" style="font-size: 1rem;">&#xE0D4;</span>
                 Option 1: In-App (Instant)
               </span>
               <h3 style="color: #fff; font-size: 1.15rem; margin-bottom: 14px;">If you have the app on your phone:</h3>
@@ -546,7 +540,7 @@
           <div class="option-card">
             <div>
               <span class="option-badge" style="background: rgba(59, 130, 246, 0.15); color: #60a5fa; border-color: rgba(59, 130, 246, 0.3);">
-                <span class="material-symbols-rounded" style="font-size: 1rem;">mail</span>
+                <span class="material-symbols-rounded" style="font-size: 1rem;">&#xE0BE;</span>
                 Option 2: Web or Email
               </span>
               <h3 style="color: #fff; font-size: 1.15rem; margin-bottom: 14px;">If you uninstalled the app or lost phone access:</h3>
@@ -564,7 +558,7 @@
             <div>
               <a href="mailto:privacy@gigly-app.com?subject=Account%20and%20Data%20Deletion%20Request%20-%20Gigly&body=Hello%20Gigly%20Team%2C%0A%0AI%20am%20requesting%20the%20permanent%20deletion%20of%20my%20account%20and%20all%20associated%20personal%20data%20in%20the%20Gigly%20app.%0A%0ARegistered%20Email%3A%20%0AUsername%20%2F%20Artist%20Name%3A%20%0A%0AThank%20you." 
                  class="btn btn-primary" style="display: flex; align-items: center; justify-content: center; gap: 8px; width: 100%; padding: 12px 18px; font-size: 0.92rem;">
-                <span class="material-symbols-rounded">send</span>
+                <span class="material-symbols-rounded">&#xE163;</span>
                 Send Deletion Request via Email
               </a>
               <div style="margin-top: 12px; font-size: 0.82rem; color: #a1a1aa; text-align: center;">
@@ -579,7 +573,7 @@
       <!-- Card 3: Data Table -->
       <div class="deletion-card">
         <h2 style="display: flex; align-items: center; gap: 10px; color: #fff; margin-bottom: 12px; font-size: 1.4rem;">
-          <span class="material-symbols-rounded" style="color: var(--primary)">checklist</span>
+          <span class="material-symbols-rounded" style="color: var(--primary)">&#xE6B1;</span>
           Types of Data Deleted vs Data Retained
         </h2>
         <p class="legal-text" style="margin-bottom: 16px;">
@@ -645,7 +639,7 @@
     <div class="footer-content">
       <div class="footer-brand">
         <div class="logo">
-          <img class="logo-img" src="/assets/gigly-logo-badge.png" alt="" width="34" height="34" />
+          <img class="logo-img" src="/assets/gigly-logo-badge-sm.png" alt="" width="34" height="34" />
           Gigly
         </div>
         <p data-i18n="footer.slogan">Built for the rhythm of the independent music industry.</p>

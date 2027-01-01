@@ -350,7 +350,7 @@ const GIGLY_SHOWCASE_DATA = {
       {
         id: 'band_profile',
         name: 'Ficha de Banda',
-        img: 'assets/screens/Bandprofileview.png',
+        img: '/assets/screens/Bandprofileview.webp',
         badge: 'Ficha Oficial de Banda',
         title: 'Perfil Integral de Banda',
         desc: 'Presenta tu banda al mundo con fotografías inmersivas en alta resolución, etiquetas de géneros musicales, ubicación geolocalizada y botón para captar seguidores al instante.',
@@ -364,7 +364,7 @@ const GIGLY_SHOWCASE_DATA = {
       {
         id: 'apply_roles',
         name: 'Audiciones & Vacantes',
-        img: 'assets/screens/Apply to roles.png',
+        img: '/assets/screens/Apply to roles.webp',
         badge: 'Geo-Audiciones & Reclutamiento',
         title: 'Búsqueda de Músicos y Postulaciones',
         desc: 'Publica las necesidades de tu agrupación y recibe solicitudes de músicos calificados con indicación del nivel de destreza requerido (Advanced, Professional).',
@@ -378,7 +378,7 @@ const GIGLY_SHOWCASE_DATA = {
       {
         id: 'bands_explore',
         name: 'Explorador de Bandas',
-        img: 'assets/screens/Bandsview.png',
+        img: '/assets/screens/Bandsview.webp',
         badge: 'Directorio Global',
         title: 'Explora Agrupaciones Musicales',
         desc: 'Encuentra agrupaciones locales y nacionales mediante filtros por nombre o habilidad técnica, organizadas con etiquetas de género y sinopsis.',
@@ -392,7 +392,7 @@ const GIGLY_SHOWCASE_DATA = {
       {
         id: 'discover_musicians',
         name: 'Descubre Músicos',
-        img: 'assets/screens/DiscoverMusicians.png',
+        img: '/assets/screens/DiscoverMusicians.webp',
         badge: 'Red de Conexiones',
         title: 'Conecta con Músicos por Instrumento y Ciudad',
         desc: 'Accede al catálogo de instrumentistas clasificados por instrumento, ciudad de residencia y especialidad musical para armar tu proyecto soñado.',
@@ -406,7 +406,7 @@ const GIGLY_SHOWCASE_DATA = {
       {
         id: 'band_admin',
         name: 'Gestión de Puestos',
-        img: 'assets/screens/Band management and open positions.png',
+        img: '/assets/screens/Band management and open positions.webp',
         badge: 'Panel de Liderazgo',
         title: 'Administración de Miembros y Vacantes',
         desc: 'Control total de tu banda desde la sección My Account: añade integrantes, asigna roles de permisos y gestiona ofertas de audición abiertas.',
@@ -422,7 +422,7 @@ const GIGLY_SHOWCASE_DATA = {
       {
         id: 'events_list',
         name: 'Cartelera de Conciertos',
-        img: 'assets/screens/Eventsview.png',
+        img: '/assets/screens/Eventsview.webp',
         badge: 'Agenda en Vivo',
         title: 'Cartelera de Eventos y Shows',
         desc: 'Explora la cartelera completa de conciertos en vivo, festivales y sesiones acústicas con filtros por fecha y destacando eventos promocionados.',
@@ -436,7 +436,7 @@ const GIGLY_SHOWCASE_DATA = {
       {
         id: 'event_detail',
         name: 'Ficha de Evento (Tickets)',
-        img: 'assets/screens/Eventdetailview.png',
+        img: '/assets/screens/Eventdetailview.webp',
         badge: 'Boletería Oficial',
         title: 'Detalle de Concierto y Entradas',
         desc: 'Consulta el cartel, recinto, horario y duración, y accede a las entradas mediante enlaces a la boletería oficial de cada evento.',
@@ -450,7 +450,7 @@ const GIGLY_SHOWCASE_DATA = {
       {
         id: 'map_pins',
         name: 'Pines PostGIS',
-        img: 'assets/screens/Map_location_pin_types.png',
+        img: '/assets/screens/Map_location_pin_types.webp',
         badge: 'Geolocalización Espacial',
         title: 'Mapa Interactivo con Pines por Tipo',
         desc: 'Visualiza todos los eventos a tu alrededor mediante un radio de proximidad circular con 3 tipos de pines: eventos normales, promocionados y múltiples por sala.',
@@ -464,7 +464,7 @@ const GIGLY_SHOWCASE_DATA = {
       {
         id: 'map_multi',
         name: 'Eventos Agrupados',
-        img: 'assets/screens/Map_multi_events_pin.png',
+        img: '/assets/screens/Map_multi_events_pin.webp',
         badge: 'Recintos Múltiples',
         title: 'Drawer de Múltiples Eventos por Sala',
         desc: 'Al tocar un pin con badge (+1), se despliega una tarjeta inferior con la programación completa de ese mismo recinto o festival.',
@@ -478,7 +478,7 @@ const GIGLY_SHOWCASE_DATA = {
       {
         id: 'special_invite',
         name: 'Invitación Especial',
-        img: 'assets/screens/Special invitation event card.png',
+        img: '/assets/screens/Special invitation event card.webp',
         badge: 'Viral & Social',
         title: 'Invitaciones Personalizadas Estilo Ticket',
         desc: 'Invita a tus amigos con una tarjeta de diseño exclusivo que incluye tu nombre, recinto, fecha y un mensaje inspirador para llenar tus conciertos.',
@@ -494,7 +494,7 @@ const GIGLY_SHOWCASE_DATA = {
       {
         id: 'messages',
         name: 'Bandeja de Entrada (Chats)',
-        img: 'assets/screens/MessagesView.png',
+        img: '/assets/screens/MessagesView.webp',
         badge: 'Colaboración en Vivo',
         title: 'Mensajería Directa y Band Inbox',
         desc: 'Comunícate con organizadores, promotores y músicos con alternancia rápida entre tu bandeja Personal y el Inbox oficial de tu Banda.',
@@ -510,7 +510,7 @@ const GIGLY_SHOWCASE_DATA = {
       {
         id: 'analytics_dash',
         name: 'Dashboard Analítico',
-        img: 'assets/screens/Analyticsview.png',
+        img: '/assets/screens/Analyticsview.webp',
         badge: 'Métricas en Tiempo Real',
         title: 'Dashboard Analítico Profesional',
         desc: 'Supervisa en tiempo real el rendimiento de tu proyecto: visualizaciones, eventos publicados, tasa de engagement y veces guardado.',
@@ -524,7 +524,7 @@ const GIGLY_SHOWCASE_DATA = {
       {
         id: 'my_account',
         name: 'Mi Cuenta',
-        img: 'assets/screens/AccountView.png',
+        img: '/assets/screens/AccountView.webp',
         badge: 'Centro de Control',
         title: 'Panel Principal de Cuenta de Usuario',
         desc: 'Tu cuartel general: consulta tu contador de seguidores, estadísticas globales de eventos, pestañas de gestión de bandas y acceso rápido a configuración.',
@@ -540,7 +540,7 @@ const GIGLY_SHOWCASE_DATA = {
       {
         id: 'settings',
         name: 'Ajustes y Suscripción',
-        img: 'assets/screens/Settingsview.png',
+        img: '/assets/screens/Settingsview.webp',
         badge: 'Preferencias & Legal',
         title: 'Configuración Integral de la App',
         desc: 'Gestiona las notificaciones push, cambia o consulta tu plan de suscripción (Freemium / PRO), gestiona tus compras y selecciona el idioma de la app.',
@@ -554,7 +554,7 @@ const GIGLY_SHOWCASE_DATA = {
       {
         id: 'dark_mode',
         name: 'Ficha en Dark Mode',
-        img: 'assets/screens/DarkMode_ON.png',
+        img: '/assets/screens/DarkMode_ON.webp',
         badge: 'Dark Theme Elegante',
         title: 'Modo Oscuro para Ambientes Nocturnos',
         desc: 'Una experiencia visual refinada con fondo oscuro profundo y contrastes en naranja neón, ideal para usar en camerinos, conciertos y escenarios con poca luz.',
@@ -573,7 +573,7 @@ const GIGLY_SHOWCASE_DATA = {
       {
         id: 'band_profile',
         name: 'Band Profile',
-        img: 'assets/screens/Bandprofileview.png',
+        img: '/assets/screens/Bandprofileview.webp',
         badge: 'Official Band Page',
         title: 'Comprehensive Band Profile',
         desc: 'Showcase your band to the world with immersive high-res photography, musical genre tags, geolocation, and instant follower capture.',
@@ -587,7 +587,7 @@ const GIGLY_SHOWCASE_DATA = {
       {
         id: 'apply_roles',
         name: 'Auditions & Open Roles',
-        img: 'assets/screens/Apply to roles.png',
+        img: '/assets/screens/Apply to roles.webp',
         badge: 'Geo-Auditions & Recruitment',
         title: 'Musician Search & Audition Applications',
         desc: 'Post your group vacancies and receive applications from skilled musicians with required proficiency levels (Advanced, Professional).',
@@ -601,7 +601,7 @@ const GIGLY_SHOWCASE_DATA = {
       {
         id: 'bands_explore',
         name: 'Band Explorer',
-        img: 'assets/screens/Bandsview.png',
+        img: '/assets/screens/Bandsview.webp',
         badge: 'Global Directory',
         title: 'Explore Musical Groups',
         desc: 'Find local and national bands using name or technical skill filters, organized with genre tags and overviews.',
@@ -615,7 +615,7 @@ const GIGLY_SHOWCASE_DATA = {
       {
         id: 'discover_musicians',
         name: 'Discover Musicians',
-        img: 'assets/screens/DiscoverMusicians.png',
+        img: '/assets/screens/DiscoverMusicians.webp',
         badge: 'Connection Network',
         title: 'Connect with Musicians by Instrument & City',
         desc: 'Access a directory of instrumentalists categorized by instrument, home city, and musical style to build your dream ensemble.',
@@ -629,7 +629,7 @@ const GIGLY_SHOWCASE_DATA = {
       {
         id: 'band_admin',
         name: 'Role Management',
-        img: 'assets/screens/Band management and open positions.png',
+        img: '/assets/screens/Band management and open positions.webp',
         badge: 'Leadership Panel',
         title: 'Member & Vacancy Administration',
         desc: 'Full control of your band from the My Account tab: add members, assign permission roles, and manage open audition postings.',
@@ -645,7 +645,7 @@ const GIGLY_SHOWCASE_DATA = {
       {
         id: 'events_list',
         name: 'Concert Listings',
-        img: 'assets/screens/Eventsview.png',
+        img: '/assets/screens/Eventsview.webp',
         badge: 'Live Agenda',
         title: 'Event & Live Show Listings',
         desc: 'Explore the complete calendar of live concerts, festivals, and acoustic sets with date filters and featured event badges.',
@@ -659,7 +659,7 @@ const GIGLY_SHOWCASE_DATA = {
       {
         id: 'event_detail',
         name: 'Event Details (Tickets)',
-        img: 'assets/screens/Eventdetailview.png',
+        img: '/assets/screens/Eventdetailview.webp',
         badge: 'Official Ticketing',
         title: 'Concert Details & Tickets',
         desc: 'Check lineup, venue, schedule, and duration, then get tickets through links to each event’s official ticketing provider.',
@@ -673,7 +673,7 @@ const GIGLY_SHOWCASE_DATA = {
       {
         id: 'map_pins',
         name: 'PostGIS Map Pins',
-        img: 'assets/screens/Map_location_pin_types.png',
+        img: '/assets/screens/Map_location_pin_types.webp',
         badge: 'Spatial Geolocation',
         title: 'Interactive Map with Pin Types',
         desc: 'View all gigs around you with a circular proximity radius featuring 3 pin styles: standard, featured, and multi-event venues.',
@@ -687,7 +687,7 @@ const GIGLY_SHOWCASE_DATA = {
       {
         id: 'map_multi',
         name: 'Grouped Venue Events',
-        img: 'assets/screens/Map_multi_events_pin.png',
+        img: '/assets/screens/Map_multi_events_pin.webp',
         badge: 'Multi-Event Venues',
         title: 'Multi-Event Venue Drawer',
         desc: 'Tapping a pin with a (+1) badge unfolds a bottom sheet showing the full lineup and schedule for that specific venue or festival.',
@@ -701,7 +701,7 @@ const GIGLY_SHOWCASE_DATA = {
       {
         id: 'special_invite',
         name: 'Special Invitation',
-        img: 'assets/screens/Special invitation event card.png',
+        img: '/assets/screens/Special invitation event card.webp',
         badge: 'Viral & Social',
         title: 'Ticket-Style Custom Invitations',
         desc: 'Invite friends with an exclusive ticket-styled card containing your name, venue, date, and custom message to pack your shows.',
@@ -717,7 +717,7 @@ const GIGLY_SHOWCASE_DATA = {
       {
         id: 'messages',
         name: 'Inbox (Chats)',
-        img: 'assets/screens/MessagesView.png',
+        img: '/assets/screens/MessagesView.webp',
         badge: 'Live Collaboration',
         title: 'Direct Messaging & Band Inbox',
         desc: 'Communicate with organizers, promoters, and musicians with rapid switching between your Personal tray and official Band Inbox.',
@@ -733,7 +733,7 @@ const GIGLY_SHOWCASE_DATA = {
       {
         id: 'analytics_dash',
         name: 'Analytics Dashboard',
-        img: 'assets/screens/Analyticsview.png',
+        img: '/assets/screens/Analyticsview.webp',
         badge: 'Real-Time Metrics',
         title: 'Professional Analytics Dashboard',
         desc: 'Monitor real-time project performance: views, published events, engagement rates, and bookmarks.',
@@ -747,7 +747,7 @@ const GIGLY_SHOWCASE_DATA = {
       {
         id: 'my_account',
         name: 'My Account',
-        img: 'assets/screens/AccountView.png',
+        img: '/assets/screens/AccountView.webp',
         badge: 'Control Hub',
         title: 'Main User Account Panel',
         desc: 'Your central hub: check follower counters, event stats, band management tabs, and rapid access to settings.',
@@ -763,7 +763,7 @@ const GIGLY_SHOWCASE_DATA = {
       {
         id: 'settings',
         name: 'Settings & Billing',
-        img: 'assets/screens/Settingsview.png',
+        img: '/assets/screens/Settingsview.webp',
         badge: 'Preferences & Legal',
         title: 'Comprehensive App Settings',
         desc: 'Manage push notifications, upgrade or view your subscription plan (Freemium / PRO), manage your purchases, and select your app language.',
@@ -777,7 +777,7 @@ const GIGLY_SHOWCASE_DATA = {
       {
         id: 'dark_mode',
         name: 'Dark Mode View',
-        img: 'assets/screens/DarkMode_ON.png',
+        img: '/assets/screens/DarkMode_ON.webp',
         badge: 'Sleek Dark Theme',
         title: 'Dark Mode for Night Venues & Stages',
         desc: 'A refined visual experience featuring deep blacks and neon orange accents, optimized for backstage, concert halls, and low-light environments.',

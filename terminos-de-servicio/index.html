@@ -36,17 +36,11 @@
   <meta name="twitter:image" content="https://gigly-app.com/assets/og/og-default.png" />
 
   <!-- Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap"
-    rel="stylesheet" />
-
-  <!-- Icons -->
-  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,1,0"
-    rel="stylesheet" />
-
-  <!-- Styles -->
+<!-- Icons -->
+<!-- Styles -->
+<link rel="preload" href="/assets/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/assets/fonts/material-symbols-rounded.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="../styles.css" />
 </head>
 
@@ -55,7 +49,7 @@
   <nav class="navbar glass">
     <div class="nav-content">
       <a href="/" class="logo">
-        <img class="logo-img" src="/assets/gigly-logo-badge.png" alt="" width="34" height="34" />
+        <img class="logo-img" src="/assets/gigly-logo-badge-sm.png" alt="" width="34" height="34" />
         Gigly
       </a>
                   <div class="nav-links">
@@ -66,7 +60,7 @@
 <a href="/conciertos" data-i18n="nav.concerts">Conciertos</a>
         <div class="nav-more">
           <button type="button" class="nav-more-btn" aria-label="Más" aria-haspopup="true" aria-expanded="false">
-            <span class="material-symbols-rounded">more_horiz</span>
+            <span class="material-symbols-rounded">&#xE5D3;</span>
           </button>
           <div class="nav-more-menu" role="menu">
             <a href="/blog" role="menuitem" data-i18n="nav.blog">Blog</a>
@@ -91,7 +85,7 @@
     </a>
 </div>
       </div>
-      <button class="menu-btn material-symbols-rounded" aria-label="Abrir menú">menu</button>
+      <button class="menu-btn material-symbols-rounded" aria-label="Abrir menú">&#xE5D2;</button>
     </div>
   </nav>
 
@@ -105,7 +99,7 @@
         Por favor, lee atentamente estos Términos de Servicio antes de utilizar la aplicación móvil y plataforma Gigly. El uso de nuestros servicios implica la aceptación plena de estas condiciones.
       </p>
       <div class="legal-meta">
-        <span class="material-symbols-rounded" style="font-size: 1.1rem; color: var(--primary-light)">event_available</span>
+        <span class="material-symbols-rounded" style="font-size: 1.1rem; color: var(--primary-light)">&#xE614;</span>
         <span data-i18n="terms.updated">Última actualización: Septiembre de 2026</span>
       </div>
     </div>
@@ -117,7 +111,7 @@
     <!-- Sidebar Table of Contents (Sticky) -->
     <aside class="legal-sidebar">
       <h3>
-        <span class="material-symbols-rounded" style="color: var(--primary)">menu_book</span>
+        <span class="material-symbols-rounded" style="color: var(--primary)">&#xEA19;</span>
         <span data-i18n="terms.toc.title">Contenido del Documento</span>
       </h3>
       
@@ -166,7 +160,7 @@
         <!-- Section 1 -->
         <section id="sec-1" class="legal-section">
           <div class="legal-section-header">
-            <div class="legal-section-icon"><span class="material-symbols-rounded">gavel</span></div>
+            <div class="legal-section-icon"><span class="material-symbols-rounded">&#xE90E;</span></div>
             <h2>1. Aceptación de los Términos</h2>
           </div>
           <p class="legal-text">
@@ -180,7 +174,7 @@
         <!-- Section 2 -->
         <section id="sec-2" class="legal-section">
           <div class="legal-section-header">
-            <div class="legal-section-icon"><span class="material-symbols-rounded">account_circle</span></div>
+            <div class="legal-section-icon"><span class="material-symbols-rounded">&#xE853;</span></div>
             <h2>2. Cuentas de Usuario y Seguridad</h2>
           </div>
           <p class="legal-text">
@@ -196,7 +190,7 @@
         <!-- Section 3 -->
         <section id="sec-3" class="legal-section">
           <div class="legal-section-header">
-            <div class="legal-section-icon"><span class="material-symbols-rounded">verified_user</span></div>
+            <div class="legal-section-icon"><span class="material-symbols-rounded">&#xE8E8;</span></div>
             <h2>3. Contenido Generado por el Usuario (UGC) y Política de Cero Tolerancia</h2>
           </div>
           <p class="legal-text">
@@ -212,7 +206,7 @@
         <!-- Section 4 -->
         <section id="sec-4" class="legal-section">
           <div class="legal-section-header">
-            <div class="legal-section-icon"><span class="material-symbols-rounded">music_note</span></div>
+            <div class="legal-section-icon"><span class="material-symbols-rounded">&#xE3A1;</span></div>
             <h2>4. Mención de Marcas Comerciales, Instrumentos y Equipamiento Musical</h2>
           </div>
           <p class="legal-text">
@@ -231,7 +225,7 @@
         <!-- Section 5 -->
         <section id="sec-5" class="legal-section">
           <div class="legal-section-header">
-            <div class="legal-section-icon"><span class="material-symbols-rounded">confirmation_number</span></div>
+            <div class="legal-section-icon"><span class="material-symbols-rounded">&#xE638;</span></div>
             <h2>5. Entradas y Boleterías Oficiales</h2>
           </div>
           <p class="legal-text">
@@ -248,7 +242,7 @@
         <!-- Section 6 -->
         <section id="sec-6" class="legal-section">
           <div class="legal-section-header">
-            <div class="legal-section-icon"><span class="material-symbols-rounded">workspace_premium</span></div>
+            <div class="legal-section-icon"><span class="material-symbols-rounded">&#xE7AF;</span></div>
             <h2>6. Suscripciones Gigly PRO y Facturación</h2>
           </div>
           <p class="legal-text">
@@ -263,7 +257,7 @@
         <!-- Section 7 -->
         <section id="sec-7" class="legal-section">
           <div class="legal-section-header">
-            <div class="legal-section-icon"><span class="material-symbols-rounded">phone_iphone</span></div>
+            <div class="legal-section-icon"><span class="material-symbols-rounded">&#xE325;</span></div>
             <h2>7. Contrato de Licencia de Usuario Final (EULA y Directrices de Apple)</h2>
           </div>
           <p class="legal-text">
@@ -279,7 +273,7 @@
         <!-- Section 8 -->
         <section id="sec-8" class="legal-section">
           <div class="legal-section-header">
-            <div class="legal-section-icon"><span class="material-symbols-rounded">copyright</span></div>
+            <div class="legal-section-icon"><span class="material-symbols-rounded">&#xE90C;</span></div>
             <h2>8. Propiedad Intelectual y Notificaciones DMCA</h2>
           </div>
           <p class="legal-text">
@@ -293,7 +287,7 @@
         <!-- Section 9 -->
         <section id="sec-9" class="legal-section">
           <div class="legal-section-header">
-            <div class="legal-section-icon"><span class="material-symbols-rounded">shield</span></div>
+            <div class="legal-section-icon"><span class="material-symbols-rounded">&#xE75B;</span></div>
             <h2>9. Limitación de Responsabilidad</h2>
           </div>
           <p class="legal-text">
@@ -304,7 +298,7 @@
         <!-- Section 10 -->
         <section id="sec-10" class="legal-section">
           <div class="legal-section-header">
-            <div class="legal-section-icon"><span class="material-symbols-rounded">contact_support</span></div>
+            <div class="legal-section-icon"><span class="material-symbols-rounded">&#xE94C;</span></div>
             <h2>10. Contacto y Notificaciones Legales</h2>
           </div>
           <p class="legal-text">
@@ -327,7 +321,7 @@
         <!-- Section 1 -->
         <section id="sec-1" class="legal-section">
           <div class="legal-section-header">
-            <div class="legal-section-icon"><span class="material-symbols-rounded">gavel</span></div>
+            <div class="legal-section-icon"><span class="material-symbols-rounded">&#xE90E;</span></div>
             <h2>1. Acceptance of Terms</h2>
           </div>
           <p class="legal-text">
@@ -341,7 +335,7 @@
         <!-- Section 2 -->
         <section id="sec-2" class="legal-section">
           <div class="legal-section-header">
-            <div class="legal-section-icon"><span class="material-symbols-rounded">account_circle</span></div>
+            <div class="legal-section-icon"><span class="material-symbols-rounded">&#xE853;</span></div>
             <h2>2. User Accounts & Security</h2>
           </div>
           <p class="legal-text">
@@ -357,7 +351,7 @@
         <!-- Section 3 -->
         <section id="sec-3" class="legal-section">
           <div class="legal-section-header">
-            <div class="legal-section-icon"><span class="material-symbols-rounded">verified_user</span></div>
+            <div class="legal-section-icon"><span class="material-symbols-rounded">&#xE8E8;</span></div>
             <h2>3. User-Generated Content & Zero-Tolerance Policy</h2>
           </div>
           <p class="legal-text">
@@ -373,7 +367,7 @@
         <!-- Section 4 -->
         <section id="sec-4" class="legal-section">
           <div class="legal-section-header">
-            <div class="legal-section-icon"><span class="material-symbols-rounded">music_note</span></div>
+            <div class="legal-section-icon"><span class="material-symbols-rounded">&#xE3A1;</span></div>
             <h2>4. Commercial Brand & Musical Gear Mentions</h2>
           </div>
           <p class="legal-text">
@@ -392,7 +386,7 @@
         <!-- Section 5 -->
         <section id="sec-5" class="legal-section">
           <div class="legal-section-header">
-            <div class="legal-section-icon"><span class="material-symbols-rounded">confirmation_number</span></div>
+            <div class="legal-section-icon"><span class="material-symbols-rounded">&#xE638;</span></div>
             <h2>5. Tickets & Official Ticketing Providers</h2>
           </div>
           <p class="legal-text">
@@ -409,7 +403,7 @@
         <!-- Section 6 -->
         <section id="sec-6" class="legal-section">
           <div class="legal-section-header">
-            <div class="legal-section-icon"><span class="material-symbols-rounded">workspace_premium</span></div>
+            <div class="legal-section-icon"><span class="material-symbols-rounded">&#xE7AF;</span></div>
             <h2>6. Gigly PRO Subscriptions & Billing</h2>
           </div>
           <p class="legal-text">
@@ -424,7 +418,7 @@
         <!-- Section 7 -->
         <section id="sec-7" class="legal-section">
           <div class="legal-section-header">
-            <div class="legal-section-icon"><span class="material-symbols-rounded">phone_iphone</span></div>
+            <div class="legal-section-icon"><span class="material-symbols-rounded">&#xE325;</span></div>
             <h2>7. End User License Agreement (EULA & Apple Guidelines)</h2>
           </div>
           <p class="legal-text">
@@ -440,7 +434,7 @@
         <!-- Section 8 -->
         <section id="sec-8" class="legal-section">
           <div class="legal-section-header">
-            <div class="legal-section-icon"><span class="material-symbols-rounded">copyright</span></div>
+            <div class="legal-section-icon"><span class="material-symbols-rounded">&#xE90C;</span></div>
             <h2>8. Intellectual Property & DMCA</h2>
           </div>
           <p class="legal-text">
@@ -454,7 +448,7 @@
         <!-- Section 9 -->
         <section id="sec-9" class="legal-section">
           <div class="legal-section-header">
-            <div class="legal-section-icon"><span class="material-symbols-rounded">shield</span></div>
+            <div class="legal-section-icon"><span class="material-symbols-rounded">&#xE75B;</span></div>
             <h2>9. Limitation of Liability</h2>
           </div>
           <p class="legal-text">
@@ -465,7 +459,7 @@
         <!-- Section 10 -->
         <section id="sec-10" class="legal-section">
           <div class="legal-section-header">
-            <div class="legal-section-icon"><span class="material-symbols-rounded">contact_support</span></div>
+            <div class="legal-section-icon"><span class="material-symbols-rounded">&#xE94C;</span></div>
             <h2>10. Contact & Legal Notices</h2>
           </div>
           <p class="legal-text">
@@ -489,7 +483,7 @@
     <div class="footer-content">
       <div class="footer-brand">
         <div class="logo">
-          <img class="logo-img" src="/assets/gigly-logo-badge.png" alt="" width="34" height="34" />
+          <img class="logo-img" src="/assets/gigly-logo-badge-sm.png" alt="" width="34" height="34" />
           Gigly
         </div>
         <p data-i18n="footer.slogan">Construido para el ritmo de la industria musical independiente.</p>

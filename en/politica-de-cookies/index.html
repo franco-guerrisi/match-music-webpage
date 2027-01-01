@@ -34,17 +34,11 @@
   <meta name="twitter:image" content="https://gigly-app.com/assets/og/og-default.png" />
 
   <!-- Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap"
-    rel="stylesheet" />
-
-  <!-- Icons -->
-  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,1,0"
-    rel="stylesheet" />
-
-  <!-- Styles -->
+<!-- Icons -->
+<!-- Styles -->
+<link rel="preload" href="/assets/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/assets/fonts/material-symbols-rounded.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="/styles.css" />
 </head>
 
@@ -53,7 +47,7 @@
   <nav class="navbar glass">
     <div class="nav-content">
       <a href="/en" class="logo">
-        <img class="logo-img" src="/assets/gigly-logo-badge.png" alt="" width="34" height="34" />
+        <img class="logo-img" src="/assets/gigly-logo-badge-sm.png" alt="" width="34" height="34" />
         Gigly
       </a>
                   <div class="nav-links">
@@ -64,7 +58,7 @@
 <a href="/en/concerts" data-i18n="nav.concerts">Concerts</a>
         <div class="nav-more">
           <button type="button" class="nav-more-btn" aria-label="More" aria-haspopup="true" aria-expanded="false">
-            <span class="material-symbols-rounded">more_horiz</span>
+            <span class="material-symbols-rounded">&#xE5D3;</span>
           </button>
           <div class="nav-more-menu" role="menu">
             <a href="/en/blog" role="menuitem" data-i18n="nav.blog">Blog</a>
@@ -89,7 +83,7 @@
     </a>
 </div>
       </div>
-      <button class="menu-btn material-symbols-rounded" aria-label="Abrir menú">menu</button>
+      <button class="menu-btn material-symbols-rounded" aria-label="Abrir menú">&#xE5D2;</button>
     </div>
   </nav>
 
@@ -103,7 +97,7 @@
         Conoce qué tecnologías de almacenamiento local y cookies técnicas empleamos para brindarte una navegación rápida, segura y adaptada a tu idioma.
       </p>
       <div class="legal-meta">
-        <span class="material-symbols-rounded" style="font-size: 1.1rem; color: var(--primary-light)">cookie</span>
+        <span class="material-symbols-rounded" style="font-size: 1.1rem; color: var(--primary-light)">&#xEAAC;</span>
         <span>Última actualización: Septiembre de 2026</span>
       </div>
     </div>
@@ -115,7 +109,7 @@
     <!-- Sidebar Table of Contents (Sticky) -->
     <aside class="legal-sidebar">
       <h3>
-        <span class="material-symbols-rounded" style="color: var(--primary)">cookie</span>
+        <span class="material-symbols-rounded" style="color: var(--primary)">&#xEAAC;</span>
         <span>Índice de Cookies</span>
       </h3>
       
@@ -155,7 +149,7 @@
         <!-- Section 1 -->
         <section id="que-son" class="legal-section">
           <div class="legal-section-header">
-            <div class="legal-section-icon"><span class="material-symbols-rounded">help</span></div>
+            <div class="legal-section-icon"><span class="material-symbols-rounded">&#xE887;</span></div>
             <h2>1. ¿Qué son las Cookies y el Almacenamiento Local?</h2>
           </div>
           <p class="legal-text">
@@ -166,7 +160,7 @@
         <!-- Section 2 -->
         <section id="cookies-usadas" class="legal-section">
           <div class="legal-section-header">
-            <div class="legal-section-icon"><span class="material-symbols-rounded">category</span></div>
+            <div class="legal-section-icon"><span class="material-symbols-rounded">&#xE574;</span></div>
             <h2>2. Cookies y Almacenamiento que Utilizamos en Gigly</h2>
           </div>
           <p class="legal-text">
@@ -210,7 +204,7 @@
         <!-- Section 3 -->
         <section id="sin-rastreo" class="legal-section">
           <div class="legal-section-header">
-            <div class="legal-section-icon"><span class="material-symbols-rounded">shield</span></div>
+            <div class="legal-section-icon"><span class="material-symbols-rounded">&#xE75B;</span></div>
             <h2>3. Compromiso: Sin Cookies de Publicidad de Terceros</h2>
           </div>
           <div class="legal-highlight-box">
@@ -221,7 +215,7 @@
         <!-- Section 4 -->
         <section id="desactivar" class="legal-section">
           <div class="legal-section-header">
-            <div class="legal-section-icon"><span class="material-symbols-rounded">settings</span></div>
+            <div class="legal-section-icon"><span class="material-symbols-rounded">&#xE8B8;</span></div>
             <h2>4. Cómo Gestionar o Desactivar las Cookies</h2>
           </div>
           <p class="legal-text">
@@ -238,7 +232,7 @@
         <!-- Section 5 -->
         <section id="contacto" class="legal-section">
           <div class="legal-section-header">
-            <div class="legal-section-icon"><span class="material-symbols-rounded">mail</span></div>
+            <div class="legal-section-icon"><span class="material-symbols-rounded">&#xE0BE;</span></div>
             <h2>5. Dudas y Contacto</h2>
           </div>
           <p class="legal-text">
@@ -259,7 +253,7 @@
         <!-- Section 1 -->
         <section id="que-son-en" class="legal-section">
           <div class="legal-section-header">
-            <div class="legal-section-icon"><span class="material-symbols-rounded">help</span></div>
+            <div class="legal-section-icon"><span class="material-symbols-rounded">&#xE887;</span></div>
             <h2>1. What are Cookies and Local Storage?</h2>
           </div>
           <p class="legal-text">
@@ -270,7 +264,7 @@
         <!-- Section 2 -->
         <section id="cookies-usadas-en" class="legal-section">
           <div class="legal-section-header">
-            <div class="legal-section-icon"><span class="material-symbols-rounded">category</span></div>
+            <div class="legal-section-icon"><span class="material-symbols-rounded">&#xE574;</span></div>
             <h2>2. Cookies & Storage Technologies We Use</h2>
           </div>
           <p class="legal-text">
@@ -314,7 +308,7 @@
         <!-- Section 3 -->
         <section id="sin-rastreo-en" class="legal-section">
           <div class="legal-section-header">
-            <div class="legal-section-icon"><span class="material-symbols-rounded">shield</span></div>
+            <div class="legal-section-icon"><span class="material-symbols-rounded">&#xE75B;</span></div>
             <h2>3. Zero Third-Party Advertising Trackers</h2>
           </div>
           <div class="legal-highlight-box">
@@ -325,7 +319,7 @@
         <!-- Section 4 -->
         <section id="desactivar-en" class="legal-section">
           <div class="legal-section-header">
-            <div class="legal-section-icon"><span class="material-symbols-rounded">settings</span></div>
+            <div class="legal-section-icon"><span class="material-symbols-rounded">&#xE8B8;</span></div>
             <h2>4. How to Manage or Disable Cookies</h2>
           </div>
           <p class="legal-text">
@@ -342,7 +336,7 @@
         <!-- Section 5 -->
         <section id="contacto-en" class="legal-section">
           <div class="legal-section-header">
-            <div class="legal-section-icon"><span class="material-symbols-rounded">mail</span></div>
+            <div class="legal-section-icon"><span class="material-symbols-rounded">&#xE0BE;</span></div>
             <h2>5. Inquiries & Contact</h2>
           </div>
           <p class="legal-text">
@@ -366,7 +360,7 @@
     <div class="footer-content">
       <div class="footer-brand">
         <div class="logo">
-          <img class="logo-img" src="/assets/gigly-logo-badge.png" alt="" width="34" height="34" />
+          <img class="logo-img" src="/assets/gigly-logo-badge-sm.png" alt="" width="34" height="34" />
           Gigly
         </div>
         <p data-i18n="footer.slogan">Built for the rhythm of the independent music industry.</p>
