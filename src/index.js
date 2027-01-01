@@ -512,6 +512,41 @@ async function handleCityRoute(url, ctx) {
   return response;
 }
 
+async function proxyShareSitemap(ctx) {
+  const cache = caches.default;
+  const cacheKey = new Request(`${SITE_ORIGIN}/sitemap-shares.xml`, { method: 'GET' });
+  const cached = await cache.match(cacheKey);
+  if (cached) return cached;
+
+  try {
+    const backendRes = await fetch(`${BACKEND_ORIGIN}/api/seo/sitemap.xml`, {
+      headers: { accept: 'application/xml', 'user-agent': 'GiglyWebSitemap/1.0' },
+    });
+    if (!backendRes.ok) {
+      return new Response('Sitemap unavailable', {
+        status: 502,
+        headers: { 'content-type': 'text/plain; charset=utf-8', 'cache-control': 'no-store' },
+      });
+    }
+    const body = await backendRes.text();
+    const response = new Response(body, {
+      status: 200,
+      headers: {
+        'content-type': 'application/xml; charset=utf-8',
+        'cache-control': 'public, max-age=3600, s-maxage=3600, stale-while-revalidate=86400',
+        'x-content-type-options': 'nosniff',
+      },
+    });
+    ctx.waitUntil(cache.put(cacheKey, response.clone()));
+    return response;
+  } catch {
+    return new Response('Sitemap unavailable', {
+      status: 502,
+      headers: { 'content-type': 'text/plain; charset=utf-8', 'cache-control': 'no-store' },
+    });
+  }
+}
+
 export default {
   async fetch(request, env, ctx) {
     const url = new URL(request.url);
@@ -522,6 +557,10 @@ export default {
       const canonical = new URL(request.url);
       canonical.port = '';
       return Response.redirect(canonical.toString(), 301);
+    }
+
+    if ((request.method === 'GET' || request.method === 'HEAD') && pathname === '/sitemap-shares.xml') {
+      return proxyShareSitemap(ctx);
     }
 
     if (request.method === 'GET' || request.method === 'HEAD') {

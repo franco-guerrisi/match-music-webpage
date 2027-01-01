@@ -15,7 +15,8 @@
       "/profile/*",
       "/event/*",
       "/conciertos*",
-      "/en/concerts*"
+      "/en/concerts*",
+      "/sitemap-shares.xml"
     ]
   },
   "compatibility_flags": [

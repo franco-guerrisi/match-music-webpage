@@ -96,3 +96,4 @@ User-agent: ImagesiftBot
 Disallow: /
 
 Sitemap: https://gigly-app.com/sitemap.xml
+Sitemap: https://gigly-app.com/sitemap-shares.xml
