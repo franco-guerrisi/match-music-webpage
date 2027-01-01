@@ -439,4 +439,22 @@
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
+  <url>
+    <loc>https://gigly-app.com/conciertos/londres</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gigly-app.com/conciertos/londres"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gigly-app.com/en/concerts/londres"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gigly-app.com/conciertos/londres"/>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://gigly-app.com/en/concerts/londres</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gigly-app.com/conciertos/londres"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gigly-app.com/en/concerts/londres"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gigly-app.com/conciertos/londres"/>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
 </urlset>

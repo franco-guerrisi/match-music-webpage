@@ -24,6 +24,9 @@ Gigly está disponible como aplicación móvil para Android en Google Play y par
 - [Conciertos en Bogotá](https://gigly-app.com/conciertos/bogota)
 - [Conciertos en Lima](https://gigly-app.com/conciertos/lima)
 - [Conciertos en Santiago](https://gigly-app.com/conciertos/santiago)
+- [Conciertos en Londres](https://gigly-app.com/conciertos/londres)
+- [Concerts in London](https://gigly-app.com/en/concerts/londres)
+- [Buscar conciertos por ciudad](https://gigly-app.com/conciertos): buscador con más de 200 ciudades; las 5 ciudades cercanas se muestran según la ubicación aproximada por IP.
 
 ## Blog
 

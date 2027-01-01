@@ -35,7 +35,294 @@ const CITY_ROUTES = {
   bogota: { name: 'Bogotá', tz: 'America/Bogota', lat: 4.711, lng: -74.0721 },
   lima: { name: 'Lima', tz: 'America/Lima', lat: -12.0464, lng: -77.0428 },
   santiago: { name: 'Santiago', tz: 'America/Santiago', lat: -33.4489, lng: -70.6693 },
+  londres: {
+    name: 'Londres',
+    enName: 'London',
+    tz: 'Europe/London',
+    lat: 51.5074,
+    lng: -0.1278,
+    radiusKm: 50,
+  },
 };
+
+const DEFAULT_NEARBY_SLUGS = ['madrid', 'barcelona', 'ciudad-de-mexico', 'buenos-aires', 'bogota'];
+const CURATED_COUNTRIES = {
+  madrid: 'ES',
+  barcelona: 'ES',
+  valencia: 'ES',
+  sevilla: 'ES',
+  bilbao: 'ES',
+  'ciudad-de-mexico': 'MX',
+  'buenos-aires': 'AR',
+  bogota: 'CO',
+  lima: 'PE',
+  santiago: 'CL',
+  londres: 'GB',
+};
+const SLUG_ALIASES = {
+  ciudad_de_mexico: 'ciudad-de-mexico',
+  buenos_aires: 'buenos-aires',
+};
+const COUNTRY_TIMEZONES = {
+  ES: 'Europe/Madrid',
+  GB: 'Europe/London',
+  IE: 'Europe/Dublin',
+  PT: 'Europe/Lisbon',
+  FR: 'Europe/Paris',
+  DE: 'Europe/Berlin',
+  IT: 'Europe/Rome',
+  NL: 'Europe/Amsterdam',
+  BE: 'Europe/Brussels',
+  AT: 'Europe/Vienna',
+  CH: 'Europe/Zurich',
+  SE: 'Europe/Stockholm',
+  NO: 'Europe/Oslo',
+  DK: 'Europe/Copenhagen',
+  FI: 'Europe/Helsinki',
+  PL: 'Europe/Warsaw',
+  CZ: 'Europe/Prague',
+  GR: 'Europe/Athens',
+  TR: 'Europe/Istanbul',
+  CY: 'Asia/Nicosia',
+  AE: 'Asia/Dubai',
+  SA: 'Asia/Riyadh',
+  ZA: 'Africa/Johannesburg',
+  NZ: 'Pacific/Auckland',
+  AU: 'Australia/Sydney',
+  JP: 'Asia/Tokyo',
+  SG: 'Asia/Singapore',
+  TH: 'Asia/Bangkok',
+  US: 'America/New_York',
+  CA: 'America/Toronto',
+  MX: 'America/Mexico_City',
+  BR: 'America/Sao_Paulo',
+  AR: 'America/Argentina/Buenos_Aires',
+  CL: 'America/Santiago',
+  PE: 'America/Lima',
+  CO: 'America/Bogota',
+};
+const CITY_TIMEZONE_OVERRIDES = {
+  los_angeles: 'America/Los_Angeles',
+  san_francisco: 'America/Los_Angeles',
+  san_diego: 'America/Los_Angeles',
+  las_vegas: 'America/Los_Angeles',
+  seattle: 'America/Los_Angeles',
+  portland_us: 'America/Los_Angeles',
+  chicago: 'America/Chicago',
+  houston: 'America/Chicago',
+  austin: 'America/Chicago',
+  dallas: 'America/Chicago',
+  nashville: 'America/Chicago',
+  new_orleans: 'America/Chicago',
+  minneapolis: 'America/Chicago',
+  kansas_city: 'America/Chicago',
+  st_louis: 'America/Chicago',
+  indianapolis: 'America/Indiana/Indianapolis',
+  denver: 'America/Denver',
+  salt_lake_city: 'America/Denver',
+  phoenix: 'America/Phoenix',
+  vancouver: 'America/Vancouver',
+  calgary: 'America/Edmonton',
+  edmonton: 'America/Edmonton',
+  sydney: 'Australia/Sydney',
+  canberra: 'Australia/Sydney',
+  newcastle_au: 'Australia/Sydney',
+  melbourne: 'Australia/Melbourne',
+  brisbane: 'Australia/Brisbane',
+  gold_coast: 'Australia/Brisbane',
+  perth: 'Australia/Perth',
+  adelaide: 'Australia/Adelaide',
+  hobart: 'Australia/Hobart',
+  sao_paulo: 'America/Sao_Paulo',
+  rio_de_janeiro: 'America/Sao_Paulo',
+  belo_horizonte: 'America/Sao_Paulo',
+  curitiba: 'America/Sao_Paulo',
+  porto_alegre: 'America/Sao_Paulo',
+  brasilia: 'America/Sao_Paulo',
+  salvador_br: 'America/Bahia',
+  tijuana: 'America/Tijuana',
+  cancun: 'America/Cancun',
+};
+const EN_CITY_NAMES = {
+  munich: 'Munich',
+  roma: 'Rome',
+  milan: 'Milan',
+  napoli: 'Naples',
+  torino: 'Turin',
+  firenze: 'Florence',
+  venice: 'Venice',
+  lisbon: 'Lisbon',
+  cologne: 'Cologne',
+  the_hague: 'The Hague',
+  edimburgo: 'Edinburgh',
+  londres: 'London',
+  vina_del_mar: 'Viña del Mar',
+};
+
+function fallbackCatalog() {
+  return Object.entries(CITY_ROUTES).map(([slug, city]) => ({
+    slug,
+    name: city.name,
+    enName: city.enName || EN_CITY_NAMES[slug] || city.name,
+    country: CURATED_COUNTRIES[slug] || '',
+    lat: city.lat,
+    lng: city.lng,
+    radiusKm: city.radiusKm || 50,
+    tz: city.tz,
+  }));
+}
+
+function normalizeCatalogEntry(raw) {
+  if (!raw || !raw.slug || !raw.name) return null;
+  const slug = SLUG_ALIASES[raw.slug] || raw.slug;
+  const curated = CITY_ROUTES[slug] || {};
+  const lat = Number(raw.lat ?? curated.lat);
+  const lng = Number(raw.lng ?? curated.lng);
+  if (!Number.isFinite(lat) || !Number.isFinite(lng)) return null;
+  return {
+    slug,
+    name: curated.name || raw.name,
+    enName: curated.enName || EN_CITY_NAMES[slug] || raw.name,
+    country: raw.country || CURATED_COUNTRIES[slug] || '',
+    lat,
+    lng,
+    radiusKm: Number(raw.radiusKm || curated.radiusKm || 50),
+    tz:
+      curated.tz ||
+      CITY_TIMEZONE_OVERRIDES[slug] ||
+      COUNTRY_TIMEZONES[raw.country] ||
+      'UTC',
+  };
+}
+
+function haversineKm(lat1, lng1, lat2, lng2) {
+  const toRad = (deg) => (deg * Math.PI) / 180;
+  const dLat = toRad(lat2 - lat1);
+  const dLng = toRad(lng2 - lng1);
+  const a =
+    Math.sin(dLat / 2) * Math.sin(dLat / 2) +
+    Math.cos(toRad(lat1)) * Math.cos(toRad(lat2)) * Math.sin(dLng / 2) * Math.sin(dLng / 2);
+  return 6371 * 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
+}
+
+function getRequestGeo(request) {
+  const cf = request.cf || {};
+  const rawLat = Number(cf.latitude);
+  const rawLng = Number(cf.longitude);
+  const hasCoords =
+    Number.isFinite(rawLat) && Number.isFinite(rawLng) && rawLat !== 0 && rawLng !== 0;
+  const rawCountry = cf.country || request.headers.get('cf-ipcountry') || '';
+  const country =
+    rawCountry && rawCountry !== 'XX' && rawCountry !== 'T1' ? rawCountry.toUpperCase() : '';
+  return { lat: hasCoords ? rawLat : null, lng: hasCoords ? rawLng : null, country };
+}
+
+async function fetchCityCatalog(ctx) {
+  const cache = caches.default;
+  const cacheKey = new Request(`${SITE_ORIGIN}/__cache/cities-catalog.json`, { method: 'GET' });
+  const cached = await cache.match(cacheKey);
+  if (cached) {
+    try {
+      const data = await cached.json();
+      if (Array.isArray(data) && data.length) return data;
+    } catch {}
+  }
+
+  try {
+    const res = await fetch(`${BACKEND_ORIGIN}/api/seo/cities`, {
+      headers: { accept: 'application/json', 'user-agent': 'GiglyWebCityCatalog/1.0' },
+    });
+    if (res.ok) {
+      const data = await res.json();
+      const list = (Array.isArray(data.cities) ? data.cities : [])
+        .map(normalizeCatalogEntry)
+        .filter(Boolean);
+      if (list.length) {
+        const cacheResponse = new Response(JSON.stringify(list), {
+          headers: { 'content-type': 'application/json', 'cache-control': 'public, max-age=86400' },
+        });
+        ctx.waitUntil(cache.put(cacheKey, cacheResponse));
+        return list;
+      }
+    }
+  } catch {}
+
+  return fallbackCatalog();
+}
+
+function pickNearbyCities(catalog, geo, limit = 5) {
+  if (geo && geo.lat != null && geo.lng != null) {
+    const ranked = catalog
+      .map((city) => ({ ...city, distanceKm: haversineKm(geo.lat, geo.lng, city.lat, city.lng) }))
+      .sort((a, b) => a.distanceKm - b.distanceKm);
+    const sameCountry = geo.country ? ranked.filter((city) => city.country === geo.country) : [];
+    if (sameCountry.length >= limit) return sameCountry.slice(0, limit);
+    const chosen = sameCountry.slice();
+    const chosenSlugs = new Set(chosen.map((city) => city.slug));
+    for (const city of ranked) {
+      if (chosen.length >= limit) break;
+      if (chosenSlugs.has(city.slug)) continue;
+      chosen.push(city);
+      chosenSlugs.add(city.slug);
+    }
+    return chosen;
+  }
+
+  if (geo && geo.country) {
+    const sameCountry = catalog.filter((city) => city.country === geo.country);
+    if (sameCountry.length >= limit) return sameCountry.slice(0, limit);
+    const chosen = sameCountry.slice();
+    const chosenSlugs = new Set(chosen.map((city) => city.slug));
+    for (const slug of DEFAULT_NEARBY_SLUGS) {
+      if (chosen.length >= limit) break;
+      const city = catalog.find((item) => item.slug === slug);
+      if (city && !chosenSlugs.has(city.slug)) {
+        chosen.push(city);
+        chosenSlugs.add(city.slug);
+      }
+    }
+    if (chosen.length >= limit) return chosen;
+    for (const city of catalog) {
+      if (chosen.length >= limit) break;
+      if (!chosenSlugs.has(city.slug)) {
+        chosen.push(city);
+        chosenSlugs.add(city.slug);
+      }
+    }
+    return chosen;
+  }
+
+  const defaults = [];
+  for (const slug of DEFAULT_NEARBY_SLUGS) {
+    const city = catalog.find((item) => item.slug === slug);
+    if (city) defaults.push(city);
+  }
+  for (const city of catalog) {
+    if (defaults.length >= limit) break;
+    if (!defaults.some((item) => item.slug === city.slug)) defaults.push(city);
+  }
+  return defaults.slice(0, limit);
+}
+
+function pickNearbyToCity(catalog, city, limit = 5) {
+  const others = catalog.filter((item) => item.slug !== city.slug);
+  const withDistance = others
+    .map((item) => ({ ...item, distanceKm: haversineKm(city.lat, city.lng, item.lat, item.lng) }))
+    .sort((a, b) => a.distanceKm - b.distanceKm);
+  const sameCountry = city.country
+    ? withDistance.filter((item) => item.country === city.country)
+    : [];
+  const chosen = sameCountry.slice(0, limit);
+  if (chosen.length >= limit) return chosen;
+  const chosenSlugs = new Set(chosen.map((item) => item.slug));
+  for (const item of withDistance) {
+    if (chosen.length >= limit) break;
+    if (chosenSlugs.has(item.slug)) continue;
+    chosen.push(item);
+    chosenSlugs.add(item.slug);
+  }
+  return chosen;
+}
 
 const CITY_PAGE_CSS = `
     .city-page {
@@ -77,6 +364,29 @@ const CITY_PAGE_CSS = `
       border: 1px solid rgba(234, 88, 12, 0.34); border-radius: 999px; padding: 9px 16px; font-size: 0.9rem; font-weight: 600;
     }
     .city-links a:hover { background: rgba(234, 88, 12, 0.28); }
+    .city-search-section { margin: 0 0 34px; }
+    .city-search-box { position: relative; max-width: 560px; }
+    .city-search-input {
+      width: 100%; padding: 15px 18px; border-radius: 16px; border: 1px solid rgba(234, 88, 12, 0.35);
+      background: rgba(20, 14, 12, 0.85); color: #fff; font-size: 1rem; font-family: "Inter", sans-serif; outline: none;
+    }
+    .city-search-input:focus { border-color: var(--primary); box-shadow: 0 0 0 3px rgba(234, 88, 12, 0.18); }
+    .city-search-input::placeholder { color: #a8a29e; }
+    .city-search-results {
+      margin-top: 10px; display: flex; flex-direction: column; gap: 6px; max-height: 360px; overflow-y: auto;
+      background: rgba(20, 14, 12, 0.92); border: 1px solid rgba(234, 88, 12, 0.25); border-radius: 16px; padding: 8px;
+    }
+    .city-search-results[hidden] { display: none; }
+    .city-search-result {
+      display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 12px;
+      border-radius: 10px; color: #f5f5f4; text-decoration: none; font-weight: 500; font-size: 0.95rem;
+    }
+    .city-search-result:hover, .city-search-result:focus { background: rgba(234, 88, 12, 0.18); outline: none; }
+    .city-search-country { color: var(--text-secondary); font-size: 0.78rem; letter-spacing: 0.08em; }
+    .city-search-no-results { color: var(--text-secondary); font-size: 0.92rem; padding: 10px 12px; margin: 0; }
+    .city-section-title { font-size: 1.35rem; color: #fff; margin: 0 0 14px; font-family: "Outfit", sans-serif; }
+    .city-section-note { color: var(--text-secondary); font-size: 0.85rem; margin: -8px 0 16px; }
+    .city-nearby-section { margin-bottom: 36px; }
     @media (max-width: 720px) { .city-page { padding-top: calc(72px + 20px); } .nav-links { display: none; } }
 `;
 
@@ -188,6 +498,7 @@ function renderHead({
   canonical,
   alternates,
   jsonLd,
+  robots = 'index, follow, max-image-preview:large',
 }) {
   const locale = lang === 'en' ? 'en_US' : 'es_ES';
   const altLocale = lang === 'en' ? 'es_ES' : 'en_US';
@@ -210,7 +521,7 @@ function renderHead({
     <link rel="stylesheet" href="/styles.css" />
     <title>${escapeHtml(title)}</title>
     <meta name="description" content="${escapeHtml(description)}" />
-    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta name="robots" content="${robots}" />
     <link rel="canonical" href="${escapeHtml(canonical)}" />
 ${hreflang}
     <meta property="og:type" content="website" />
@@ -235,7 +546,7 @@ ${JSON.stringify(jsonLd, null, 2)}
 <body>`;
 }
 
-function renderCityPage({ city, slug, lang, events }) {
+function renderCityPage({ city, slug, lang, events, otherCities = [] }) {
   const es = lang !== 'en';
   const cityName = cityDisplayName(city, lang);
   const path = es ? `/conciertos/${slug}` : `/en/concerts/${slug}`;
@@ -319,15 +630,18 @@ function renderCityPage({ city, slug, lang, events }) {
     ? 'Algunos enlaces a boleterías son enlaces de afiliado. La compra se completa siempre en la boletería oficial del evento.'
     : 'Some ticketing links are affiliate links. Purchases are always completed on the event’s official ticketing provider.';
 
-  const otherCities = Object.entries(CITY_ROUTES)
-    .filter(([otherSlug]) => otherSlug !== slug)
+  const otherCitiesLinks = (otherCities.length ? otherCities : Object.entries(CITY_ROUTES).map(([slugKey, cityValue]) => ({ slug: slugKey, ...cityValue })))
+    .filter((otherCity) => otherCity.slug !== slug)
     .map(
-      ([otherSlug, otherCity]) =>
-        `<a href="${es ? `/conciertos/${otherSlug}` : `/en/concerts/${otherSlug}`}">${escapeHtml(
+      (otherCity) =>
+        `<a href="${es ? `/conciertos/${otherCity.slug}` : `/en/concerts/${otherCity.slug}`}">${escapeHtml(
           cityDisplayName(otherCity, lang)
         )}</a>`
     )
     .join('\n        ');
+
+  const robots =
+    events.length > 0 ? 'index, follow, max-image-preview:large' : 'noindex, follow';
 
   return `${renderHead({
     lang,
@@ -336,6 +650,7 @@ function renderCityPage({ city, slug, lang, events }) {
     canonical,
     alternates,
     jsonLd,
+    robots,
   })}
 ${nav}
   <main class="city-page">
@@ -350,7 +665,7 @@ ${nav}
       <nav class="city-links" aria-label="${es ? 'Otras ciudades' : 'Other cities'}">
         <a href="${es ? '/conciertos' : '/en/concerts'}">${es ? 'Todas las ciudades' : 'All cities'}</a>
         <a href="${alternatePath}">${es ? 'English' : 'Español'}</a>
-        ${otherCities}
+        ${otherCitiesLinks}
       </nav>
     </div>
   </main>
@@ -359,14 +674,22 @@ ${footer}
 </html>`;
 }
 
-function renderCityIndex(lang) {
+function renderCityIndex(lang, { catalog = [], nearby = [], hasGeo = false } = {}) {
   const es = lang !== 'en';
   const path = es ? '/conciertos' : '/en/concerts';
   const canonical = `${SITE_ORIGIN}${path}`;
+  const cityBase = es ? '/conciertos/' : '/en/concerts/';
   const title = es ? 'Conciertos por ciudad | Gigly' : 'Concerts by City | Gigly';
   const description = es
-    ? 'Encuentra los próximos conciertos en vivo por ciudad: Madrid, Barcelona, Valencia, Ciudad de México, Buenos Aires y más.'
-    : 'Find upcoming live concerts by city: Madrid, Barcelona, Valencia, Mexico City, Buenos Aires, and more.';
+    ? 'Encuentra los próximos conciertos en vivo en tu ciudad. Busca entre más de 200 ciudades y consulta fechas, salas y entradas oficiales.'
+    : 'Find upcoming live concerts in your city. Search more than 200 cities and check dates, venues, and official ticket links.';
+
+  const cityLinks = nearby.map((city) => ({
+    slug: city.slug,
+    name: cityDisplayName(city, lang),
+    country: city.country || '',
+  }));
+
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'CollectionPage',
@@ -377,30 +700,54 @@ function renderCityIndex(lang) {
     isPartOf: { '@id': `${SITE_ORIGIN}/#website` },
     mainEntity: {
       '@type': 'ItemList',
-      itemListElement: Object.keys(CITY_ROUTES).map((slug, index) => ({
+      itemListElement: cityLinks.map((city, index) => ({
         '@type': 'ListItem',
         position: index + 1,
-        url: es ? `${SITE_ORIGIN}/conciertos/${slug}` : `${SITE_ORIGIN}/en/concerts/${slug}`,
+        url: `${SITE_ORIGIN}${cityBase}${city.slug}`,
       })),
     },
   };
+
   const alternates = [
     { lang: 'es', url: `${SITE_ORIGIN}/conciertos` },
     { lang: 'en', url: `${SITE_ORIGIN}/en/concerts` },
     { lang: 'x-default', url: `${SITE_ORIGIN}/conciertos` },
   ];
+
   const { nav, footer } = renderChrome(lang);
-  const cards = Object.entries(CITY_ROUTES)
+  const cards = nearby
     .map(
-      ([slug, city]) => `        <a class="city-event-card" href="${es ? `/conciertos/${slug}` : `/en/concerts/${slug}`}">
+      (city) => `        <a class="city-event-card" href="${cityBase}${city.slug}">
           <div class="city-event-body">
-            <h2 class="city-event-title">${escapeHtml(cityDisplayName(city, lang))}</h2>
+            <h3 class="city-event-title">${escapeHtml(cityDisplayName(city, lang))}</h3>
             <span class="city-event-venue">${es ? 'Próximos conciertos y eventos en vivo' : 'Upcoming concerts and live events'}</span>
             <span class="city-event-link">${es ? 'Ver conciertos →' : 'View concerts →'}</span>
           </div>
         </a>`
     )
     .join('\n');
+
+  const sectionTitle = hasGeo
+    ? es ? 'Ciudades cerca de ti' : 'Cities near you'
+    : es ? 'Ciudades destacadas' : 'Featured cities';
+  const sectionNote = hasGeo
+    ? es
+      ? 'Seleccionadas según tu ubicación aproximada. Usa el buscador para encontrar cualquier ciudad.'
+      : 'Selected based on your approximate location. Use the search box to find any city.'
+    : es
+      ? 'Usa el buscador para encontrar tu ciudad entre más de 200 destinos.'
+      : 'Use the search box to find your city among more than 200 destinations.';
+
+  const searchData = catalog.map((city) => ({
+    slug: city.slug,
+    name: cityDisplayName(city, lang),
+    enName: city.enName || city.name,
+    country: city.country || '',
+  }));
+  const searchDataJson = JSON.stringify(searchData).replace(/</g, '\\u003c');
+  const placeholder = es ? 'Buscar ciudad o país...' : 'Search city or country...';
+  const noResults = es ? 'No se encontraron ciudades.' : 'No cities found.';
+  const searchLabel = es ? 'Buscar ciudad' : 'Search city';
 
   return `${renderHead({
     lang,
@@ -422,9 +769,79 @@ ${nav}
             : 'Choose a city to see upcoming concerts with their date, venue, and a link to the event page with official ticket links.'
         }</p>
       </header>
-      <div class="city-grid">
+      <section class="city-search-section" aria-label="${searchLabel}">
+        <div class="city-search-box">
+          <label for="city-search-input" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);">${searchLabel}</label>
+          <input id="city-search-input" class="city-search-input" type="search" autocomplete="off" placeholder="${placeholder}" data-base="${cityBase}" data-no-results="${noResults}" aria-controls="city-search-results" />
+          <div id="city-search-results" class="city-search-results" role="listbox" hidden></div>
+          <noscript><p class="city-section-note">${es ? 'Activa JavaScript para buscar por ciudad.' : 'Enable JavaScript to search by city.'}</p></noscript>
+        </div>
+      </section>
+      <section class="city-nearby-section">
+        <h2 class="city-section-title">${sectionTitle}</h2>
+        <p class="city-section-note">${sectionNote}</p>
+        <div class="city-grid">
 ${cards}
-      </div>
+        </div>
+      </section>
+      <script type="application/json" id="city-search-data">${searchDataJson}</script>
+      <script>
+        (function () {
+          var dataEl = document.getElementById('city-search-data');
+          var input = document.getElementById('city-search-input');
+          var results = document.getElementById('city-search-results');
+          if (!dataEl || !input || !results) return;
+          var cities = [];
+          try { cities = JSON.parse(dataEl.textContent || '[]'); } catch (e) { return; }
+          var base = input.getAttribute('data-base') || '/conciertos/';
+          var noResults = input.getAttribute('data-no-results') || 'No cities found.';
+          var normalize = function (value) {
+            return (value || '').toString().normalize('NFD').replace(/[\\u0300-\\u036f]/g, '').toLowerCase();
+          };
+          var indexed = cities.map(function (city) {
+            city._search = normalize([city.name, city.enName, city.country, city.slug].join(' '));
+            return city;
+          });
+          var render = function (query) {
+            var q = normalize(query);
+            var list = q ? indexed.filter(function (city) { return city._search.indexOf(q) !== -1; }) : indexed.slice(0, 12);
+            results.innerHTML = '';
+            results.hidden = false;
+            if (!list.length) {
+              var empty = document.createElement('p');
+              empty.className = 'city-search-no-results';
+              empty.textContent = noResults;
+              results.appendChild(empty);
+              return;
+            }
+            list.slice(0, 15).forEach(function (city) {
+              var link = document.createElement('a');
+              link.className = 'city-search-result';
+              link.href = base + city.slug;
+              link.setAttribute('role', 'option');
+              var name = document.createElement('span');
+              name.className = 'city-search-name';
+              name.textContent = city.name;
+              var country = document.createElement('span');
+              country.className = 'city-search-country';
+              country.textContent = city.country || '';
+              link.appendChild(name);
+              link.appendChild(country);
+              results.appendChild(link);
+            });
+          };
+          input.addEventListener('focus', function () { render(input.value); });
+          input.addEventListener('input', function () { render(input.value); });
+          input.addEventListener('keydown', function (event) {
+            if (event.key === 'Enter') {
+              var first = results.querySelector('a.city-search-result');
+              if (first) { event.preventDefault(); window.location.href = first.getAttribute('href'); }
+            } else if (event.key === 'Escape') {
+              results.hidden = true;
+            }
+          });
+        })();
+      </script>
       <nav class="city-links">
         <a href="${es ? '/en/concerts' : '/conciertos'}">${es ? 'English' : 'Español'}</a>
         <a href="${es ? '/' : '/en'}">${es ? 'Inicio' : 'Home'}</a>
@@ -438,7 +855,8 @@ ${footer}
 }
 
 async function fetchCityEvents(city, lang) {
-  const url = `${BACKEND_ORIGIN}/api/events?lat=${city.lat}&lng=${city.lng}&radius=50&limit=20`;
+  const radius = Number(city.radiusKm) || 50;
+  const url = `${BACKEND_ORIGIN}/api/events?lat=${city.lat}&lng=${city.lng}&radius=${radius}&limit=20`;
   try {
     const res = await fetch(url, {
       headers: {
@@ -455,24 +873,55 @@ async function fetchCityEvents(city, lang) {
   }
 }
 
-async function handleCityRoute(url, ctx) {
+async function handleCityRoute(url, request, ctx) {
   const { pathname, origin } = url;
   const normalized = pathname.replace(/\/+$/, '') || '/';
 
   let lang = 'es';
-  let slug = null;
+  let rawSlug = null;
   let isIndex = false;
 
   if (normalized === '/conciertos' || normalized === '/en/concerts') {
     isIndex = true;
     lang = normalized.startsWith('/en/') ? 'en' : 'es';
   } else if (normalized.startsWith('/conciertos/')) {
-    slug = normalized.slice('/conciertos/'.length);
+    rawSlug = normalized.slice('/conciertos/'.length);
   } else if (normalized.startsWith('/en/concerts/')) {
     lang = 'en';
-    slug = normalized.slice('/en/concerts/'.length);
+    rawSlug = normalized.slice('/en/concerts/'.length);
   } else {
     return null;
+  }
+
+  // If the request used a trailing slash, redirect to the canonical path.
+  if (pathname !== normalized) {
+    return Response.redirect(`${origin}${normalized}${url.search}`, 301);
+  }
+
+  const slug = rawSlug ? SLUG_ALIASES[rawSlug] || rawSlug : null;
+  if (rawSlug && slug !== rawSlug) {
+    const canonicalPath = lang === 'en' ? `/en/concerts/${slug}` : `/conciertos/${slug}`;
+    return Response.redirect(`${origin}${canonicalPath}${url.search}`, 301);
+  }
+
+  const catalog = await fetchCityCatalog(ctx);
+
+  if (isIndex) {
+    const geo = getRequestGeo(request);
+    const nearby = pickNearbyCities(catalog, geo, 5);
+    const html = renderCityIndex(lang, {
+      catalog,
+      nearby,
+      hasGeo: Boolean(geo.lat != null || geo.country),
+    });
+    return new Response(html, {
+      status: 200,
+      headers: {
+        'content-type': 'text/html; charset=utf-8',
+        'cache-control': 'private, no-cache, no-store, must-revalidate',
+        'x-content-type-options': 'nosniff',
+      },
+    });
   }
 
   const cache = caches.default;
@@ -480,25 +929,17 @@ async function handleCityRoute(url, ctx) {
   const cached = await cache.match(cacheKey);
   if (cached) return cached;
 
-  // If the request used a trailing slash, redirect to the canonical path before caching.
-  if (pathname !== normalized) {
-    return Response.redirect(`${origin}${normalized}${url.search}`, 301);
+  const city = catalog.find((item) => item.slug === slug);
+  if (!city) {
+    return new Response('Not found', {
+      status: 404,
+      headers: { 'content-type': 'text/plain; charset=utf-8', 'x-robots-tag': 'noindex' },
+    });
   }
 
-  let html;
-  if (isIndex) {
-    html = renderCityIndex(lang);
-  } else {
-    const city = CITY_ROUTES[slug];
-    if (!city) {
-      return new Response('Not found', {
-        status: 404,
-        headers: { 'content-type': 'text/plain; charset=utf-8', 'x-robots-tag': 'noindex' },
-      });
-    }
-    const events = await fetchCityEvents(city, lang);
-    html = renderCityPage({ city, slug, lang, events });
-  }
+  const events = await fetchCityEvents(city, lang);
+  const otherCities = pickNearbyToCity(catalog, city, 5);
+  const html = renderCityPage({ city, slug, lang, events, otherCities });
 
   const response = new Response(html, {
     status: 200,
@@ -564,7 +1005,7 @@ export default {
     }
 
     if (request.method === 'GET' || request.method === 'HEAD') {
-      const cityResponse = await handleCityRoute(url, ctx);
+      const cityResponse = await handleCityRoute(url, request, ctx);
       if (cityResponse) return cityResponse;
 
       for (const route of SHARE_ROUTES) {
