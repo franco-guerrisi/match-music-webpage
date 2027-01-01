@@ -33,6 +33,15 @@ POSTS = [
         "category_es": "Bandas",
         "category_en": "Bands",
     },
+    {
+        "slug_es": "promocionar-un-concierto",
+        "slug_en": "promote-a-concert",
+        "file_es": "promocionar-un-concierto.md",
+        "file_en": "en/promote-a-concert.md",
+        "date": "2027-01-01",
+        "category_es": "Eventos",
+        "category_en": "Events",
+    },
 ]
 
 MONTHS_ES = [

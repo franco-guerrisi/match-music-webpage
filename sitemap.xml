@@ -457,4 +457,22 @@
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
+  <url>
+    <loc>https://gigly-app.com/blog/promocionar-un-concierto</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gigly-app.com/blog/promocionar-un-concierto"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gigly-app.com/en/blog/promote-a-concert"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gigly-app.com/blog/promocionar-un-concierto"/>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://gigly-app.com/en/blog/promote-a-concert</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gigly-app.com/blog/promocionar-un-concierto"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gigly-app.com/en/blog/promote-a-concert"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gigly-app.com/blog/promocionar-un-concierto"/>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
 </urlset>
