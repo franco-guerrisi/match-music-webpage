@@ -466,7 +466,7 @@ function formatDateOnly(value, lang) {
   }
 }
 
-function renderChrome(lang) {
+function renderChrome(lang, esHref = '/conciertos', enHref = '/en/concerts') {
   const es = lang !== 'en';
   const nav = `
   <nav class="navbar glass">
@@ -478,11 +478,18 @@ function renderChrome(lang) {
       <div class="nav-links">
         <a href="${es ? '/' : '/en'}">${es ? 'Inicio' : 'Home'}</a>
         <a href="${es ? '/#features' : '/en#features'}">${es ? 'Características' : 'Features'}</a>
-        <a href="${es ? '/planes' : '/en/planes'}">${es ? 'Planes & Precios' : 'Plans & Pricing'}</a>
+        <a href="${es ? '/planes' : '/en/planes'}">${es ? 'Planes' : 'Plans'}</a>
+        <a href="${es ? '/conciertos' : '/en/concerts'}" class="active" aria-current="page">${es ? 'Conciertos' : 'Concerts'}</a>
+        <a href="${es ? '/blog' : '/en/blog'}">Blog</a>
+        <a href="/guias">${es ? 'Guías' : 'Guides'}</a>
         <a href="/ayuda">${es ? 'Ayuda' : 'Help'}</a>
-        <a href="${es ? '/conciertos' : '/en/concerts'}" style="color: var(--primary-light); font-weight: 700;">${es ? 'Conciertos' : 'Concerts'}</a>
       </div>
       <div class="nav-actions">
+        <div class="lang-switcher">
+          <a class="lang-btn${es ? ' active' : ''}" href="${esHref}">ES</a>
+          <span class="lang-divider">|</span>
+          <a class="lang-btn${es ? '' : ' active'}" href="${enHref}">EN</a>
+        </div>
         <div class="nav-store-badges">
           <a href="https://play.google.com/store/apps/details?id=com.gigly.app" target="_blank" rel="noopener noreferrer" class="store-badge" aria-label="${es ? 'Disponible en Google Play' : 'Get it on Google Play'}">
             <img src="${es ? '/assets/badges/google-play-es.png' : '/assets/badges/google-play-en.png'}" alt="${es ? 'Disponible en Google Play' : 'Get it on Google Play'}" />
@@ -518,16 +525,20 @@ function renderChrome(lang) {
         <div class="link-group">
           <h4>${es ? 'Navegación' : 'Navigation'}</h4>
           <a href="${es ? '/' : '/en'}">${es ? 'Inicio' : 'Home'}</a>
+          <a href="${es ? '/#showcase' : '/en#showcase'}">App Showcase</a>
+          <a href="${es ? '/#features' : '/en#features'}">${es ? 'Características' : 'Features'}</a>
           <a href="${es ? '/planes' : '/en/planes'}">${es ? 'Planes & Precios' : 'Plans & Pricing'}</a>
           <a href="${es ? '/conciertos' : '/en/concerts'}">${es ? 'Conciertos' : 'Concerts'}</a>
-          <a href="/ayuda">${es ? 'Centro de Ayuda' : 'Help Center'}</a>
+          <a href="${es ? '/blog' : '/en/blog'}">Blog</a>
           <a href="/guias">${es ? 'Guías' : 'Guides'}</a>
+          <a href="/ayuda">${es ? 'Centro de Ayuda' : 'Help Center'}</a>
         </div>
         <div class="link-group">
-          <h4>${es ? 'Legal' : 'Legal'}</h4>
+          <h4>Legal</h4>
           <a href="${es ? '/terminos-de-servicio' : '/en/terminos-de-servicio'}">${es ? 'Términos de Servicio' : 'Terms of Service'}</a>
           <a href="${es ? '/politica-de-privacidad' : '/en/politica-de-privacidad'}">${es ? 'Política de Privacidad' : 'Privacy Policy'}</a>
           <a href="${es ? '/politica-de-cookies' : '/en/politica-de-cookies'}">${es ? 'Política de Cookies' : 'Cookie Policy'}</a>
+          <a href="${es ? '/eliminacion-de-cuenta' : '/en/eliminacion-de-cuenta'}">${es ? 'Eliminación de cuenta' : 'Account Deletion'}</a>
         </div>
         <div class="link-group">
           <h4>${es ? 'Contacto & Soporte' : 'Contact & Support'}</h4>
@@ -650,7 +661,7 @@ function renderCityPage({ city, slug, lang, events, otherCities = [], from = '',
     { lang: 'x-default', url: `${SITE_ORIGIN}/conciertos/${slug}` },
   ];
 
-  const { nav, footer } = renderChrome(lang);
+  const { nav, footer } = renderChrome(lang, `/conciertos/${slug}`, `/en/concerts/${slug}`);
   const cards = events
     .map((event) => {
       const href = `/event/${encodeURIComponent(event.id)}`;
@@ -754,6 +765,7 @@ ${nav}
     </div>
   </main>
 ${footer}
+  <script src="/app.js"></script>
 </body>
 </html>`;
 }
@@ -798,7 +810,7 @@ function renderCityIndex(lang, { catalog = [], nearby = [], hasGeo = false } = {
     { lang: 'x-default', url: `${SITE_ORIGIN}/conciertos` },
   ];
 
-  const { nav, footer } = renderChrome(lang);
+  const { nav, footer } = renderChrome(lang, '/conciertos', '/en/concerts');
   const cards = nearby
     .map(
       (city) => `        <a class="city-event-card" href="${cityBase}${city.slug}">
@@ -948,6 +960,7 @@ ${cards}
     </div>
   </main>
 ${footer}
+  <script src="/app.js"></script>
 </body>
 </html>`;
 }
@@ -1041,7 +1054,7 @@ async function handleCityRoute(url, request, ctx) {
 
   const cache = caches.default;
   const cacheKey = new Request(
-    `${SITE_ORIGIN}${normalized}${hasDateFilter ? `?from=${from}&to=${to}&v=badges1` : '?v=badges1'}`,
+    `${SITE_ORIGIN}${normalized}${hasDateFilter ? `?from=${from}&to=${to}&v=nav1` : '?v=nav1'}`,
     { method: 'GET' }
   );
   const cached = await cache.match(cacheKey);

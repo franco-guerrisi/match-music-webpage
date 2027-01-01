@@ -89,7 +89,7 @@ EXTRA_CSS = """    <style>
     </style>"""
 
 
-def chrome(lang, alt_href):
+def chrome(lang, es_href, en_href):
     es = lang != "en"
     nav = f"""  <nav class="navbar glass">
     <div class="nav-content">
@@ -100,13 +100,18 @@ def chrome(lang, alt_href):
       <div class="nav-links">
         <a href="{"/" if es else "/en"}">{"Inicio" if es else "Home"}</a>
         <a href="{"/#features" if es else "/en#features"}">{"Características" if es else "Features"}</a>
-        <a href="{"/planes" if es else "/en/planes"}">{"Planes &amp; Precios" if es else "Plans &amp; Pricing"}</a>
+        <a href="{"/planes" if es else "/en/planes"}">{"Planes" if es else "Plans"}</a>
         <a href="{"/conciertos" if es else "/en/concerts"}">{"Conciertos" if es else "Concerts"}</a>
+        <a href="{"/blog" if es else "/en/blog"}" class="active" aria-current="page">Blog</a>
+        <a href="/guias">{"Guías" if es else "Guides"}</a>
         <a href="/ayuda">{"Ayuda" if es else "Help"}</a>
-        <a href="{"/blog" if es else "/en/blog"}" style="color: var(--primary-light); font-weight: 700;">Blog</a>
       </div>
       <div class="nav-actions">
-        <a class="lang-link" href="{alt_href}">{"English" if es else "Español"}</a>
+        <div class="lang-switcher">
+          <a class="lang-btn{" active" if es else ""}" href="{es_href}">ES</a>
+          <span class="lang-divider">|</span>
+          <a class="lang-btn{" active" if not es else ""}" href="{en_href}">EN</a>
+        </div>
         <div class="nav-store-badges">
           <a href="https://play.google.com/store/apps/details?id=com.gigly.app" target="_blank" rel="noopener noreferrer" class="store-badge" aria-label="{"Disponible en Google Play" if es else "Get it on Google Play"}">
             <img src="{"/assets/badges/google-play-es.png" if es else "/assets/badges/google-play-en.png"}" alt="{"Disponible en Google Play" if es else "Get it on Google Play"}" />
@@ -140,7 +145,9 @@ def chrome(lang, alt_href):
         <div class="link-group">
           <h4>{"Navegación" if es else "Navigation"}</h4>
           <a href="{"/" if es else "/en"}">{"Inicio" if es else "Home"}</a>
-          <a href="{"/planes" if es else "/en/planes"}">{"Planes &amp; Precios" if es else "Plans &amp; Pricing"}</a>
+          <a href="{"/#showcase" if es else "/en#showcase"}">App Showcase</a>
+          <a href="{"/#features" if es else "/en#features"}">{"Características" if es else "Features"}</a>
+          <a href="{"/planes" if es else "/en/planes"}">{"Planes & Precios" if es else "Plans & Pricing"}</a>
           <a href="{"/conciertos" if es else "/en/concerts"}">{"Conciertos" if es else "Concerts"}</a>
           <a href="{"/blog" if es else "/en/blog"}">Blog</a>
           <a href="/guias">{"Guías" if es else "Guides"}</a>
@@ -151,9 +158,10 @@ def chrome(lang, alt_href):
           <a href="{"/terminos-de-servicio" if es else "/en/terminos-de-servicio"}">{"Términos de Servicio" if es else "Terms of Service"}</a>
           <a href="{"/politica-de-privacidad" if es else "/en/politica-de-privacidad"}">{"Política de Privacidad" if es else "Privacy Policy"}</a>
           <a href="{"/politica-de-cookies" if es else "/en/politica-de-cookies"}">{"Política de Cookies" if es else "Cookie Policy"}</a>
+          <a href="{"/eliminacion-de-cuenta" if es else "/en/eliminacion-de-cuenta"}">{"Eliminación de cuenta" if es else "Account Deletion"}</a>
         </div>
         <div class="link-group">
-          <h4>Contacto &amp; Soporte</h4>
+          <h4>{"Contacto & Soporte" if es else "Contact & Support"}</h4>
           <a href="mailto:support@gigly-app.com" style="color: var(--primary-light)">support@gigly-app.com</a>
         </div>
       </div>
@@ -257,8 +265,9 @@ def article_page(post, lang):
             {"@type": "ListItem", "position": 3, "name": title, "item": canonical},
         ],
     }
-    alt_href = f"/en/blog/{alt_slug}" if es else f"/blog/{alt_slug}"
-    nav, footer = chrome(lang, alt_href)
+    es_href = f"/blog/{post['slug_es']}"
+    en_href = f"/en/blog/{post['slug_en']}"
+    nav, footer = chrome(lang, es_href, en_href)
 
     return f"""{head(lang, f"{title} - Gigly", description, canonical, alternates, [article_ld, breadcrumb_ld])}
 {nav}
@@ -346,8 +355,7 @@ def index_page(lang):
         "publisher": {"@id": f"{ORIGIN}/#organization"},
         "blogPost": ld_items,
     }
-    alt_href = "/en/blog" if es else "/blog"
-    nav, footer = chrome(lang, alt_href)
+    nav, footer = chrome(lang, "/blog", "/en/blog")
     return f"""{head(lang, title, description, canonical, alternates, [ld])}
 {nav}
   <main class="guide-page">

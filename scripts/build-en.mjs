@@ -170,6 +170,17 @@ function rewriteUrls(html, src) {
     if (val === '/blog' || val.startsWith('/blog/')) {
       return `${attr}="/en/blog${val.slice('/blog'.length)}"`;
     }
+    if (val === '/') return `${attr}="/en"`;
+    if (val.startsWith('/#')) return `${attr}="/en${val.slice(1)}"`;
+    if (val === '/planes' || val === '/planes/') return `${attr}="/en/planes"`;
+    if (
+      val === '/terminos-de-servicio' ||
+      val === '/politica-de-privacidad' ||
+      val === '/politica-de-cookies' ||
+      val === '/eliminacion-de-cuenta'
+    ) {
+      return `${attr}="/en${val}"`;
+    }
     if (/^(https?:|mailto:|tel:|data:|#|\/)/.test(val)) return m;
     const hashIdx = val.indexOf('#');
     const frag = hashIdx >= 0 ? val.slice(hashIdx) : '';

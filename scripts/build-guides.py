@@ -425,12 +425,18 @@ NAV = """  <nav class="navbar glass">
       <div class="nav-links">
         <a href="/">Inicio</a>
         <a href="/#features">Características</a>
-        <a href="/planes">Planes &amp; Precios</a>
+        <a href="/planes">Planes</a>
         <a href="/conciertos">Conciertos</a>
+        <a href="/blog">Blog</a>
+        <a href="/guias" class="active" aria-current="page">Guías</a>
         <a href="/ayuda">Ayuda</a>
-        <a href="/guias" style="color: var(--primary-light); font-weight: 700;">Guías</a>
       </div>
       <div class="nav-actions">
+        <div class="lang-switcher">
+          <a class="lang-btn active" href="/guias">ES</a>
+          <span class="lang-divider">|</span>
+          <a class="lang-btn" href="/en">EN</a>
+        </div>
         <div class="nav-store-badges">
           <a href="https://play.google.com/store/apps/details?id=com.gigly.app" target="_blank" rel="noopener noreferrer" class="store-badge" aria-label="Disponible en Google Play">
             <img src="/assets/badges/google-play-es.png" alt="Disponible en Google Play" />
@@ -465,17 +471,20 @@ FOOTER = """  <footer class="footer">
         <div class="link-group">
           <h4>Navegación</h4>
           <a href="/">Inicio</a>
+          <a href="/#showcase">App Showcase</a>
+          <a href="/#features">Características</a>
           <a href="/planes">Planes &amp; Precios</a>
           <a href="/conciertos">Conciertos</a>
           <a href="/blog">Blog</a>
-          <a href="/ayuda">Centro de Ayuda</a>
           <a href="/guias">Guías</a>
+          <a href="/ayuda">Centro de Ayuda</a>
         </div>
         <div class="link-group">
           <h4>Legal</h4>
           <a href="/terminos-de-servicio">Términos de Servicio</a>
           <a href="/politica-de-privacidad">Política de Privacidad</a>
-          <a href="/politica-de-privacidad#cookies">Política de Cookies</a>
+          <a href="/politica-de-cookies">Política de Cookies</a>
+          <a href="/eliminacion-de-cuenta">Eliminación de cuenta</a>
         </div>
         <div class="link-group">
           <h4>Contacto &amp; Soporte</h4>
