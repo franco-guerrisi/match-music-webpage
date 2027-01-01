@@ -387,6 +387,29 @@ const CITY_PAGE_CSS = `
     .city-section-title { font-size: 1.35rem; color: #fff; margin: 0 0 14px; font-family: "Outfit", sans-serif; }
     .city-section-note { color: var(--text-secondary); font-size: 0.85rem; margin: -8px 0 16px; }
     .city-nearby-section { margin-bottom: 36px; }
+    .city-top-actions { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 16px; }
+    .city-back-link {
+      display: inline-flex; align-items: center; gap: 6px; color: #fff; text-decoration: none;
+      background: rgba(255, 255, 255, 0.06); border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 999px; padding: 8px 14px; font-size: 0.86rem; font-weight: 600;
+    }
+    .city-back-link:hover { border-color: rgba(234, 88, 12, 0.5); color: var(--primary-light); }
+    .city-date-filter {
+      display: flex; flex-wrap: wrap; align-items: flex-end; gap: 12px; margin: 0 0 26px; padding: 16px;
+      border: 1px solid rgba(234, 88, 12, 0.18); border-radius: 18px; background: rgba(30, 20, 15, 0.65);
+    }
+    .city-date-field { display: flex; flex-direction: column; gap: 6px; font-size: 0.82rem; color: var(--text-secondary); }
+    .city-date-field input[type="date"] {
+      background: rgba(10, 8, 7, 0.8); color: #fff; border: 1px solid rgba(255, 255, 255, 0.18);
+      border-radius: 10px; padding: 9px 10px; font-family: "Inter", sans-serif; font-size: 0.92rem; color-scheme: dark;
+    }
+    .city-filter-btn {
+      background: var(--primary); color: #fff; border: 0; border-radius: 10px; padding: 10px 18px;
+      font-family: "Outfit", sans-serif; font-weight: 700; cursor: pointer;
+    }
+    .city-filter-btn:hover { background: var(--primary-dark); }
+    .city-filter-clear { color: var(--primary-light); text-decoration: none; font-size: 0.88rem; font-weight: 600; padding: 10px 4px; }
+    .city-filter-summary { color: var(--text-secondary); font-size: 0.9rem; margin: -6px 0 18px; }
     @media (max-width: 720px) { .city-page { padding-top: calc(72px + 20px); } .nav-links { display: none; } }
 `;
 
@@ -424,6 +447,22 @@ function formatEventDate(iso, lang, tz) {
     }).format(date);
   } catch {
     return date.toISOString().slice(0, 16).replace('T', ' ');
+  }
+}
+
+function formatDateOnly(value, lang) {
+  if (!value) return '';
+  const date = new Date(`${value}T12:00:00Z`);
+  if (Number.isNaN(date.getTime())) return value;
+  try {
+    return new Intl.DateTimeFormat(lang === 'en' ? 'en-GB' : 'es-ES', {
+      day: 'numeric',
+      month: 'short',
+      year: 'numeric',
+      timeZone: 'UTC',
+    }).format(date);
+  } catch {
+    return value;
   }
 }
 
@@ -546,11 +585,13 @@ ${JSON.stringify(jsonLd, null, 2)}
 <body>`;
 }
 
-function renderCityPage({ city, slug, lang, events, otherCities = [] }) {
+function renderCityPage({ city, slug, lang, events, otherCities = [], from = '', to = '' }) {
   const es = lang !== 'en';
   const cityName = cityDisplayName(city, lang);
   const path = es ? `/conciertos/${slug}` : `/en/concerts/${slug}`;
   const alternatePath = es ? `/en/concerts/${slug}` : `/conciertos/${slug}`;
+  const searchPath = `${es ? '/conciertos' : '/en/concerts'}#city-search`;
+  const hasDateFilter = Boolean(from || to);
   const canonical = `${SITE_ORIGIN}${path}`;
   const title = es ? `Conciertos en ${cityName} | Gigly` : `Concerts in ${cityName} | Gigly`;
   const description = es
@@ -571,7 +612,7 @@ function renderCityPage({ city, slug, lang, events, otherCities = [] }) {
     mainEntity: {
       '@type': 'ItemList',
       numberOfItems: events.length,
-      itemListElement: events.slice(0, 20).map((event, index) => ({
+      itemListElement: events.slice(0, 50).map((event, index) => ({
         '@type': 'ListItem',
         position: index + 1,
         url: `${SITE_ORIGIN}/event/${encodeURIComponent(event.id)}`,
@@ -617,14 +658,17 @@ function renderCityPage({ city, slug, lang, events, otherCities = [] }) {
     })
     .join('\n');
 
+  const emptyMessage = hasDateFilter
+    ? es
+      ? `No hay conciertos en ${cityName} en esas fechas. Prueba con otro rango o vuelve al buscador.`
+      : `No concerts in ${cityName} for those dates. Try another range or go back to search.`
+    : es
+      ? `Todavía no hay conciertos publicados en ${cityName}. Explora otras ciudades o consulta la cartelera en la app.`
+      : `There are no concerts published in ${cityName} yet. Explore other cities or check the full calendar in the app.`;
   const body =
     events.length > 0
       ? `<div class="city-grid">\n${cards}\n      </div>`
-      : `<div class="city-empty">${
-          es
-            ? `Todavía no hay conciertos publicados en ${cityName}. Explora otras ciudades o consulta la cartelera en la app.`
-            : `There are no concerts published in ${cityName} yet. Explore other cities or check the full calendar in the app.`
-        }</div>`;
+      : `<div class="city-empty">${emptyMessage}</div>`;
 
   const disclosure = es
     ? 'Algunos enlaces a boleterías son enlaces de afiliado. La compra se completa siempre en la boletería oficial del evento.'
@@ -640,8 +684,19 @@ function renderCityPage({ city, slug, lang, events, otherCities = [] }) {
     )
     .join('\n        ');
 
-  const robots =
-    events.length > 0 ? 'index, follow, max-image-preview:large' : 'noindex, follow';
+  const robots = hasDateFilter
+    ? 'noindex, follow'
+    : events.length > 0
+      ? 'index, follow, max-image-preview:large'
+      : 'noindex, follow';
+
+  const fromLabel = formatDateOnly(from, lang);
+  const toLabel = formatDateOnly(to, lang);
+  const filterSummary = hasDateFilter
+    ? es
+      ? `Mostrando conciertos ${fromLabel ? `desde el ${fromLabel}` : ''}${fromLabel && toLabel ? ' ' : ''}${toLabel ? `hasta el ${toLabel}` : ''}.`
+      : `Showing concerts ${fromLabel ? `from ${fromLabel}` : ''}${fromLabel && toLabel ? ' ' : ''}${toLabel ? `until ${toLabel}` : ''}.`
+    : '';
 
   return `${renderHead({
     lang,
@@ -655,11 +710,27 @@ function renderCityPage({ city, slug, lang, events, otherCities = [] }) {
 ${nav}
   <main class="city-page">
     <div class="city-shell">
+      <div class="city-top-actions">
+        <a class="city-back-link" href="${searchPath}">← ${es ? 'Volver al buscador' : 'Back to search'}</a>
+      </div>
       <header class="city-hero">
         <div class="city-kicker">${es ? 'Conciertos en vivo' : 'Live concerts'}</div>
         <h1 class="city-title">${es ? `Conciertos en ${escapeHtml(cityName)}` : `Concerts in ${escapeHtml(cityName)}`}</h1>
         <p class="city-lead">${escapeHtml(lead)}</p>
       </header>
+      <form class="city-date-filter" method="get" action="${path}" role="search" aria-label="${es ? 'Filtrar por fechas' : 'Filter by date'}">
+        <div class="city-date-field">
+          <label for="city-date-from">${es ? 'Desde' : 'From'}</label>
+          <input type="date" id="city-date-from" name="from" value="${escapeHtml(from)}" />
+        </div>
+        <div class="city-date-field">
+          <label for="city-date-to">${es ? 'Hasta' : 'To'}</label>
+          <input type="date" id="city-date-to" name="to" value="${escapeHtml(to)}" />
+        </div>
+        <button type="submit" class="city-filter-btn">${es ? 'Filtrar' : 'Filter'}</button>
+        ${hasDateFilter ? `<a class="city-filter-clear" href="${path}">${es ? 'Limpiar' : 'Clear'}</a>` : ''}
+      </form>
+      ${filterSummary ? `<p class="city-filter-summary">${escapeHtml(filterSummary)}</p>` : ''}
       ${body}
       <p class="city-disclosure">${escapeHtml(disclosure)}</p>
       <nav class="city-links" aria-label="${es ? 'Otras ciudades' : 'Other cities'}">
@@ -769,7 +840,7 @@ ${nav}
             : 'Choose a city to see upcoming concerts with their date, venue, and a link to the event page with official ticket links.'
         }</p>
       </header>
-      <section class="city-search-section" aria-label="${searchLabel}">
+      <section id="city-search" class="city-search-section" aria-label="${searchLabel}">
         <div class="city-search-box">
           <label for="city-search-input" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);">${searchLabel}</label>
           <input id="city-search-input" class="city-search-input" type="search" autocomplete="off" placeholder="${placeholder}" data-base="${cityBase}" data-no-results="${noResults}" aria-controls="city-search-results" />
@@ -827,6 +898,9 @@ ${cards}
               country.textContent = city.country || '';
               link.appendChild(name);
               link.appendChild(country);
+              link.addEventListener('click', function () {
+                try { sessionStorage.setItem('gigly_city_query', input.value); } catch (e) {}
+              });
               results.appendChild(link);
             });
           };
@@ -840,6 +914,17 @@ ${cards}
               results.hidden = true;
             }
           });
+          if (window.location.hash === '#city-search') {
+            try {
+              var saved = sessionStorage.getItem('gigly_city_query');
+              if (saved) input.value = saved;
+            } catch (e) {}
+            render(input.value);
+            input.scrollIntoView({ block: 'center' });
+            setTimeout(function () {
+              try { input.focus({ preventScroll: true }); } catch (e) { input.focus(); }
+            }, 60);
+          }
         })();
       </script>
       <nav class="city-links">
@@ -854,9 +939,18 @@ ${footer}
 </html>`;
 }
 
-async function fetchCityEvents(city, lang) {
+async function fetchCityEvents(city, lang, { from = '', to = '' } = {}) {
   const radius = Number(city.radiusKm) || 50;
-  const url = `${BACKEND_ORIGIN}/api/events?lat=${city.lat}&lng=${city.lng}&radius=${radius}&limit=20`;
+  const limit = from || to ? 50 : 20;
+  const params = new URLSearchParams({
+    lat: String(city.lat),
+    lng: String(city.lng),
+    radius: String(radius),
+    limit: String(limit),
+  });
+  if (from) params.set('start_date', from);
+  if (to) params.set('end_date', to);
+  const url = `${BACKEND_ORIGIN}/api/events?${params.toString()}`;
   try {
     const res = await fetch(url, {
       headers: {
@@ -898,6 +992,14 @@ async function handleCityRoute(url, request, ctx) {
     return Response.redirect(`${origin}${normalized}${url.search}`, 301);
   }
 
+  const dateRegex = /^\d{4}-\d{2}-\d{2}$/;
+  let from = (url.searchParams.get('from') || '').trim();
+  let to = (url.searchParams.get('to') || '').trim();
+  if (!dateRegex.test(from)) from = '';
+  if (!dateRegex.test(to)) to = '';
+  if (from && to && from > to) [from, to] = [to, from];
+  const hasDateFilter = Boolean(from || to);
+
   const slug = rawSlug ? SLUG_ALIASES[rawSlug] || rawSlug : null;
   if (rawSlug && slug !== rawSlug) {
     const canonicalPath = lang === 'en' ? `/en/concerts/${slug}` : `/conciertos/${slug}`;
@@ -925,7 +1027,10 @@ async function handleCityRoute(url, request, ctx) {
   }
 
   const cache = caches.default;
-  const cacheKey = new Request(`${SITE_ORIGIN}${normalized}`, { method: 'GET' });
+  const cacheKey = new Request(
+    `${SITE_ORIGIN}${normalized}${hasDateFilter ? `?from=${from}&to=${to}` : ''}`,
+    { method: 'GET' }
+  );
   const cached = await cache.match(cacheKey);
   if (cached) return cached;
 
@@ -937,9 +1042,9 @@ async function handleCityRoute(url, request, ctx) {
     });
   }
 
-  const events = await fetchCityEvents(city, lang);
+  const events = await fetchCityEvents(city, lang, { from, to });
   const otherCities = pickNearbyToCity(catalog, city, 5);
-  const html = renderCityPage({ city, slug, lang, events, otherCities });
+  const html = renderCityPage({ city, slug, lang, events, otherCities, from, to });
 
   const response = new Response(html, {
     status: 200,
