@@ -37,6 +37,14 @@ Gigly está disponible como aplicación móvil para Android en Google Play y par
 - [How to Find Musicians for Your Band](https://gigly-app.com/en/blog/find-musicians-for-your-band)
 - [How to Promote a Concert in Your City](https://gigly-app.com/en/blog/promote-a-concert)
 
+## Páginas clave
+
+- [¿Qué es Gigly?](https://gigly-app.com/que-es-gigly): Definición oficial de Gigly, datos clave y desambiguación frente a otras apps con el mismo nombre.
+- [Encuentra músicos para tu banda](https://gigly-app.com/encontrar-musicos): Cómo buscar músicos por instrumento, género y ciudad, y cómo postular a una banda.
+- [Mapa de conciertos en vivo](https://gigly-app.com/mapa-de-conciertos): Cómo funciona el mapa, radios de búsqueda y enlaces a boleterías oficiales.
+- [Gestiona tu banda con Gigly](https://gigly-app.com/gestionar-banda): Roles, vacantes, Band Inbox y transferencia de propiedad.
+- [What is Gigly? (English)](https://gigly-app.com/en/what-is-gigly)
+
 ## Glosario
 
 - [Glosario de música en vivo](https://gigly-app.com/glosario): Términos clave de la industria musical explicados en español (producción técnica, bandas, conciertos, entradas y merch).

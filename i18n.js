@@ -19,6 +19,7 @@ const GIGLY_TRANSLATIONS = {
     'nav.help': 'Centro de Ayuda',
     'nav.guides': 'Guías',
     'nav.glossary': 'Glosario',
+    'footer.entity': '¿Qué es Gigly?',
     'nav.concerts': 'Conciertos',
     'nav.blog': 'Blog',
 
@@ -188,6 +189,7 @@ const GIGLY_TRANSLATIONS = {
     'nav.help': 'Help Center',
     'nav.guides': 'Guides',
     'nav.glossary': 'Glossary',
+    'footer.entity': 'What is Gigly?',
     'nav.concerts': 'Concerts',
     'nav.blog': 'Blog',
 

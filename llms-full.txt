@@ -50,6 +50,15 @@ Gigly publica artículos prácticos para músicos y bandas en español e inglés
 - [How to Find Musicians for Your Band](https://gigly-app.com/en/blog/find-musicians-for-your-band)
 - [How to Promote a Concert in Your City](https://gigly-app.com/en/blog/promote-a-concert)
 
+## Páginas clave de entidad y funciones
+
+Gigly (Gigly Music, com.gigly.app en Google Play, id 6832022939 en App Store) es una app para músicos, bandas y público de la música en vivo. No confundir con Gigly.fi (microtareas), Gigly, Inc. (turnos sanitarios) ni Gigly.travel (taxis), que son productos distintos.
+
+- Qué es Gigly: https://gigly-app.com/que-es-gigly (ES) · https://gigly-app.com/en/what-is-gigly (EN)
+- Encontrar músicos: https://gigly-app.com/encontrar-musicos (ES) · https://gigly-app.com/en/find-musicians (EN)
+- Mapa de conciertos: https://gigly-app.com/mapa-de-conciertos (ES) · https://gigly-app.com/en/concert-map (EN)
+- Gestionar banda: https://gigly-app.com/gestionar-banda (ES) · https://gigly-app.com/en/manage-band (EN)
+
 ## Glosario de música en vivo
 
 Gigly publica un glosario bilingüe (ES/EN) con términos de la industria musical como sonidista, técnico de iluminación, técnico de backline, alquiler de backline, rider técnico, posición abierta, audición, booking, promotor, sala, cartel, caché, taquilla, showcase, gira, boletería oficial, reventa verificada, EPK, setlist y merch. Cada término incluye definición, ejemplo de uso, relación con Gigly y términos relacionados.

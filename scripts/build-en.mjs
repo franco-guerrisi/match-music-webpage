@@ -170,6 +170,10 @@ function rewriteUrls(html, src) {
     if (val === '/blog' || val.startsWith('/blog/')) {
       return `${attr}="/en/blog${val.slice('/blog'.length)}"`;
     }
+    if (val === '/que-es-gigly') return `${attr}="/en/what-is-gigly"`;
+    if (val === '/encontrar-musicos') return `${attr}="/en/find-musicians"`;
+    if (val === '/mapa-de-conciertos') return `${attr}="/en/concert-map"`;
+    if (val === '/gestionar-banda') return `${attr}="/en/manage-band"`;
     if (val === '/glosario' || val.startsWith('/glosario/')) {
       return `${attr}="/en/glossary${val.slice('/glosario'.length)}"`;
     }

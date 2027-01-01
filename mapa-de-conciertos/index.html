@@ -1,0 +1,382 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#ea580c" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+<link rel="preload" href="/assets/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/assets/fonts/material-symbols-rounded.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="/styles.css" />
+    <title>Mapa de conciertos en vivo | Gigly</title>
+    <meta name="description" content="Descubre conciertos y música en vivo cerca de ti en un mapa interactivo, con radio de 50, 150 o 250 km y enlaces a boleterías oficiales." />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link rel="canonical" href="https://gigly-app.com/mapa-de-conciertos" />
+    <link rel="alternate" hreflang="es" href="https://gigly-app.com/mapa-de-conciertos" />
+    <link rel="alternate" hreflang="en" href="https://gigly-app.com/en/concert-map" />
+    <link rel="alternate" hreflang="x-default" href="https://gigly-app.com/mapa-de-conciertos" />
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content="https://gigly-app.com/mapa-de-conciertos" />
+    <meta property="og:site_name" content="Gigly" />
+    <meta property="og:locale" content="es_ES" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="og:title" content="Mapa de conciertos en vivo | Gigly" />
+    <meta property="og:description" content="Descubre conciertos y música en vivo cerca de ti en un mapa interactivo, con radio de 50, 150 o 250 km y enlaces a boleterías oficiales." />
+    <meta property="og:image" content="https://gigly-app.com/assets/og/og-default.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Mapa de conciertos en vivo | Gigly" />
+    <meta name="twitter:description" content="Descubre conciertos y música en vivo cerca de ti en un mapa interactivo, con radio de 50, 150 o 250 km y enlaces a boleterías oficiales." />
+    <meta name="twitter:image" content="https://gigly-app.com/assets/og/og-default.png" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "https://gigly-app.com/mapa-de-conciertos#page",
+  "url": "https://gigly-app.com/mapa-de-conciertos",
+  "name": "Mapa de conciertos en vivo | Gigly",
+  "description": "Descubre conciertos y música en vivo cerca de ti en un mapa interactivo, con radio de 50, 150 o 250 km y enlaces a boleterías oficiales.",
+  "inLanguage": "es",
+  "isPartOf": {
+    "@id": "https://gigly-app.com/#website"
+  },
+  "about": {
+    "@id": "https://gigly-app.com/#app-android"
+  }
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "¿Cómo veo conciertos cerca de mi ciudad?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Abre el mapa en la app o busca tu ciudad en la sección Conciertos de gigly-app.com."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué radio puedo elegir?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Puedes elegir 50, 150 o 250 km. Si no hay eventos dentro de 250 km, la app sugiere los más cercanos disponibles."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Puedo comprar entradas desde Gigly?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Las entradas se compran en la boletería oficial enlazada desde cada evento."
+      }
+    }
+  ]
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Inicio",
+      "item": "https://gigly-app.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Mapa de conciertos en vivo",
+      "item": "https://gigly-app.com/mapa-de-conciertos"
+    }
+  ]
+}
+    </script>
+    <style>
+      .guide-page {
+        background:
+          radial-gradient(circle at 22% 0%, rgba(234, 88, 12, 0.14), transparent 42%),
+          var(--bg-color);
+        min-height: 100vh;
+        padding: calc(84px + 24px) 20px 72px;
+      }
+      .guide-shell {
+        max-width: 780px;
+        margin: 0 auto;
+        background: linear-gradient(180deg, rgba(30, 20, 15, 0.78), rgba(18, 12, 10, 0.86));
+        border: 1px solid rgba(234, 88, 12, 0.18);
+        border-radius: 24px;
+        padding: clamp(24px, 5vw, 48px);
+        box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+      }
+      .guide-breadcrumb {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        align-items: center;
+        font-size: 0.86rem;
+        color: var(--text-secondary);
+        margin-bottom: 18px;
+      }
+      .guide-breadcrumb a { color: var(--primary-light); text-decoration: none; }
+      .guide-breadcrumb a:hover { text-decoration: underline; }
+      .guide-kicker {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        font-size: 0.78rem;
+        font-weight: 700;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        color: var(--primary-light);
+        background: rgba(234, 88, 12, 0.12);
+        border: 1px solid rgba(234, 88, 12, 0.28);
+        border-radius: 999px;
+        padding: 6px 14px;
+        margin-bottom: 16px;
+      }
+      .guide-title {
+        font-size: clamp(2rem, 5vw, 2.75rem);
+        line-height: 1.12;
+        margin-bottom: 12px;
+        color: #fff;
+      }
+      .guide-desc {
+        color: var(--text-secondary);
+        font-size: 1.05rem;
+        margin-bottom: 28px;
+      }
+      .guide-body { color: #e7e5e4; font-size: 1rem; }
+      .guide-body h2 {
+        font-size: 1.45rem;
+        margin: 34px 0 12px;
+        padding-top: 18px;
+        border-top: 1px solid rgba(255, 255, 255, 0.08);
+        color: #fff;
+      }
+      .guide-body h3 { font-size: 1.2rem; margin: 28px 0 10px; color: var(--primary-light); }
+      .guide-body h4 { font-size: 1.05rem; margin: 20px 0 8px; color: #fff; }
+      .guide-body p { margin: 12px 0; line-height: 1.75; }
+      .guide-body ul, .guide-body ol { margin: 12px 0 18px 22px; }
+      .guide-body li { margin: 6px 0; line-height: 1.7; }
+      .guide-body a { color: var(--primary-light); text-decoration: underline; }
+      .guide-body code {
+        background: rgba(255, 255, 255, 0.08);
+        border-radius: 6px;
+        padding: 1px 6px;
+        font-size: 0.9em;
+        color: #fed7aa;
+      }
+      .guide-body hr { border: 0; border-top: 1px solid rgba(255, 255, 255, 0.08); margin: 26px 0; }
+      .guide-body strong { color: #fff; }
+      .guide-table-wrap { overflow-x: auto; margin: 18px 0 24px; }
+      .guide-body table { width: 100%; border-collapse: collapse; min-width: 560px; font-size: 0.94rem; }
+      .guide-body th, .guide-body td { text-align: left; padding: 10px 12px; border: 1px solid rgba(255, 255, 255, 0.1); vertical-align: top; }
+      .guide-body th { background: rgba(234, 88, 12, 0.14); color: #fff; }
+      .guide-related {
+        margin-top: 36px;
+        padding-top: 22px;
+        border-top: 1px solid rgba(255, 255, 255, 0.08);
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+      }
+      .guide-related a {
+        color: #fff;
+        text-decoration: none;
+        background: rgba(234, 88, 12, 0.16);
+        border: 1px solid rgba(234, 88, 12, 0.34);
+        border-radius: 999px;
+        padding: 9px 16px;
+        font-size: 0.9rem;
+        font-weight: 600;
+      }
+      .guide-related a:hover { background: rgba(234, 88, 12, 0.28); }
+      .guides-hero { max-width: 860px; margin: 0 auto 36px; text-align: center; }
+      .guides-hero h1 { font-size: clamp(2.2rem, 6vw, 3.2rem); margin-bottom: 14px; }
+      .guides-hero p { color: var(--text-secondary); font-size: 1.05rem; }
+      .guides-section { max-width: 980px; margin: 0 auto 40px; }
+      .guides-section h2 { font-size: 1.5rem; margin-bottom: 16px; color: #fff; }
+      .guides-grid { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+      .guide-card {
+        display: block;
+        text-decoration: none;
+        background: rgba(30, 20, 15, 0.78);
+        border: 1px solid rgba(234, 88, 12, 0.18);
+        border-radius: 18px;
+        padding: 20px;
+        transition: var(--transition);
+      }
+      .guide-card:hover { border-color: rgba(234, 88, 12, 0.5); transform: translateY(-2px); }
+      .guide-card h3 { font-size: 1.08rem; color: #fff; margin-bottom: 8px; }
+      .guide-card p { font-size: 0.92rem; color: var(--text-secondary); line-height: 1.55; }
+      .guide-card span { display: inline-block; margin-top: 12px; color: var(--primary-light); font-weight: 600; font-size: 0.88rem; }
+      @media (max-width: 720px) {
+        .guide-page { padding-top: calc(72px + 20px); }
+        .nav-links { display: none; }
+      }
+    </style>
+    <style>
+      .glossary-hero { max-width: 860px; margin: 0 auto 36px; text-align: center; }
+      .glossary-hero h1 { font-size: clamp(2.1rem, 5vw, 3rem); margin-bottom: 14px; color: #fff; }
+      .glossary-hero p { color: var(--text-secondary); font-size: 1.05rem; line-height: 1.7; }
+      .glossary-section { max-width: 1040px; margin: 0 auto 40px; }
+      .glossary-section h2 { font-size: 1.45rem; margin-bottom: 16px; color: #fff; font-family: 'Outfit', sans-serif; }
+      .glossary-grid { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+      .glossary-card {
+        display: block; text-decoration: none; background: rgba(30, 20, 15, 0.78);
+        border: 1px solid rgba(234, 88, 12, 0.18); border-radius: 18px; padding: 20px;
+        transition: var(--transition);
+      }
+      .glossary-card:hover { border-color: rgba(234, 88, 12, 0.5); transform: translateY(-2px); }
+      .glossary-card h3 { font-size: 1.1rem; color: #fff; margin-bottom: 8px; }
+      .glossary-card p { font-size: 0.92rem; color: var(--text-secondary); line-height: 1.55; margin: 0; }
+      .glossary-card span { display: inline-block; margin-top: 12px; color: var(--primary-light); font-weight: 600; font-size: 0.88rem; }
+      .glossary-term-body h2 { margin-top: 28px; }
+      .glossary-box {
+        background: rgba(234, 88, 12, 0.08); border: 1px solid rgba(234, 88, 12, 0.22);
+        border-radius: 16px; padding: 16px 18px; margin: 14px 0 20px;
+      }
+      .glossary-box p { margin: 0; }
+      .glossary-box strong { color: #fff; }
+    </style>
+</head>
+<body>
+  <nav class="navbar glass">
+    <div class="nav-content">
+      <a href="/" class="logo">
+        <img class="logo-img" src="/assets/gigly-logo-badge-sm.png" alt="" width="34" height="34" />
+        Gigly
+      </a>
+      <div class="nav-links">
+        <a href="/#showcase">App Showcase</a>
+        <a href="/#features">Características</a>
+        <a href="/#mission">Misión</a>
+        <a href="/planes">Planes & Precios</a>
+        <a href="/conciertos">Conciertos</a>
+        <div class="nav-more">
+          <button type="button" class="nav-more-btn" aria-label="Más" aria-haspopup="true" aria-expanded="false">
+            <span class="material-symbols-rounded">&#xE5D3;</span>
+          </button>
+          <div class="nav-more-menu" role="menu">
+            <a href="/blog" role="menuitem">Blog</a>
+            <a href="/guias" role="menuitem">Guías</a>
+            <a href="/ayuda" role="menuitem">Ayuda</a>
+          </div>
+        </div>
+      </div>
+      <div class="nav-actions">
+        <div class="lang-switcher">
+          <a class="lang-btn active" href="/mapa-de-conciertos">ES</a>
+          <span class="lang-divider">|</span>
+          <a class="lang-btn" href="/en/concert-map">EN</a>
+        </div>
+        <div class="nav-store-badges">
+          <a href="https://play.google.com/store/apps/details?id=com.gigly.app" target="_blank" rel="noopener noreferrer" class="store-badge" aria-label="Disponible en Google Play">
+            <img src="/assets/badges/google-play-es.png" alt="Disponible en Google Play" />
+          </a>
+          <a href="https://apps.apple.com/app/id6832022939" target="_blank" rel="noopener noreferrer" class="store-badge" aria-label="Descargar en el App Store">
+            <img src="/assets/badges/app-store.svg" alt="Descargar en el App Store" />
+          </a>
+        </div>
+      </div>
+      <button class="menu-btn material-symbols-rounded" aria-label="Abrir menú">&#xE5D2;</button>
+    </div>
+  </nav>
+  <main class="guide-page">
+    <article class="guide-shell">
+      <nav class="guide-breadcrumb" aria-label="Migas de pan">
+        <a href="/">Inicio</a>
+        <span>/</span>
+        <span>Gigly</span>
+      </nav>
+      <div class="guide-kicker">Gigly</div>
+      <h1 class="guide-title">Mapa de conciertos en vivo</h1>
+      <p class="guide-desc">Gigly muestra los conciertos y eventos de música en vivo en un mapa interactivo. Puedes ajustar el radio de búsqueda a 50, 150 o 250 km, ver la lista ordenada por promoción, cercanía y fecha, y abrir cada evento para consultar sala, horario y boleterías oficiales.</p>
+      <div class="guide-body">
+<h2>Cómo funciona el mapa</h2>
+<p>El mapa muestra los eventos según su ubicación. Al desplazarte o cambiar de zona, la app vuelve a buscar los eventos dentro del radio activo. Si tocas un pin agrupado, se abre la lista de conciertos de esa zona.</p>
+<h2>En qué orden aparecen los eventos</h2>
+<p>La lista prioriza los eventos promocionados, después los más cercanos a tu ubicación y, por último, los más próximos en fecha.</p>
+<h2>Entradas en boletería oficial</h2>
+<p>Gigly no vende entradas. Cada evento enlaza a su boletería oficial y, cuando hay varias opciones, se muestran todas. Algunos enlaces son de afiliado; la compra se completa siempre en el proveedor.</p>
+<h2>Conciertos por ciudad</h2>
+<p>Si prefieres explorar sin abrir la app, las páginas de conciertos por ciudad de gigly-app.com permiten buscar entre más de 200 ciudades y consultar los próximos conciertos de cada una.</p>
+<h2>Preguntas frecuentes</h2>
+<h3>¿Cómo veo conciertos cerca de mi ciudad?</h3>
+<p>Abre el mapa en la app o busca tu ciudad en la sección Conciertos de gigly-app.com.</p>
+<h3>¿Qué radio puedo elegir?</h3>
+<p>Puedes elegir 50, 150 o 250 km. Si no hay eventos dentro de 250 km, la app sugiere los más cercanos disponibles.</p>
+<h3>¿Puedo comprar entradas desde Gigly?</h3>
+<p>Las entradas se compran en la boletería oficial enlazada desde cada evento.</p>
+      </div>
+      <div class="guide-related">
+        <span>Sigue explorando:</span>
+        <a href="/conciertos">Conciertos por ciudad</a>
+        <a href="/encontrar-musicos">Encontrar músicos</a>
+        <a href="/que-es-gigly">¿Qué es Gigly?</a>
+      </div>
+    </article>
+  </main>
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-brand">
+        <div class="logo">
+          <img class="logo-img" src="/assets/gigly-logo-badge-sm.png" alt="" width="34" height="34" />
+          Gigly
+        </div>
+        <p>Construido para el ritmo de la industria musical independiente.</p>
+        <div class="store-badges footer-store-badges">
+          <a href="https://play.google.com/store/apps/details?id=com.gigly.app" target="_blank" rel="noopener noreferrer" class="store-badge" aria-label="Disponible en Google Play">
+            <img src="/assets/badges/google-play-es.png" alt="Disponible en Google Play" />
+          </a>
+          <a href="https://apps.apple.com/app/id6832022939" target="_blank" rel="noopener noreferrer" class="store-badge" aria-label="Descargar en el App Store">
+            <img src="/assets/badges/app-store.svg" alt="Descargar en el App Store" />
+          </a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <div class="link-group">
+          <h4>Navegación</h4>
+          <a href="/">Inicio</a>
+          <a href="/#showcase">App Showcase</a>
+          <a href="/#features">Características</a>
+          <a href="/planes">Planes & Precios</a>
+          <a href="/conciertos">Conciertos</a>
+          <a href="/blog">Blog</a>
+          <a href="/guias">Guías</a>
+          <a href="/glosario">Glosario</a>
+          <a href="/ayuda">Centro de Ayuda</a>
+        </div>
+        <div class="link-group">
+          <h4>Legal</h4>
+          <a href="/terminos-de-servicio">Términos de Servicio</a>
+          <a href="/politica-de-privacidad">Política de Privacidad</a>
+          <a href="/politica-de-cookies">Política de Cookies</a>
+          <a href="/eliminacion-de-cuenta">Eliminación de cuenta</a>
+        </div>
+        <div class="link-group">
+          <h4>Contacto & Soporte</h4>
+          <a href="mailto:support@gigly-app.com" style="color: var(--primary-light)">support@gigly-app.com</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Gigly Inc. (Gigly). Todos los derechos reservados.</p>
+    </div>
+  </footer>
+  <script src="/app.js"></script>
+    <!-- Cloudflare Web Analytics -->
+    <script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "7ebee5cc023f4aeba16c3c6974fa3628"}'></script>
+    <!-- End Cloudflare Web Analytics -->
+</body>
+</html>

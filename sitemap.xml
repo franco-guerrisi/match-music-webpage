@@ -476,6 +476,78 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://gigly-app.com/que-es-gigly</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gigly-app.com/que-es-gigly"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gigly-app.com/en/what-is-gigly"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gigly-app.com/que-es-gigly"/>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://gigly-app.com/en/what-is-gigly</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gigly-app.com/que-es-gigly"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gigly-app.com/en/what-is-gigly"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gigly-app.com/que-es-gigly"/>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://gigly-app.com/encontrar-musicos</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gigly-app.com/encontrar-musicos"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gigly-app.com/en/find-musicians"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gigly-app.com/encontrar-musicos"/>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://gigly-app.com/en/find-musicians</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gigly-app.com/encontrar-musicos"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gigly-app.com/en/find-musicians"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gigly-app.com/encontrar-musicos"/>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://gigly-app.com/mapa-de-conciertos</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gigly-app.com/mapa-de-conciertos"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gigly-app.com/en/concert-map"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gigly-app.com/mapa-de-conciertos"/>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://gigly-app.com/en/concert-map</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gigly-app.com/mapa-de-conciertos"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gigly-app.com/en/concert-map"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gigly-app.com/mapa-de-conciertos"/>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://gigly-app.com/gestionar-banda</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gigly-app.com/gestionar-banda"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gigly-app.com/en/manage-band"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gigly-app.com/gestionar-banda"/>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://gigly-app.com/en/manage-band</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gigly-app.com/gestionar-banda"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gigly-app.com/en/manage-band"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gigly-app.com/gestionar-banda"/>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://gigly-app.com/glosario</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://gigly-app.com/glosario"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://gigly-app.com/en/glossary"/>
