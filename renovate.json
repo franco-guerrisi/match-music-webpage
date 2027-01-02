@@ -1,31 +1,21 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": ["config:recommended"],
-  "schedule": ["before 6am on monday"],
+  "extends": [
+    "config:recommended"
+  ],
+  "schedule": [
+    "before 6am on monday"
+  ],
   "packageRules": [
     {
-      "description": "Wrangler cambia requisitos de Node: agrupar y revisar manualmente",
-      "matchPackageNames": ["wrangler"],
-      "groupName": "wrangler",
-      "labels": ["deploy", "wrangler"],
-      "automerge": false
-    },
-    {
       "description": "Cambios de runtime Node: revisión manual",
-      "matchDatasources": ["node-version"],
-      "labels": ["node-runtime"],
+      "matchDatasources": [
+        "node-version"
+      ],
+      "labels": [
+        "node-runtime"
+      ],
       "automerge": false
-    }
-  ],
-  "customManagers": [
-    {
-      "customType": "regex",
-      "description": "Versión de Node en .nvmrc",
-      "fileMatch": ["^\.nvmrc$"],
-      "matchStrings": ["^(?<currentValue>\d+\.\d+\.\d+)\s*$"],
-      "datasourceTemplate": "node-version",
-      "depNameTemplate": "node",
-      "packageNameTemplate": "node"
     }
   ]
 }
